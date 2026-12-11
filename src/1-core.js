@@ -176,12 +176,14 @@ function vHome() {
   ${(() => { const [d, src] = DUAS[Math.floor(now() / DAY) % DUAS.length]; return `<div class="dua"><span class="dua-ic">${ic('sparkle')}</span><p>${d}</p><small>${src}</small><a class="btn xs" href="#/break">${ic('leaf')} استراحة استغفار</a></div>`; })()}
   <div class="sec-t"><h2>المواد</h2><span class="eyebrow">4 subjects</span></div>
   <div class="grid g4">${D.subjects.map(s => { const ids = idsOfS(s.id), a = agg(ids), sm = sumsOfS(s.id); return `
-    <div class="card subj" data-s="${s.id}"><div class="band"></div><div class="in">
-      <div class="row" style="align-items:flex-start"><div style="flex:1;min-width:0"><span class="code">${esc(s.code)}</span><h3 class="ltr" style="text-align:right;margin-top:8px">${esc(s.name)}</h3></div>${emb(s.id, 'lg')}</div>
-      <div class="meta"><span><b>${ids.length}</b> سؤال</span><span><b>${sm.length || '—'}</b> ملخص</span><span><b>${a.acc}%</b> دقتك</span></div>
-      ${stack(a)}
-      <div class="acts"><a class="btn sm" href="#/sums?s=${s.id}">${ic('book')} الملخص</a><a class="btn sm pri" href="#/bank/${s.id}">${ic('play')} حل</a></div>
-    </div></div>`; }).join('')}</div>
+    <div class="card subj sc" data-s="${s.id}">
+      <a class="sc-cover" href="#/bank/${s.id}" aria-label="${esc(s.name)}"><span class="sc-code">${esc(s.code)}</span><span class="sc-chip">${pct(a.done, ids.length)}% خلصت</span><span class="sc-emb">${emb(s.id, 'lg')}</span></a>
+      <div class="in">
+        <div class="sc-t"><h3>${esc(s.name)}</h3><span>${{ micro: 'مايكرو', para: 'باراسايت', path: 'باثولوجي', phar: 'فارما' }[s.id] || ''}</span></div>
+        <div class="sc-stats"><span><b>${ids.length}</b> سؤال</span><span><b>${sm.length || '—'}</b> ملخص</span></div>
+        <div class="sc-prog">${stack(a)}<small><span>حليت ${a.done} من ${ids.length}</span><span>دقتك <b>${a.acc}%</b></span></small></div>
+        <div class="acts"><a class="btn sm" href="#/sums?s=${s.id}">${ic('book')} الملخص</a><a class="btn sm pri" href="#/bank/${s.id}">${ic('play')} حل</a></div>
+      </div></div>`; }).join('')}</div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><div class="row" style="margin-bottom:8px"><h3 style="font-size:16px">أضعف المحاضرات عندك</h3><span class="sp"></span><a class="btn xs ghost" href="#/dash">الداشبورد ${ic('chevL')}</a></div>
       ${weak.length ? `<div class="weak">${weak.map(({ l, a }) => `<a href="#/bank/${l.s}?l=${l.id}" data-s="${l.s}"><span class="badge">${esc(l.badge)}</span><div style="flex:1;min-width:0"><div class="li-t ltr" style="text-align:right">${esc(l.title)}</div><div class="li-s">${esc(lecName(l))} · حليت ${a.done}</div></div>${ring(a.acc, a.acc < 50 ? 'var(--bad)' : a.acc < 75 ? 'var(--guess)' : 'var(--ok)', a.acc + '%', 'sm')}</a>`).join('')}</div>` : `<p class="muted" style="margin:6px 0 0">حل 4 أسئلة على الأقل في أي محاضرة عشان تظهر هنا.</p>`}
