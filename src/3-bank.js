@@ -84,7 +84,7 @@ function vSession() {
   let fb = '';
   if (answered && !q.w) {
     const r = a.res; const right = q.a.split('').map(L => `${disp(L)}. ${q.o.find(o => o.l === L).t}`).join(' · ');
-    fb = `<div class="fb ${r}"><h4>${r === 'ok' ? `${ic('check', 2.6)} صح!` : r === 'g' ? `${ic('check', 2.6)} صح، بس كنت بتخمّن` : a.idk ? `${ic('qs', 2.4)} ولا يهمك، دي الإجابة` : `${ic('x', 2.6)} غلط`}</h4>${r !== 'ok' ? `<div class="li-s">${r === 'g' ? 'هيرجعلك في المراجعة عشان تثبّته.' : a.idk ? 'اتضاف للمراجعة وهيظهرلك تاني على طول. الإجابة الصح:' : 'الإجابة الصح:'}</div>` : ''}${r === 'bad' ? `<div class="x" style="font-weight:600;color:var(--ink)">${esc(right)}</div>` : ''}${q.x ? `<div class="x">${esc(q.x)}</div>` : ''}${q.ai ? `<div class="ai">${ic('sparkle')} الإجابة دي مقترحة من Claude، مش من الكي الرسمي. راجعها على المحاضرة.</div>` : ''}</div>`;
+    fb = `<div class="fb ${r}"><h4>${r === 'ok' ? `${ic('check', 2.6)} صح!${a.combo >= 3 ? `<span class="combo">🔥 ${a.combo} صح ورا بعض</span>` : ''}` : r === 'g' ? `${ic('check', 2.6)} صح، بس كنت بتخمّن` : a.idk ? `${ic('qs', 2.4)} ولا يهمك، دي الإجابة` : `${ic('x', 2.6)} غلط`}</h4>${r !== 'ok' ? `<div class="li-s">${r === 'g' ? 'هيرجعلك في المراجعة عشان تثبّته.' : a.idk ? 'اتضاف للمراجعة وهيظهرلك تاني على طول. الإجابة الصح:' : 'الإجابة الصح:'}</div>` : ''}${r === 'bad' ? `<div class="x" style="font-weight:600;color:var(--ink)">${esc(right)}</div>` : ''}${q.x ? `<div class="x">${esc(q.x)}</div>` : ''}${q.ai ? `<div class="ai">${ic('sparkle')} الإجابة دي مقترحة من Claude، مش من الكي الرسمي. راجعها على المحاضرة.</div>` : ''}</div>`;
   }
   const done = s.ids.filter(x => s.ans[x] && (exam || !QI[x].w || s.ans[x].res)).length;
   const el = view(`<div class="ses" data-s="${l.s}">
@@ -107,8 +107,8 @@ function vSession() {
   const answer = pick => {
     if (exam) { s.ans[id] = { pick }; save(); return render(); }
     const res = q.a.split('').sort().join('') === pick.split('').sort().join('') ? (s.conf[id] ? 'g' : 'ok') : 'bad';
-    s.ans[id] = { pick, res }; S.time[today()] = (S.time[today()] || 0) + Math.min(180, (now() - s.qt) / 1000); record(id, res, pick);
-    if (res === 'ok' && Object.values(s.ans).filter(x => x.res === 'ok').length % 10 === 0) confetti(40);
+    s.combo = res === 'ok' ? (s.combo || 0) + 1 : 0; s.ans[id] = { pick, res, combo: s.combo }; S.time[today()] = (S.time[today()] || 0) + Math.min(180, (now() - s.qt) / 1000); record(id, res, pick);
+    if (res === 'ok' && Object.values(s.ans).filter(x => x.res === 'ok').length % 10 === 0) confetti(40); else if (s.combo && s.combo % 5 === 0) confetti(24);
     render();
   };
   $$('.opt', el).forEach(b => b.onclick = e => {

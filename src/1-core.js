@@ -133,7 +133,7 @@ function render() {
   document.body.classList.toggle('in-session', r.v === 'session' || r.v === 'cards');
   $('#rbar').style.width = '0';
   (V[r.v] || vHome)(r);
-  paintNav(); reveal();
+  paintNav(); afterRender(r);
   if (!r.q.get('keep')) window.scrollTo({ top: 0 });
 }
 const view = (html, cls = '') => { app().innerHTML = `<div class="view ${cls}">${html}</div>`; return app().firstElementChild; };

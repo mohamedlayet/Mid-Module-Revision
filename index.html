@@ -879,6 +879,60 @@ main{padding-top:30px}
 @media (max-width:1200px) and (min-width:921px){.brand small{display:none}.brand b{font-size:18px}.nav a{padding:8px 10px;gap:6px;font-size:13.5px}.top-in{gap:10px}}
 @media (max-width:1080px) and (min-width:921px){.nav a .ic{display:none}.brand>span:last-child{display:none}}
 
+/* ===== v4.1 · motion & touches ===== */
+body.same .view,body.same .view>*,body.same .today>*,body.same .grid>*,body.same .fb{animation:none}
+body[data-dir="fwd"] .qcard{animation:qin-f .45s var(--ease-o)}
+body[data-dir="back"] .qcard{animation:qin-b .45s var(--ease-o)}
+@keyframes qin-f{from{opacity:0;transform:translateX(-28px)}}
+@keyframes qin-b{from{opacity:0;transform:translateX(28px)}}
+.fb{animation:fbin .45s var(--ease-o)}
+@keyframes fbin{from{opacity:0;transform:translateY(-6px) scale(.98)}}
+.opt.ok .mk svg path,.fb h4 svg path{stroke-dasharray:24;stroke-dashoffset:24;animation:tick .5s .1s var(--ease-o) forwards}
+body.same .opt.ok .mk svg path,body.same .fb h4 svg path{stroke-dashoffset:0;animation:none}
+@keyframes tick{to{stroke-dashoffset:0}}
+.opt.ok:not(.dim){box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 14%,transparent)}
+.combo{margin-inline-start:auto;display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 11px;border-radius:99px;background:color-mix(in srgb,var(--guess) 16%,var(--card));color:var(--guess);font-size:12.5px;font-weight:800;animation:pop .5s cubic-bezier(.3,1.7,.5,1)}
+/* ripple */
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.16;transform:scale(0);pointer-events:none;animation:rip .65s var(--ease-o) forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+/* header on scroll */
+.top-in{transition:height .3s var(--ease-o)}
+body.scrolled .top{box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(30,20,10,.35)}
+@media (min-width:921px){body.scrolled .top-in{height:56px}}
+/* hero spotlight */
+.hero .spot{display:none}
+.hero.lit::before{opacity:.75;transition:opacity .4s}
+.hero::selection{background:rgba(255,255,255,.3)}
+.hero{--hx:70%;--hy:20%}
+.hero.lit{background-image:radial-gradient(420px circle at var(--hx) var(--hy),rgba(255,255,255,.11),transparent 60%),linear-gradient(150deg,color-mix(in srgb,var(--crimson) 88%,#000) 0%,color-mix(in srgb,var(--crimson) 55%,#14040a) 100%)}
+:root[data-theme="dark"] .hero.lit{background-image:radial-gradient(420px circle at var(--hx) var(--hy),rgba(255,255,255,.07),transparent 60%),linear-gradient(150deg,color-mix(in srgb,var(--crimson) 38%,#120a0c),color-mix(in srgb,var(--crimson) 16%,#0b0809))}
+.hero .hi{display:inline-flex;gap:6px}
+/* cards: tilt + sheen that follows the cursor */
+.subj,.sumc{transform-style:preserve-3d;will-change:transform}
+.subj::after,.sumc::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(300px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--s) 10%,transparent),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.subj:hover::after,.sumc:hover::after{opacity:1}
+.subj:hover .code{letter-spacing:1.5px}
+.subj .code{transition:letter-spacing .4s var(--ease-o)}
+/* mobile tab bar: active icon pops */
+.tabbar a.on .ic{animation:pop .45s cubic-bezier(.3,1.7,.5,1)}
+body.same .tabbar a.on .ic{animation:none}
+/* countdown pill: soft breathing dot */
+.count-pill b{position:relative}
+.count-pill b::after{content:"";position:absolute;inset:-3px;border-radius:99px;border:1.5px solid #FFF1D6;opacity:0;animation:breathe 2.8s ease-out infinite}
+@keyframes breathe{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+/* toast: springy */
+.toast{animation:toast2 2.6s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes toast2{0%{opacity:0;transform:translate(-50%,18px) scale(.94)}8%,86%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,8px) scale(.98)}}
+/* intro splash */
+.intro{position:fixed;inset:0;z-index:300;display:grid;place-content:center;justify-items:center;gap:14px;background:var(--paper);transition:opacity .5s ease,visibility .5s}
+.intro.out{opacity:0;visibility:hidden}
+.intro .im{width:74px;height:74px;border-radius:22px;background:var(--crimson);color:var(--on-accent);display:grid;place-items:center;font:400 30px/1 var(--f-disp);letter-spacing:1px;box-shadow:0 18px 40px -16px var(--crimson);animation:introm .8s cubic-bezier(.3,1.5,.5,1) both}
+.intro .it{font:400 22px/1 var(--f-disp);letter-spacing:2px;text-transform:uppercase;color:var(--ink);animation:introt .7s .25s var(--ease-o) both;direction:ltr}
+@keyframes introm{from{opacity:0;transform:scale(.4) rotate(-12deg)}}
+@keyframes introt{from{opacity:0;transform:translateY(10px);letter-spacing:8px}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}.count-pill b::after{display:none}}
+@media print{.intro,.rip{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -1022,7 +1076,7 @@ function render() {
   document.body.classList.toggle('in-session', r.v === 'session' || r.v === 'cards');
   $('#rbar').style.width = '0';
   (V[r.v] || vHome)(r);
-  paintNav(); reveal();
+  paintNav(); afterRender(r);
   if (!r.q.get('keep')) window.scrollTo({ top: 0 });
 }
 const view = (html, cls = '') => { app().innerHTML = `<div class="view ${cls}">${html}</div>`; return app().firstElementChild; };
@@ -1408,7 +1462,7 @@ function vSession() {
   let fb = '';
   if (answered && !q.w) {
     const r = a.res; const right = q.a.split('').map(L => `${disp(L)}. ${q.o.find(o => o.l === L).t}`).join(' · ');
-    fb = `<div class="fb ${r}"><h4>${r === 'ok' ? `${ic('check', 2.6)} صح!` : r === 'g' ? `${ic('check', 2.6)} صح، بس كنت بتخمّن` : a.idk ? `${ic('qs', 2.4)} ولا يهمك، دي الإجابة` : `${ic('x', 2.6)} غلط`}</h4>${r !== 'ok' ? `<div class="li-s">${r === 'g' ? 'هيرجعلك في المراجعة عشان تثبّته.' : a.idk ? 'اتضاف للمراجعة وهيظهرلك تاني على طول. الإجابة الصح:' : 'الإجابة الصح:'}</div>` : ''}${r === 'bad' ? `<div class="x" style="font-weight:600;color:var(--ink)">${esc(right)}</div>` : ''}${q.x ? `<div class="x">${esc(q.x)}</div>` : ''}${q.ai ? `<div class="ai">${ic('sparkle')} الإجابة دي مقترحة من Claude، مش من الكي الرسمي. راجعها على المحاضرة.</div>` : ''}</div>`;
+    fb = `<div class="fb ${r}"><h4>${r === 'ok' ? `${ic('check', 2.6)} صح!${a.combo >= 3 ? `<span class="combo">🔥 ${a.combo} صح ورا بعض</span>` : ''}` : r === 'g' ? `${ic('check', 2.6)} صح، بس كنت بتخمّن` : a.idk ? `${ic('qs', 2.4)} ولا يهمك، دي الإجابة` : `${ic('x', 2.6)} غلط`}</h4>${r !== 'ok' ? `<div class="li-s">${r === 'g' ? 'هيرجعلك في المراجعة عشان تثبّته.' : a.idk ? 'اتضاف للمراجعة وهيظهرلك تاني على طول. الإجابة الصح:' : 'الإجابة الصح:'}</div>` : ''}${r === 'bad' ? `<div class="x" style="font-weight:600;color:var(--ink)">${esc(right)}</div>` : ''}${q.x ? `<div class="x">${esc(q.x)}</div>` : ''}${q.ai ? `<div class="ai">${ic('sparkle')} الإجابة دي مقترحة من Claude، مش من الكي الرسمي. راجعها على المحاضرة.</div>` : ''}</div>`;
   }
   const done = s.ids.filter(x => s.ans[x] && (exam || !QI[x].w || s.ans[x].res)).length;
   const el = view(`<div class="ses" data-s="${l.s}">
@@ -1431,8 +1485,8 @@ function vSession() {
   const answer = pick => {
     if (exam) { s.ans[id] = { pick }; save(); return render(); }
     const res = q.a.split('').sort().join('') === pick.split('').sort().join('') ? (s.conf[id] ? 'g' : 'ok') : 'bad';
-    s.ans[id] = { pick, res }; S.time[today()] = (S.time[today()] || 0) + Math.min(180, (now() - s.qt) / 1000); record(id, res, pick);
-    if (res === 'ok' && Object.values(s.ans).filter(x => x.res === 'ok').length % 10 === 0) confetti(40);
+    s.combo = res === 'ok' ? (s.combo || 0) + 1 : 0; s.ans[id] = { pick, res, combo: s.combo }; S.time[today()] = (S.time[today()] || 0) + Math.min(180, (now() - s.qt) / 1000); record(id, res, pick);
+    if (res === 'ok' && Object.values(s.ans).filter(x => x.res === 'ok').length % 10 === 0) confetti(40); else if (s.combo && s.combo % 5 === 0) confetti(24);
     render();
   };
   $$('.opt', el).forEach(b => b.onclick = e => {
@@ -2082,6 +2136,55 @@ function reveal() {
     el.classList.add('rv'); RIO.observe(el);
   });
 }
+
+/* ---------- v4.1 · motion & touches ---------- */
+let LASTKEY = '', LASTI = -1, LASTPR = null;
+const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const CALM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function afterRender(r) {
+  // same screen re-drawn (e.g. picking an answer) → no entrance animation
+  const ses = r.v === 'session' && SES, key = location.hash + (ses ? ':' + SES.i : '');
+  document.body.classList.toggle('same', key === LASTKEY);
+  document.body.dataset.dir = ses && LASTI >= 0 && key !== LASTKEY ? (SES.i > LASTI ? 'fwd' : SES.i < LASTI ? 'back' : '') : '';
+  LASTKEY = key; LASTI = ses ? SES.i : -1;
+  // progress bar grows from where it was
+  const pr = $('.ses-top .pr i');
+  if (pr && LASTPR != null && !CALM()) { const w = pr.style.width; pr.style.transition = 'none'; pr.style.width = LASTPR; pr.offsetWidth; pr.style.transition = ''; pr.style.width = w; }
+  LASTPR = pr ? pr.style.width : null;
+  reveal();
+  if (FINE && !CALM()) { tilt(); spotlight(); }
+}
+// subject / summary cards lean toward the cursor
+function tilt() {
+  $$('#app .subj, #app .sumc').forEach(c => {
+    c.onpointermove = e => { const b = c.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5; c.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateY(-4px)`; c.style.setProperty('--mx', (x + .5) * 100 + '%'); c.style.setProperty('--my', (y + .5) * 100 + '%'); };
+    c.onpointerleave = () => { c.style.transform = ''; };
+  });
+}
+// soft light that follows the cursor on the hero
+function spotlight() {
+  const h = $('#app .hero'); if (!h) return;
+  h.onpointermove = e => { const b = h.getBoundingClientRect(); h.style.setProperty('--hx', e.clientX - b.left + 'px'); h.style.setProperty('--hy', e.clientY - b.top + 'px'); h.classList.add('lit'); };
+  h.onpointerleave = () => h.classList.remove('lit');
+}
+// ripple on buttons and answers
+addEventListener('pointerdown', e => {
+  if (CALM()) return;
+  const b = e.target.closest('.btn, .opt:not([disabled]), .chip, .seg button, .tabbar a, .nav a'); if (!b) return;
+  const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height) * 2.2, dot = document.createElement('span');
+  dot.className = 'rip'; dot.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+  if (getComputedStyle(b).position === 'static') b.style.position = 'relative';
+  b.style.overflow = 'hidden'; b.appendChild(dot); setTimeout(() => dot.remove(), 650);
+}, { passive: true });
+// header gets a shadow and tightens once you scroll
+addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 10), { passive: true });
+// short logo intro on the first visit of a browser session
+(() => {
+  if (CALM() || sessionStorage.getItem('mmr-intro')) return;
+  sessionStorage.setItem('mmr-intro', '1');
+  const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im">MMR</span><span class="it">Mid-Module Revision</span>';
+  document.body.appendChild(o); setTimeout(() => o.classList.add('out'), 950); setTimeout(() => o.remove(), 1500);
+})();
 
 /* ---------- boot ---------- */
 applyTheme(); shell(); topBtn();

@@ -11,3 +11,52 @@ function reveal() {
     el.classList.add('rv'); RIO.observe(el);
   });
 }
+
+/* ---------- v4.1 · motion & touches ---------- */
+let LASTKEY = '', LASTI = -1, LASTPR = null;
+const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const CALM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function afterRender(r) {
+  // same screen re-drawn (e.g. picking an answer) → no entrance animation
+  const ses = r.v === 'session' && SES, key = location.hash + (ses ? ':' + SES.i : '');
+  document.body.classList.toggle('same', key === LASTKEY);
+  document.body.dataset.dir = ses && LASTI >= 0 && key !== LASTKEY ? (SES.i > LASTI ? 'fwd' : SES.i < LASTI ? 'back' : '') : '';
+  LASTKEY = key; LASTI = ses ? SES.i : -1;
+  // progress bar grows from where it was
+  const pr = $('.ses-top .pr i');
+  if (pr && LASTPR != null && !CALM()) { const w = pr.style.width; pr.style.transition = 'none'; pr.style.width = LASTPR; pr.offsetWidth; pr.style.transition = ''; pr.style.width = w; }
+  LASTPR = pr ? pr.style.width : null;
+  reveal();
+  if (FINE && !CALM()) { tilt(); spotlight(); }
+}
+// subject / summary cards lean toward the cursor
+function tilt() {
+  $$('#app .subj, #app .sumc').forEach(c => {
+    c.onpointermove = e => { const b = c.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5; c.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateY(-4px)`; c.style.setProperty('--mx', (x + .5) * 100 + '%'); c.style.setProperty('--my', (y + .5) * 100 + '%'); };
+    c.onpointerleave = () => { c.style.transform = ''; };
+  });
+}
+// soft light that follows the cursor on the hero
+function spotlight() {
+  const h = $('#app .hero'); if (!h) return;
+  h.onpointermove = e => { const b = h.getBoundingClientRect(); h.style.setProperty('--hx', e.clientX - b.left + 'px'); h.style.setProperty('--hy', e.clientY - b.top + 'px'); h.classList.add('lit'); };
+  h.onpointerleave = () => h.classList.remove('lit');
+}
+// ripple on buttons and answers
+addEventListener('pointerdown', e => {
+  if (CALM()) return;
+  const b = e.target.closest('.btn, .opt:not([disabled]), .chip, .seg button, .tabbar a, .nav a'); if (!b) return;
+  const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height) * 2.2, dot = document.createElement('span');
+  dot.className = 'rip'; dot.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+  if (getComputedStyle(b).position === 'static') b.style.position = 'relative';
+  b.style.overflow = 'hidden'; b.appendChild(dot); setTimeout(() => dot.remove(), 650);
+}, { passive: true });
+// header gets a shadow and tightens once you scroll
+addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 10), { passive: true });
+// short logo intro on the first visit of a browser session
+(() => {
+  if (CALM() || sessionStorage.getItem('mmr-intro')) return;
+  sessionStorage.setItem('mmr-intro', '1');
+  const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im">MMR</span><span class="it">Mid-Module Revision</span>';
+  document.body.appendChild(o); setTimeout(() => o.classList.add('out'), 950); setTimeout(() => o.remove(), 1500);
+})();
