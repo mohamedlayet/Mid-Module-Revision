@@ -97,7 +97,7 @@ ff = ''.join(f"@font-face{{font-family:'{n}';font-weight:{w};font-style:{st};fon
 css = ff + open(os.path.join(SRC, 'app.css'), encoding='utf-8').read()
 js = '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(SRC, '*.js'))))
 data_js = 'window.MMR=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
-icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C41E3A'/%3E%3Ctext x='32' y='43' font-family='Impact,Arial Narrow,sans-serif' font-size='26' fill='white' text-anchor='middle'%3EMMR%3C/text%3E%3C/svg%3E"
+icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23D8304C'/%3E%3Cstop offset='1' stop-color='%238E1430'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='12' fill='url(%23g)'/%3E%3Cpath d='M7.5 26.5h4.2l3.6-13 4.7 12.5 4.7-12.5 3.6 13h4.2' fill='none' stroke='white' stroke-width='3.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
 html = f"""<!doctype html>
 <html lang="ar" dir="rtl">
 <head>

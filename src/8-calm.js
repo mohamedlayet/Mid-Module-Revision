@@ -57,6 +57,6 @@ addEventListener('scroll', () => document.body.classList.toggle('scrolled', scro
 (() => {
   if (CALM() || sessionStorage.getItem('mmr-intro')) return;
   sessionStorage.setItem('mmr-intro', '1');
-  const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im">MMR</span><span class="it">Mid-Module Revision</span>';
+  const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im mark">' + LOGO + '</span><span class="it">Mid-Module Revision</span>';
   document.body.appendChild(o); setTimeout(() => o.classList.add('out'), 950); setTimeout(() => o.remove(), 1500);
 })();

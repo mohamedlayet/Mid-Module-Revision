@@ -97,20 +97,21 @@ const isDark = () => document.documentElement.dataset.theme === 'dark';
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (S.set.theme === 'auto') applyTheme(); });
 
 /* ---------- shell ---------- */
+const LOGO = '<svg class="lg" viewBox="0 0 40 40" aria-hidden="true"><path d="M7.5 26.5h4.2l3.6-13 4.7 12.5 4.7-12.5 3.6 13h4.2"/></svg>';
 const NAV = [['', 'الرئيسية', 'home'], ['sums', 'الملخصات والتأكيدات', 'book'], ['bank', 'بنك الأسئلة', 'qs'], ['review', 'المراجعة', 'review'], ['mistakes', 'غلطاتي', 'mist'], ['dash', 'الداشبورد', 'dash']];
 const TABS = [['', 'الرئيسية', 'home'], ['sums', 'الملخصات والتأكيدات', 'book'], ['bank', 'الأسئلة', 'qs'], ['review', 'المراجعة', 'review'], ['more', 'المزيد', 'more']];
 function shell() {
   document.body.insertAdjacentHTML('afterbegin', `
   <header class="top"><div class="top-in">
-    <a class="brand" href="#/" aria-label="Mid-Module Revision"><span class="mark">MMR</span><span><b>Mid-Module Revision</b><small>Foundation 2 · مراجعة الميد موديول</small></span></a>
+    <a class="brand" href="#/" aria-label="Mid-Module Revision"><span class="mark">${LOGO}</span><span><b>Mid-Module Revision</b><small>Foundation 2 · مراجعة الميد موديول</small></span></a>
     <nav class="nav" id="nav"></nav>
     <div class="tools"><button class="tbtn" id="b-brk" title="استراحة استغفار">${ic('leaf')}</button><button class="tbtn" id="b-search" title="بحث (Ctrl K)">${ic('search')}</button><button class="tbtn" id="b-theme" title="الثيم">${ic('moon')}</button></div>
   </div><div class="readbar"><i id="rbar"></i></div></header>
   <main id="app"></main>
-  <footer class="foot"><span class="disp">Mid-Module Revision</span><span>Foundation 2 · ${Q.length} سؤال · ${D.sums.length} ملخص</span><span class="by">Made by <b>Mohamed Ellayet</b></span></footer>
+  <footer class="foot"><span class="mark sm">${LOGO}</span><span class="disp">Mid-Module Revision</span><span>Foundation 2 · ${Q.length} سؤال · ${D.sums.length} ملخص</span><span class="by">Made with <i class="hrt">♥</i> by <b>Mohamed Ellayet</b></span></footer>
   <nav class="tabbar" id="tabbar"></nav>`);
   $('#b-search').onclick = palette; $('#b-brk').onclick = () => go('#/break');
-  $('#b-theme').onclick = () => { S.set.theme = isDark() ? 'light' : 'dark'; save(); applyTheme(); paintNav(); };
+  $('#b-theme').onclick = () => { S.set.theme = isDark() ? 'light' : 'dark'; save(); applyTheme(); paintNav(); $('#b-theme').classList.remove('spin'); void $('#b-theme').offsetWidth; $('#b-theme').classList.add('spin'); };
 }
 function paintNav() {
   const r = route().v; const dn = due().length, mi = mistakes().length;

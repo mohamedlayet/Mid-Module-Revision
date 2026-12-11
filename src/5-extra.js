@@ -152,6 +152,6 @@ function countUp(root) {
     const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); b.textContent = Math.round(to * e); if (k < 1) requestAnimationFrame(step); }; b.textContent = '0'; requestAnimationFrame(step); });
 }
 function topBtn() {
-  const b = document.createElement('button'); b.className = 'totop'; b.title = 'لفوق'; b.innerHTML = ic('up'); b.onclick = () => scrollTo({ top: 0, behavior: 'smooth' }); document.body.appendChild(b);
-  let raf = 0; addEventListener('scroll', () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; b.classList.toggle('on', scrollY > 900 && !document.body.classList.contains('in-session')); }); }, { passive: true });
+  const b = document.createElement('button'); b.className = 'totop'; b.title = 'لفوق'; b.innerHTML = ic('up') + '<svg class="tp" viewBox="0 0 44 44" aria-hidden="true"><rect x="1.5" y="1.5" width="41" height="41" rx="13" pathLength="100"/></svg>'; b.onclick = () => scrollTo({ top: 0, behavior: 'smooth' }); document.body.appendChild(b);
+  let raf = 0; addEventListener('scroll', () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; b.classList.toggle('on', scrollY > 900 && !document.body.classList.contains('in-session')); const mx = document.documentElement.scrollHeight - innerHeight; b.style.setProperty('--sp', mx > 0 ? Math.min(100, scrollY / mx * 100).toFixed(1) : 0); }); }, { passive: true });
 }
