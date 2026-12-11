@@ -1,0 +1,1862 @@
+{
+ "micro-1": {
+  "title": "Bacterial Cell Structure & Classification",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "1.1 Overview &amp; Fundamental Taxonomy"
+     },
+     {
+      "t": "p",
+      "h": "Microbiology is the branch of biological science concerned with organisms too small to be visualized with the naked eye, encompassing viruses, bacteria, fungi, and protozoa. The discipline is systematically divided into:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Virology</b>: The study of viruses (subdivided into General and Systemic Virology).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Bacteriology</b>: The study of bacteria (subdivided into General and Systemic Bacteriology).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Mycology</b>: The study of fungi.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "h": "Microorganisms are categorized by cellular organization into three fundamental groups:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Non-cellular entities</b>: Viruses (contain either DNA or RNA, never both, and lack cellular machinery).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Prokaryotes</b>: Bacteria (unicellular organisms with primitive nuclear structures).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Eukaryotes</b>: Fungi, protozoa, plants, animals, and humans (possess true membrane-bound nuclei and complex organelles).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.2 Prokaryotes vs. Eukaryotes Comparison"
+     },
+     {
+      "t": "p",
+      "h": "Understanding structural differences between prokaryotic and eukaryotic cells is foundational for clinical microbiology and antimicrobial therapeutics, as these differences form the principle of <b>Selective Toxicity</b>."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Prokaryotes (Bacteria)</b>",
+        "<b>Eukaryotes (Fungi, Animals, Humans)</b>",
+        "<b>Clinical / Exam Significance</b>"
+       ],
+       [
+        "<b>Major Representative Groups</b>",
+        "Bacteria, Archaea",
+        "Fungi, Protozoa, Plants, Animals, Humans",
+        "Determines cell target applicability"
+       ],
+       [
+        "<b>Cell Wall Presence</b>",
+        "Present in almost all (contains Peptidoglycan / Murein)",
+        "Absent in human/animal cells; present in fungi (chitin/glucan)",
+        "<b>DOCTOR'S EXAM ALERT</b>: Human cells lack cell walls entirely → prime antibiotic target!"
+       ],
+       [
+        "<b>Nuclear Structure</b>",
+        "No nuclear membrane, no nucleoli (Nucleoid region)",
+        "True double membrane-bound nucleus with nucleoli",
+        "Prokaryotic DNA is directly exposed in cytoplasm"
+       ],
+       [
+        "<b>Chromosomes</b>",
+        "Single circular chromosome",
+        "Multiple linear chromosomes with histones",
+        "Prokaryotic chromosome is supercoiled single double-stranded DNA"
+       ],
+       [
+        "<b>Replication Method</b>",
+        "Binary Fission",
+        "Mitotic division",
+        "Binary fission yields 2 identical daughter cells quickly"
+       ],
+       [
+        "<b>Ribosome Size &amp; Subunits</b>",
+        "<b>70S </b>(composed of <b>30S </b>and <b>50S</b> subunits)",
+        "<b>80S </b>(composed of <b>40S </b>and <b>60S</b> subunits)",
+        "<b>DOCTOR'S EXAM ALERT</b>: 70S vs 80S difference allows targeted bacterial protein inhibition"
+       ],
+       [
+        "<b>Mitochondria &amp; Organelles</b>",
+        "Absent (respiratory enzymes located on cell membrane)",
+        "Present (membrane-bound organelles)",
+        "Bacterial cell membrane handles electron transport"
+       ]
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "خلي بالك جداً من أرقام الـ Ribosomes! البكتيريا 70S والإنزيمات والأنشطة البروتينية بتعتمد على الـ 30S والـ 50S subunits. أما خلية الإنسان فهي 80S (40S + 60S). دي نقطة امتحانات قاتلة في الـ MCQs الخاصة بالـ Selective Toxicity!"
+     },
+     {
+      "t": "h3",
+      "h": "1.3 Microscopic Identification &amp; Staining Reactions"
+     },
+     {
+      "t": "p",
+      "h": "Bacterial visualization requires staining techniques due to the transparent nature of bacterial cytoplasm under light microscopy:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Simple Stains</b>: Methylene blue or crystal violet, used to assess basic morphology.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Gram Stain (Differential Stain)</b>: Divides almost all bacteria into two major taxonomic classes based on cell wall composition:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gram-Positive</b> <b>Bacteria</b>: Retain the primary crystal violet dye and appear <b>Violet / Purple </b>under light microscopy.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gram-Negative Bacteria</b>: Counterstained by safranin and appear <b>Pink / Red</b> under light microscopy.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Ziehl-Neelsen Stain (Acid-Fast Stain)</b>: Specifically utilized for organisms with high cell wall lipid content (mycolic acid), notably Mycobacterium tuberculosis.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "h": "<b>Gram Reaction Classifications</b>:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Gram-Positive Cocci (e.g., Staphylococcus, Streptococcus)",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gram-Positive Bacilli (e.g., Bacillus, Clostridium)",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gram-Negative Cocci (e.g., Neisseria)",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gram-Negative Bacilli (e.g., E. coli, Pseudomonas)",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.4 Bacterial Morphologies, Sizes &amp; Spatial Arrangements"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Dimensions</b>: Bacteria range in size from <b>0.2 to 8.0 µm</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Shape</b>: Maintained strictly by the rigid cell wall.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cocci</b>: Spherical or oval cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Bacilli</b>: Rod-shaped or cylindrical cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Spirals / Spirochetes</b>: Helical or corkscrew-shaped cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Vibrio</b>: Curved rod or comma-shaped cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Spatial Arrangements (Determined by the Plane of Cell Division)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Pairs: Diplococci (e.g., Streptococcus pneumoniae, Neisseria).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Chains: Streptococci (division in a single plane).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Grape-like Clusters: Staphylococci (division in multiple random planes).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Tetrads / Sarcina: Cubical packets of 4 or 8 cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Palisades / Chinese Letter Arrangement: Corynebacteria.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.5 Bacterial Cell Architecture: Essential vs. Non-Essential Structures"
+     },
+     {
+      "t": "p",
+      "h": "Bacterial structural components are categorized based on whether they are indispensable for bacterial viability:"
+     },
+     {
+      "t": "h4",
+      "h": "Essential Structures (Present in ALL Bacteria)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Cell Wall</b>: Protects against osmotic lysis and maintains cell morphology.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Cytoplasmic Membrane</b>: Semi-permeable phospholipid bilayer governing transport.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Bacterial Chromosome (Nucleoid)</b>: Single circular double-stranded DNA carrying essential genome.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Ribosomes (70S)</b>: Sites of protein translation.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Non-Essential Structures (Present in SOME Bacterial Species)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Capsule / Glycocalyx</b>: External protective layer.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Flagella</b>: Locomotory appendages.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Pili / Fimbriae</b>: Adherence and conjugation appendages.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Plasmids</b>: Extrachromosomal circular DNA carrying accessory genes.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Inclusion Bodies / Food Granules</b>: Storage depots (volutin/metaphosphate, glycogen).",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "<b>Endospores</b>: Highly resistant dormant structures formed under adverse environmental stress.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.6 In-Depth Breakdown of Surface &amp; Cell Envelope Components"
+     },
+     {
+      "t": "h4",
+      "h": "A. Capsule / Glycocalyx"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Location</b>: Viscous layer located outside the cell wall.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Chemical Composition</b>: <b>Polysaccharide </b>in almost all capsulated bacteria.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "Crucial Exception",
+      "h": "Bacillus anthracis (Anthrax bacillus) is the ONLY bacterium whose capsule is composed of a <b>Polypeptide (poly-D-glutamic</b> <b>acid)</b> instead of polysaccharide. دي أكتر استثناء الدكتور بيركز عليه في الامتحانات! متتلخبطش بين الاتنين!"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Staining Appearance</b>: Capsules do NOT stain with Gram stain; they appear as clear <b>unstained halos </b>surrounding purple or pink bacterial bodies against a dark background (or Indian ink background).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pathogenic Function</b>: Major <b>Virulence Factor</b>. Inhibits phagocytosis by masking surface receptors that would otherwise be recognized by host macrophages and neutrophils.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "B. Flagella"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Function</b>: Organ of motility. Enables chemotaxis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Composition</b>: Composed of helical protein subunits called <b>Flagellin</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Arrangement Patterns</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Monotrichous</b>: Single polar flagellum (e.g., Vibrio cholerae).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Lophotrichous</b>: Tuft of flagella at one pole.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Amphitrichous</b>: Single or multiple flagella at both opposing poles.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Peritrichous</b>: Flagella distributed all around the entire cell surface (e.g., E. coli, Proteus).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "C. Pili / Fimbriae"
+     },
+     {
+      "t": "p",
+      "h": "Hair-like proteinaceous appendages projecting from the cell surface (shorter and thinner than flagella). Classified into two distinct functional types:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Ordinary Pili (Common Pili /</b> <b>Adhesins / Colonization Antigens)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Function</b>: Mediate bacterial adherence to host cell epithelial receptors.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Significance</b>: Prevents mechanical flushing by body fluids (e.g., Neisseria gonorrhoeae and E. coli adhering to urinary tract epithelium).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Sex Pili</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Function</b>: Connect male donor (F⁺) cell to female recipient (F⁻) cell during horizontal gene transfer via <b>Conjugation</b>.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "D. Detailed Cell Wall Architecture: Gram-Positive vs. Gram-Negative"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Cell Wall Feature</b>",
+        "<b>Gram-Positive Cell Wall</b>",
+        "<b>Gram-Negative Cell Wall</b>",
+        "<b>Clinical / Pathological Impact</b>"
+       ],
+       [
+        "<b>Peptidoglycan (Murein) Layer</b>",
+        "<b>Thick</b>: Represents <b>50% of cell wall mass </b>(approximately <b>40 layers</b>)",
+        "<b>Thin</b>: Represents <b>5–10% of cell wall mass </b>(approximately <b>2 layers</b>)",
+        "Gives structural rigidity; target of Penicillin and Lysozyme"
+       ],
+       [
+        "<b>Teichoic Acid &amp; Lipoteichoic Acid</b>",
+        "Present (anchored to peptidoglycan or membrane)",
+        "Completely Absent",
+        "Major surface antigen in Gram-positives; induces inflammation"
+       ],
+       [
+        "<b>Outer Membrane</b>",
+        "Absent",
+        "Present (lipid bilayer structure)",
+        "Acts as selective permeability barrier in Gram- negatives"
+       ],
+       [
+        "<b>Porin Channels</b>",
+        "Absent",
+        "Present within outer membrane",
+        "Protein channels regulating nutrient/antibiotic diffusion"
+       ],
+       [
+        "<b>Lipopolysaccharide (LPS)</b>",
+        "Absent",
+        "Present on outer leaf of outer membrane (<b>Endotoxin</b>)",
+        "Triggers severe septic shock and fever upon bacterial cell death"
+       ],
+       [
+        "<b>Periplasmic Space</b>",
+        "Narrow or non-existent",
+        "Distinct fluid-filled space between inner membrane and outer membrane",
+        "Contains degrading enzymes like <b>β-lactamase</b> destroying penicillins"
+       ]
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "البكتيريا الوحيدة التي لا تمتلك جدار خلوي طبيعياً! خلي بالك من الاستثناء ده (Naturally Cell Wall Deficient) هي الـ <b>Mycoplasma</b>. لذلك الـ Penicillins والـ Cephalosporins لا تؤثر عليها تماماً لأنها بتستهدف الـ Cell Wall اللي مش موجود أساساً!"
+     },
+     {
+      "t": "h4",
+      "h": "E. Detailed Lipopolysaccharide (LPS / Endotoxin) Structure"
+     },
+     {
+      "t": "p",
+      "h": "The Gram-negative outer membrane contains LPS, which is composed of three covalently linked regions (from inner cell wall outward):"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Lipid A</b>: The inner toxic anchor embedded in the outer membrane. Released into host blood only when bacterial cells die and lyse. Triggers macro-phage release of IL-1 and TNF-α, leading to <b>Endotoxic Shock / Septic</b> <b>Shock </b>and high fever.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Polysaccharide Core</b>: Constant structural oligosaccharide containing heptoses and 2-keto-3-deoxyoctonate (KDO).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Somatic O-Antigen</b>: Outermost repeating polysaccharide chain. Highly variable between strains; serves as the primary serological target for identification.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "F. Bacterial Endospores"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition</b>: Highly resistant, metabolically dormant resting structures produced by specific Gram-positive bacilli (notably Bacillus and Clostridium species).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Trigger Condition</b>: Formed inside the bacterial cell when encountering unfavorable environmental stress (especially nutrient exhaustion/depletion).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Resistance Profile</b>: Extremely resistant to heat, desiccation, radiation, freezing, and chemical disinfectants due to dipicolinic acid and calcium ions in the spore coat.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics</b>:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Complex organic chemical drawing of peptidoglycan monomers (N-acetylglucosamine and N-acetylmuramic acid chemical ring structures) is NOT required to be drawn.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Detailed biochemical biosynthesis pathways of teichoic acids were skipped by the doctor.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exam Requirements &amp; Format Instructions</b>:",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition</b>: You MUST memorize percentages (<b>50% vs 5–10% peptidoglycan</b>), layer counts (<b>40 layers vs 2 layers</b>), and exact structural exceptions (Bacillus anthracis polypeptide capsule; Mycoplasma lack of cell wall)."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Diagram Requirements</b>: Diagrams of basic cell wall layers (Gram-positive vs Gram-negative) and flagellar arrangements (monotrichous, peritrichous, etc.) must be recognized for identification questions.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Core Definitions</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Prokaryotes = Bacteria (70S ribosomes, single circular chromosome, no nuclear membrane, peptidoglycan cell wall).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Eukaryotes = Humans/Fungi (80S ribosomes, multiple linear chromosomes, true nucleus).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Key Numbers &amp; Measurements</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Bacterial size: <b>0.2 – 8.0 µm</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Ribosomes: Prokaryote = <b>70S </b>(<b>30S + 50S</b>); Eukaryote = <b>80S </b>(<b>40S + 60S</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gram-positive cell wall peptidoglycan: <b>50% mass (~40 layers)</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gram-negative cell wall peptidoglycan: <b>5–10% mass (~2 layers)</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exam Alerts &amp; Exceptions (خلي بالك جداً!)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Capsule</b>: All polysaccharide EXCEPT Bacillus anthracis = <b>Polypeptide</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Naturally cell-wall deficient</b>: Mycoplasma (resistant to Penicillins).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gram stain colors</b>: Gram-positive = Violet/Purple; Gram-negative = Pink/Red.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Endotoxin</b>: <b>Lipid A </b>of LPS in Gram-negative outer membrane → causes septic shock upon bacterial death.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "micro-2": {
+  "title": "Bacterial Physiology & Genetics",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "1.1 Bacterial Physiology &amp; Binary Fission"
+     },
+     {
+      "t": "p",
+      "h": "Bacterial reproduction occurs exclusively through <b>Binary Fission</b>, an asexual reproductive mechanism where a single mother cell duplicates its genome and divides into two equal daughter cells identical to the parent."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Mechanism</b>: DNA replicates → cell elongates → a transverse septum grows inward from the cell envelope → cell wall completes → separation into two daughter cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Generation Time (Doubling Time)</b>: The time required for a bacterial population to double in number under optimal physical and chemical conditions. For most pathogenic medical bacteria, generation time is remarkably rapid: <b>20 to 60 minutes</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.2 In-Vitro Bacterial Growth Curve"
+     },
+     {
+      "t": "p",
+      "h": "When bacteria are inoculated into a closed liquid nutrient medium (batch culture), cell density plotted against time yields a classic 4-phase growth curve:"
+     },
+     {
+      "t": "dia",
+      "name": "growth",
+      "cap": "Bacterial growth curve · log cell number against time"
+     },
+     {
+      "t": "h4",
+      "h": "Detailed Phase Breakdown &amp; Exam Signatures"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Growth Curve Phase</b>",
+        "<b>Cell Division Activity</b>",
+        "<b>Metabolic &amp; Environmental Status</b>",
+        "<b>Clinical / Exam Significance</b>"
+       ],
+       [
+        "<b>1. Lag Phase</b>",
+        "<b>Zero Cell Division</b> (Ncells remains constant)",
+        "Bacteria adapt to new environment; active synthesis of RNA, enzymes, and cofactors required for replication.",
+        "<b>DOCTOR'S EXAM ALERT</b>: Phase of adaptation. No increase in cell count!"
+       ],
+       [
+        "<b>2. Logarithmic (Log / Exponential) Phase</b>",
+        "<b>Maximal, Rapid Cell Division</b> (Exponential growth)",
+        "Population doubles at a constant rapid rate. High metabolic rate.",
+        "<b>DOCTOR'S EXAM ALERT</b>: <b>BEST STAGE FOR ANTIBIOTIC ACTION! </b>Antibiotics like Penicillins work best on actively dividing cells."
+       ],
+       [
+        "<b>3. Stationary Phase</b>",
+        "<b>Growth Rate = Death Rate</b> (New Cells = Dying Cells)",
+        "Nutrients become exhausted; toxic metabolic waste accumulates. Viable cell count remains stable.",
+        "<b>DOCTOR'S EXAM ALERT</b>: <b>SPORES FIRST APPEAR HERE! </b>Adverse stress triggers sporulation (S for Spores in Stationary)."
+       ],
+       [
+        "<b>4. Decline (Death) Phase</b>",
+        "<b>Death Rate &gt; Growth Rate</b> (Dying Cells &gt; New Cells)",
+        "Severe nutrient starvation and lethal toxic accumulation. Population declines exponentially.",
+        "Viable bacterial counts plummet over time."
+       ]
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الدكتور أكد في التسجيل الصوتي على سؤالين امتحانات مشهورين جداً! نركز هنا جداً: 1. إيه هو الـ Phase اللي بيشتغل فيه المضاد الحيوي بأعلى كفاءة؟ الإجابة: <b>Log Phase</b> (Logarithmic Phase). 2. أورام الـ Spores بتظهر في أنهي Phase من الـ Growth؟ الإجابة Curve: <b>Stationary Phase</b> لأن في المرحلة دي بيبدأ ينقص الـ Nutrients وتزيد الـ Toxins فالكتيريا تلجأ للـ Sporulation (ربط دايماً الـ <b>S</b>pores بالـ <b>S</b>tationary phase!)."
+     },
+     {
+      "t": "h3",
+      "h": "1.3 Bacterial Genetics: The Genome Architecture"
+     },
+     {
+      "t": "p",
+      "h": "The bacterial genome comprises the total genetic material within the bacterial cell, consisting of:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Bacterial Chromosome</b>: The primary genetic material containing essential structural and metabolic genes required for survival. Single, circular, double-stranded DNA floating in the nucleoid.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Accessory Genetic Elements</b>: Non-essential DNA elements that confer survival advantages under specific conditions:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Plasmids</b>: Extrachromosomal DNA.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Bacteriophages</b>: Bacterial viruses integrated or multiplying within the cell.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Transposons</b>: Mobile genetic elements (\"jumping genes\").",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "خلي بالك البكتيريا تحتوي على <b>كل من DNA و RNA معاً </b>(DNA carries genome, RNA involved in translation). ده عكس الفيروسات تماماً اللي بيكون عندها إما DNA وإما RNA مستحيل يجتمعوا في فيروس واحد،!"
+     },
+     {
+      "t": "h3",
+      "h": "1.4 Plasmids: Structure, Classification &amp; Clinical Functions"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition</b>: Small, <b>extrachromosomal, double-stranded, circular DNA </b>molecules capable of autonomous replication independent of the host bacterial chromosome.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Full Structural Requirement</b>: Must be double-stranded (not single), circular (not linear), DNA (not RNA), and extrachromosomal.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Essentiality</b>: Plasmids carry <b>non-essential genes</b>—the bacterium survives without them in normal conditions, but plasmid genes provide specialized traits (e.g., antibiotic resistance).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Major Functional Classes of Plasmids"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Fertility Plasmids (F-Plasmids / F-Factor)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Contain <b>tra genes </b>that encode proteins for the assembly of the <b>Sex Pilus</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Cells containing the F-plasmid act as genetic donors (F⁺ cells); cells lacking it are recipients (F⁻ cells).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Mediates horizontal gene transfer via <b>Conjugation</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Resistance Plasmids (R-Factor Plasmids)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Carry genes coding for enzymes that degrade or modify antibiotics (e.g., β-lactamases, aminoglycoside-modifying enzymes).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Responsible for rapid horizontal dissemination of <b>Multi-Drug Resistance (MDR)</b> across bacterial species in hospital wards.",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Virulence Plasmids</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Carry genes encoding virulence factors such as toxins (e.g., enterotoxins), adhesins, or specialized pili.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Conjugative vs. Non-Conjugative Plasmids"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Conjugative (Transmissible) Plasmids</b>: Possess tra genes; self-transmissible between bacteria via sex pilus.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Non-Conjugative (Non-transmissible) Plasmids</b>: Lack tra genes; can only transfer if mobilized by a co-existing conjugative plasmid.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.5 Bacteriophages (Bacterial Viruses)"
+     },
+     {
+      "t": "p",
+      "h": "Bacteriophages are obligate intracellular viruses that specifically infect and replicate within bacterial hosts."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Structure</b>: Composed of a protein coat (Capsid) enclosing nucleic acid (DNA or RNA):",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Head</b>: Contains viral genome.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Sheath &amp; Tail</b>: Contractile tube facilitating nucleic acid injection.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Tail Fibers &amp; Base Plate</b>: Specifically bind to bacterial surface wall receptors.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "dia",
+      "name": "phage",
+      "cap": "Bacteriophage structure"
+     },
+     {
+      "t": "h4",
+      "h": "Lifecycle Types of Bacteriophages"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Lytic (Virulent) Phage</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infects host cell → commandeers host synthetic machinery → produces hundreds of progeny phages → <b>lyses and kills</b> <b>the bacterial cell</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Mechanism of DNA transfer: <b>Generalized Transduction</b> (via mis-assembly, where bacterial host DNA fragments are accidentally packaged inside the phage head).",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Lysogenic (Temperate) Phage</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infects host cell → viral DNA integrates into host chromosome, becoming a <b>Prophage</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Bacterial cell survives; prophage replicates passively during binary fission to all daughter cells.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Mechanism of DNA transfer: <b>Specialized Transduction</b> (via mis-release, where prophage excises imprecisely, taking adjacent bacterial host genes with it).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.6 Modes of Bacterial Gene Transfer"
+     },
+     {
+      "t": "p",
+      "h": "Bacteria undergo genetic alteration through two principal mechanisms:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Vertical Gene Transfer</b>: Inheritance of genes from parent to offspring generation via binary fission.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Horizontal Gene Transfer (HGT)</b>: Transfer of genetic material between different bacterial cells within the same generation, altering bacterial phenotypes.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Horizontal Gene Transfer (HGT)"
+     },
+     {
+      "t": "cards",
+      "cols": 3,
+      "items": [
+       {
+        "n": "1",
+        "h": "Transformation",
+        "b": "Free / Naked DNA taken up"
+       },
+       {
+        "n": "2",
+        "h": "Conjugation",
+        "b": "Sex Pilus cell contact"
+       },
+       {
+        "n": "3",
+        "h": "Transduction",
+        "b": "Bacteriophage vector"
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Comprehensive Comparison of HGT Mechanisms"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>HGT Mechanism</b>",
+        "<b>Donor Requirements</b>",
+        "<b>Transfer Vehicle / Bridge</b>",
+        "<b>Nature of Transferred Genetic Material</b>",
+        "<b>Clinical Impact / Examples</b>"
+       ],
+       [
+        "<b>1. Transformation</b>",
+        "Dying / Lysed bacterial cell releasing DNA",
+        "None (Direct uptake from liquid medium)",
+        "<b>Free / Naked bacterial DNA fragment</b> in environment",
+        "Uptake of capsular genes by Streptococcus pneumoniae"
+       ],
+       [
+        "<b>2. Conjugation</b>",
+        "Living Donor (F⁺ or R⁺ cell) possessing tra genes",
+        "<b>Sex Pilus</b> forming physical conjugation bridge",
+        "<b>Plasmid</b> (or integrated chromosomal DNA fragment)",
+        "Major route for rapid spread of Multi-Drug Resistance (MDR)"
+       ],
+       [
+        "<b>3. Transduction</b>",
+        "Infected bacterial cell lysed by phage",
+        "<b>Bacteriophage (Bacterial Virus)</b> vector",
+        "Bacterial DNA packaged inside phage head",
+        "Transfer of toxin genes or resistance traits via viral infection"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics</b>:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Advanced molecular protocols of laboratory-induced artificial transformation (e.g., electroporation, calcium chloride heat shock parameters) are excluded from written exam questions.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Transposon recombination enzyme structures (resolvase, transposase active sites) were skipped by the doctor.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exam Requirements &amp; Format Instructions</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Definitions</b>: You MUST provide exact verbatim definitions for <b>Binary Fission</b>, <b>Generation Time</b>, <b>Plasmid</b>, and <b>Prophage</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Distinctions</b>: Clearly distinguish between <b>Mis-assembly </b>(Lytic phage / Generalized Transduction) and <b>Mis-release </b>(Lysogenic phage / Specialized Transduction).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Bacterial Reproduction</b>: Binary fission (Yields 2 identical daughter cells; doubling time 20–60 min).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>4 Growth Curve Phases</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "1.",
+        "h": "<b>Lag</b>: Adaptation, enzyme synthesis, <b>NO cell division</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Log</b>: Rapid division, <b>BEST stage for Antibiotic Action</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Stationary</b>: New cells = Dying cells, nutrient depletion → <b>SPORES FIRST APPEAR HERE</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Decline</b>: Dying &gt; New, exponential cell death.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Plasmids</b>: Extrachromosomal <b>double-stranded circular DNA </b>carrying <b>non-essential </b>genes (F-factor for conjugation; R-factor for multi-drug resistance).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Horizontal Gene Transfer</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Transformation</b>: Uptake of <b>free/naked DNA</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Conjugation</b>: Transfer via <b>Sex Pilus </b>(F⁺ donor to F⁻ recipient).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Transduction</b>: Transfer via <b>Bacteriophage </b>vector (Lytic = Mis-assembly; Lysogenic = Mis-release).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "micro-3": {
+  "title": "Normal Flora, Virulence Factors & Antimicrobial Chemotherapy",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "1.1 Host-Microbe Relationships &amp; Bacterial Classifications"
+     },
+     {
+      "t": "p",
+      "h": "Bacteria interacting with human hosts are categorized into three distinct biological groups:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Saprophytic Bacteria</b>: Free-living environmental organisms that feed on dead or decaying organic matter. They do not infect living human tissue.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Pathogenic Bacteria</b>: True pathogens capable of causing tissue damage and clinical disease in healthy hosts.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Commensal Bacteria (Normal Body Flora)</b>: Organisms that colonize external or internal body surfaces (e.g., skin, colon, mucous membranes) without causing harm under physiological conditions, often conferring health benefits (e.g., vitamin K synthesis, competitive exclusion of pathogens).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.2 Opportunistic Pathogens &amp; Normally Sterile Tissues"
+     },
+     {
+      "t": "h4",
+      "h": "Opportunistic Pathogens (DOCTOR'S HIGH-YIELD DEFINITION)"
+     },
+     {
+      "t": "p",
+      "h": "Commensal flora organisms that are normally non-pathogenic but cause disease under specific predisposing conditions:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Lowered Host Immune Defenses</b>: Immunosuppression, HIV/AIDS, cancer chemotherapy, organ transplantation, uncontrolled diabetes mellitus, prolonged broad-spectrum antibiotic therapy.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Change in Natural</b> <b>Anatomical Habitat</b>: Translocation of commensal flora from its normal site to a foreign body site (e.g., Escherichia coli is normal commensal flora in the colon/stool, but if introduced into the urethra, it causes severe Urinary Tract Infection).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "تعريف الـ <b>Opportunistic Pathogen </b>بييجي نصاً في الامتحانات: \"Commensal bacteria capable of causing disease ONLY under certain conditions: 1. Lowered host immunity, 2. Change in natural habitat."
+     },
+     {
+      "t": "h4",
+      "h": "Normally Sterile Body Tissues"
+     },
+     {
+      "t": "p",
+      "h": "Healthy internal host tissues are completely free of any microorganisms:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Blood",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Brain &amp; Central Nervous System",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Cerebrospinal Fluid (CSF)",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Muscles &amp; Deep Tissues",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "أي وجود للبكتيريا في الـ Blood أو الـ CSF يعتبر حالة مرضية خطيرة جداً (Bacteremia / Meningitis) أو Contamination أثناء سحب العينة، لأن المكان ده طبيعياً <b>Sterile 100%</b>!"
+     },
+     {
+      "t": "h3",
+      "h": "1.3 Bacterial Virulence Factors"
+     },
+     {
+      "t": "p",
+      "h": "Virulence factors are specific cellular structures or extracellular products produced by bacteria that enable them to establish infection, invade tissue, and cause disease."
+     },
+     {
+      "t": "h4",
+      "h": "Bacterial Virulence Factors"
+     },
+     {
+      "t": "cards",
+      "cols": 4,
+      "items": [
+       {
+        "n": "1",
+        "h": "Adherence Factors",
+        "b": "Ordinary Pili"
+       },
+       {
+        "n": "2",
+        "h": "Antiphagocytic Factors",
+        "b": "Capsule, Protein A"
+       },
+       {
+        "n": "3",
+        "h": "Antigenic Variation",
+        "b": "Surface Shift"
+       },
+       {
+        "n": "4",
+        "h": "Toxin Production",
+        "b": "Exo vs Endotoxin"
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "1. Adherence Factors"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Ordinary Pili (Fimbriae)</b>: Surface hair-like adhesins that bind specifically to host cell membrane receptors.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Significance</b>: Prevents mechanical clearance by urine flow or mucosal peristalsis (e.g., Neisseria gonorrhoeae and E. coli adhering to urinary tract epithelium).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "2. Antiphagocytic Factors"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Capsule</b>: Hydrophilic outer layer masking surface structures, preventing recognition, ingestion, and destruction by host macrophages and neutrophils (e.g., Streptococcus pneumoniae, Neisseria meningitidis).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Wall Proteins</b>: <b>Protein A of Staphylococcus aureus</b>: Binds specifically to the Fc portion of IgG antibodies, inverting the antibody orientation and preventing Fc-receptor recognition by phagocytes.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "3. Antigenic Variation"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Bacteria dynamically alter their surface protein antigens to evade host neutralizing antibody responses (e.g., Neisseria gonorrhoeae, Borrelia recurrentis).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "4. Toxin Production: Exotoxins vs. Endotoxins"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الجدول ده هو <b>أهم جزء في المحاضرة الثالثة </b>وبييجي منه مقارنات وأسئلة MCQs كتير جداً!"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Exotoxins</b>",
+        "<b>Endotoxins</b>"
+       ],
+       [
+        "<b>Gene Location</b>",
+        "<b>Plasmid</b> or Bacteriophage DNA",
+        "<b>Bacterial Chromosome</b>"
+       ],
+       [
+        "<b>Chemical Nature</b>",
+        "<b>Proteins</b> (Enzymatic)",
+        "<b>Lipopolysaccharide (LPS / Lipid A)</b>"
+       ],
+       [
+        "<b>Production / Secretion</b>",
+        "Secreted actively by <b>LIVING</b> bacterial cells into surrounding medium",
+        "Integral part of cell wall; released ONLY upon <b>CELL DEATH &amp; LYSIS</b>"
+       ],
+       [
+        "<b>Bacterial Source</b>",
+        "Produced by both <b>Gram-Positive and Gram-Negative</b> bacteria",
+        "Produced strictly by <b>Gram-Negative</b> bacteria ONLY"
+       ],
+       [
+        "<b>Specificity of Action</b>",
+        "<b>Highly Specific</b> (e.g., Neurotoxins causing paralysis; Enterotoxins causing diarrhea)",
+        "<b>Non-Specific</b> (Triggers fever, hypotension, septic shock via IL-1 &amp; TNF-α)"
+       ],
+       [
+        "<b>Toxoid Conversion</b>",
+        "<b>CAN be converted into Toxoids</b> (treated with formalin to destroy toxicity while retaining immunogenicity for vaccines)",
+        "<b>CANNOT be converted into Toxoids</b>"
+       ],
+       [
+        "<b>Potency &amp; Toxicity</b>",
+        "Extremely potent in minute doses",
+        "Moderately toxic in higher doses"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Toxoid Definition</b>: An exotoxin treated with chemical agents (e.g., <b>Formalin</b>) that completely abolishes toxic activity while preserving full immunogenicity, utilized for active immunization/vaccination (e.g., Tetanus toxoid, Diphtheria toxoid).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.4 Antimicrobial Chemotherapy &amp; Pharmacology Concepts"
+     },
+     {
+      "t": "p",
+      "h": "Antimicrobial agents are chemical substances utilized to treat infectious diseases by targeting bacterial structures."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Bactericidal Drugs</b>: Antibiotics that directly <b>kill </b>bacterial cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Bacteriostatic Drugs</b>: Antibiotics that <b>inhibit bacterial multiplication </b>without killing them; cell clearance relies on host immune mechanisms.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Spectrum of Activity</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Broad-</b> <b>Spectrum</b>: Active against a wide variety of microorganisms (Gram-positives, Gram-negatives, anaerobes).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Narrow-Spectrum</b>: Active against one or very few specific bacterial groups (e.g., only Pseudomonas or only Gram-positive cocci).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Selective Toxicity</b>: The ability of an antibiotic to selectively kill or inhibit bacterial pathogens with minimal or no toxicity to host human cells. Achieved by targeting structures or metabolic pathways unique to bacteria (e.g., peptidoglycan cell wall, 70S ribosomes).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Criteria of an Ideal Antimicrobial Agent (DOCTOR'S 6 KEY CRITERIA)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "High <b>Selective Toxicity</b> (toxic to bacteria, completely non-toxic to host cells).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Bactericidal</b> activity preferred over bacteriostatic.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Broad-spectrum</b> activity preferred over narrow-spectrum for initial therapy.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Highly <b>diffusible</b> to distant anatomical body sites with a slow rate of excretion.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Bacteria do not readily develop <b>drug resistance</b> against it.",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "Associated with minimal or no side effects or <b>complications</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.5 The 5 Major Mechanisms of Antibiotic Action"
+     },
+     {
+      "t": "h4",
+      "h": "5 Major Mechanisms of Antibiotic Action"
+     },
+     {
+      "t": "cards",
+      "cols": 5,
+      "items": [
+       {
+        "n": "1",
+        "h": "Cell Wall Synthesis Inhibition",
+        "b": "Penicillins / Ceph"
+       },
+       {
+        "n": "2",
+        "h": "Cell Membrane Disruption",
+        "b": "Polymyxin / Colistin"
+       },
+       {
+        "n": "3",
+        "h": "Protein Synthesis",
+        "b": "30S / 50S"
+       },
+       {
+        "n": "4",
+        "h": "Nucleic Acid Synthesis",
+        "b": "DNA / RNA Gyrase"
+       },
+       {
+        "n": "5",
+        "h": "Metabolic Pathways",
+        "b": "Folic Acid (Sulfonamides)"
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Detailed Mechanism Breakdown &amp; Drug Examples"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Target Site / Mechanism</b>",
+        "<b>Primary Mechanism</b>",
+        "<b>Representative Antibiotic Classes / Examples</b>",
+        "<b>Selective Toxicity Basis</b>"
+       ],
+       [
+        "<b>1. Cell Wall Synthesis Inhibition</b>",
+        "Inhibits peptidoglycan cross-linking",
+        "<b>β-Lactams</b>: Penicillins, Cephalosporins. <b>Non-β-Lactams</b>: Vancomycin, Bacitracin.",
+        "<b>Highest Selective Toxicity</b>; human host cells lack cell walls entirely!"
+       ],
+       [
+        "<b>2. Cell Membrane Function Disruption</b>",
+        "Alters membrane permeability leading to cell leakage",
+        "<b>Polymyxins, Colistin</b>.",
+        "Lower selective toxicity; used primarily for resistant Gram-negatives."
+       ],
+       [
+        "<b>3. Protein Synthesis Inhibition (70S Ribosome)</b>",
+        "Binds 30S or 50S ribosomal subunits to block translation",
+        "<b>30S Subunit</b>: Aminoglycosides (Gentamicin), Tetracyclines. <b>50S Subunit</b>: Macrolides (Erythromycin), Chloramphenicol.",
+        "Targets bacterial 70S ribosomes while sparing human eukaryotic 80S ribosomes."
+       ],
+       [
+        "<b>4. Nucleic Acid Synthesis Inhibition</b>",
+        "Inhibits DNA gyrase or RNA polymerase",
+        "<b>DNA Gyrase</b>: Fluoroquinolones (Ciprofloxacin, Levofloxacin). <b>RNA Polymerase</b>: Rifampicin.",
+        "Targets bacterial enzymes regulating DNA supercoiling or transcription."
+       ],
+       [
+        "<b>5. Competitive Inhibition of Metabolic Pathways</b>",
+        "Competitive inhibition of folic acid pathway",
+        "<b>Sulfonamides</b> (competes with para- aminobenzoic acid / PABA).",
+        "Humans absorb preformed dietary folic acid; bacteria must synthesize it."
+       ]
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "خلي بالك الدكتور قسم الـ Ribosomal Subunit Drugs الحاجات اللي شغالين على الـ *: بطريقة منظمة جداً <b>30S subunit</b>: <b>A</b>minoglycosides &amp; <b>T</b>etracyclines (<b>AT</b> 30!). * الحاجات اللي شغالين على الـ <b>50S subunit</b>: <b>M</b>acrolides (Erythromycin) &amp; <b>C</b>hloramphenicol."
+     },
+     {
+      "t": "h3",
+      "h": "1.6 Mechanisms of Antibiotic Resistance"
+     },
+     {
+      "t": "p",
+      "h": "Bacterial populations develop resistance through four major biochemical mechanisms:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Enzymatic Inactivation of Drug</b>: Production of enzymes that hydrolyze or modify antibiotics (e.g., β-lactamase destroying Penicillin).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Decreased Permeability / Entry Block</b>: Loss or modification of outer membrane porin channels, preventing drug entry.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Target Site Alteration</b>: Mutation or chemical modification of bacterial target structure (e.g., altered Penicillin-Binding Proteins in MRSA, altered 30S ribosome).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Active Efflux</b> <b>Pumps</b>: Membrane transport pumps actively pumping antibiotics out of the bacterial cytoplasm.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Spread of Resistance</b>: Accelerated by horizontal transfer of <b>R-plasmids </b>via conjugation, transformation, or transduction.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "1.7 Major Complications of Antibiotic Therapy"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Development of Bacterial Resistance</b>: Inappropriate antibiotic overuse selects for resistant strains.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Organ Toxicity</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Ototoxicity &amp; Nephrotoxicity</b>: Associated with Aminoglycosides.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Bone Marrow Suppression</b>: Associated with Chloramphenicol.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>GI Distress /</b> <b>Hepatotoxicity</b>: Associated with various broad-spectrum agents.",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Hypersensitivity Reactions (Allergy)</b>: Severe allergic reactions (e.g., Penicillin-induced anaphylactic shock). Requires <b>Skin Test </b>prior to administration!",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Superinfection (Overgrowth)</b>: Eradication of normal body flora by broad-spectrum antibiotics leads to secondary infection by opportunistic pathogens (e.g., Candida albicans oral thrush or pseudomembranous colitis caused by Clostridium difficile).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics</b>:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Advanced pharmacokinetics (dosing intervals, drug clearance kinetics, area under curve AUC/MIC ratios) were explicitly stated by the doctor as Pharma topics and excluded from microbiology exam essays.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Complex molecular biochemical structures of macrolide lactone rings do not need to be drawn.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exam Requirements &amp; Format Instructions</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exotoxins vs. Endotoxins Comparison</b>: Must be memorized thoroughly as a table format for MCQs and identification questions.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Selective Toxicity</b>: Must be clearly articulated in terms of structural differences (Cell Wall, 70S vs 80S ribosomes, Folic Acid pathway).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Normal Flora &amp; Opportunistic Pathogens</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Commensals cause disease ONLY under:",
+        "lv": 0
+       },
+       {
+        "mk": "1.",
+        "h": "Immunosuppression,",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "Change in habitat (e.g., E. coli stool → UTI).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Sterile sites: <b>Blood, Brain, CSF, Muscle</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Virulence Factors</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Ordinary Pili</b>: Adherence to urinary tract (N. gonorrhoeae, E. coli).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Capsule</b>: Antiphagocytic (S. pneumoniae).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Protein A</b>: S. aureus cell wall protein binding Fc of IgG.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Exotoxin vs. Endotoxin</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Exotoxin: Plasmid gene, <b>Protein</b>, secreted by living Gram+ &amp; Gram-, <b>Toxoidable </b>(with Formalin), specific action.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Endotoxin: Chromosome gene, <b>Lipid A (LPS)</b>, cell wall part of Gram- only, released on death, <b>Non-toxoidable</b>, causes septic shock.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Antibiotic Mechanisms</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Wall</b>: Penicillins, Cephalosporins, Vancomycin.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Membrane</b>: Colistin, Polymyxin.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>30S Ribosome</b>: Aminoglycosides, Tetracyclines.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>50S Ribosome</b>: Macrolides (Erythromycin), Chloramphenicol.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>DNA/RNA</b>: Fluoroquinolones (Ciprofloxacin), Rifampicin.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Folic Acid</b>: Sulfonamides (compete with PABA).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

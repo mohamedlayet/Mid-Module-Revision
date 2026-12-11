@@ -1,0 +1,497 @@
+[
+ {
+  "id": "micro-1-gh1",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "What is the method of reproduction in bacteria?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Meiosis"
+   },
+   {
+    "l": "B",
+    "t": "Mitosis"
+   },
+   {
+    "l": "C",
+    "t": "Binary Fission"
+   },
+   {
+    "l": "D",
+    "t": "Budding"
+   }
+  ],
+  "a": "C",
+  "x": "Emphasized repeatedly in lecture transcript: \" البكتيريا مش بتنقسم لمايوزيس ولا مايتوزيس خالص، بتتقسم بحاجة اسمها الباينري فيجن!\"",
+  "doc": 1
+ },
+ {
+  "id": "micro-1-gh2",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Which of the following bacteria possesses a capsule composed of Polypeptide rather than Polysaccharide?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Streptococcus pneumoniae"
+   },
+   {
+    "l": "B",
+    "t": "Bacillus anthracis"
+   },
+   {
+    "l": "C",
+    "t": "Neisseria meningitidis"
+   },
+   {
+    "l": "D",
+    "t": "Escherichia coli"
+   }
+  ],
+  "a": "B",
+  "x": "Explicitly flagged as a high-yield exam trap. All bacterial capsules are polysaccharide except Anthrax bacillus which is polypeptide.",
+  "doc": 1
+ },
+ {
+  "id": "micro-1-gh3",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Which bacterial genus is naturally deficient of a cell wall?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Mycobacterium"
+   },
+   {
+    "l": "B",
+    "t": "Mycoplasma"
+   },
+   {
+    "l": "C",
+    "t": "Staphylococcus"
+   },
+   {
+    "l": "D",
+    "t": "Bacillus"
+   }
+  ],
+  "a": "B",
+  "x": "Flagged as a classic exam question testing why beta-lactam antibiotics are completely ineffective against Mycoplasma.",
+  "doc": 1
+ },
+ {
+  "id": "micro-1-gp1",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "A Gram-negative bacterial pathogen releases a toxin upon cell lysis that causes high fever and endotoxic shock in a hospitalized patient. Which component of the cell envelope is directly responsible for this toxicity?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Teichoic acid"
+   },
+   {
+    "l": "B",
+    "t": "Somatic O-antigen"
+   },
+   {
+    "l": "C",
+    "t": "Lipid A"
+   },
+   {
+    "l": "D",
+    "t": "Polysaccharide core"
+   }
+  ],
+  "a": "C",
+  "x": "Lipid A is the toxic, hydrophobic anchor component of Lipopolysaccharide (LPS / Endotoxin) embedded in the outer membrane of Gram-negative cell walls. It triggers massive cytokine release (IL-1, TNF-α) causing septic shock."
+ },
+ {
+  "id": "micro-1-gp2",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "What percentage of the cell wall mass is occupied by peptidoglycan in Gram-positive bacteria compared to Gram-negative bacteria?",
+  "o": [
+   {
+    "l": "A",
+    "t": "10% in Gram-positive; 90% in Gram-negative"
+   },
+   {
+    "l": "B",
+    "t": "50% (40 layers) in Gram-positive; 5–10% (2 layers) in Gram-negative"
+   },
+   {
+    "l": "C",
+    "t": "100% in both bacterial classes"
+   },
+   {
+    "l": "D",
+    "t": "5–10% in Gram-positive; 50% in Gram-negative"
+   }
+  ],
+  "a": "B",
+  "x": "Gram-positive cell walls consist of a thick peptidoglycan meshwork (up to 40 layers, ~50% mass), whereas Gram-negative walls have a thin 2-layer peptidoglycan sheet (5–10% mass) surrounded by an outer membrane."
+ },
+ {
+  "id": "micro-1-gp3",
+  "lec": "micro-1",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "Which appendages enable Neisseria gonorrhoeae to firmly adhere to the human urethral epithelium and resist mechanical flushing by urine flow?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Flagella"
+   },
+   {
+    "l": "B",
+    "t": "Sex Pili"
+   },
+   {
+    "l": "C",
+    "t": "Ordinary Pili (Fimbriae)"
+   },
+   {
+    "l": "D",
+    "t": "Endospores"
+   }
+  ],
+  "a": "C",
+  "x": "Ordinary pili act as colonization adhesins that bind specifically to host epithelial cell receptors, establishing infection in anatomical sites subject to fluid movement like the urinary tract."
+ },
+ {
+  "id": "micro-2-gh1",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "In which phase of the bacterial growth curve do bacterial endospores first appear?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Lag Phase"
+   },
+   {
+    "l": "B",
+    "t": "Logarithmic Phase"
+   },
+   {
+    "l": "C",
+    "t": "Stationary Phase"
+   },
+   {
+    "l": "D",
+    "t": "Decline Phase"
+   }
+  ],
+  "a": "C",
+  "x": "Highlighted as an explicit exam question: \" الـ Spores بنشوفها في الـ Stationary phase لأن الإنسانيات والأكل بيقل والتوكسينز بتزيد بتبدأ البكتيريا تعمل Spores.\"",
+  "doc": 1
+ },
+ {
+  "id": "micro-2-gh2",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "At which stage of bacterial growth are antibiotics most effective against bacterial populations?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Lag Phase"
+   },
+   {
+    "l": "B",
+    "t": "Log Phase"
+   },
+   {
+    "l": "C",
+    "t": "Stationary Phase"
+   },
+   {
+    "l": "D",
+    "t": "Death Phase"
+   }
+  ],
+  "a": "B",
+  "x": "Emphasized in transcript: \" الـ Log phase هو ده الـ Best stage for antibiotic action لأن البكتيريا بتبقى Actively multiplying.\"",
+  "doc": 1
+ },
+ {
+  "id": "micro-2-gh3",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Horizontal gene transfer involving direct cell-to-cell contact via a sex pilus is termed:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Transformation"
+   },
+   {
+    "l": "B",
+    "t": "Transduction"
+   },
+   {
+    "l": "C",
+    "t": "Conjugation"
+   },
+   {
+    "l": "D",
+    "t": "Transposition"
+   }
+  ],
+  "a": "C",
+  "x": "Must know that conjugation requires physical contact mediated by sex pilus encoded by tra genes on F-plasmids.",
+  "doc": 1
+ },
+ {
+  "id": "micro-2-gp1",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "Which statement accurately describes a bacterial plasmid?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Single-stranded linear RNA carrying essential respiratory genes"
+   },
+   {
+    "l": "B",
+    "t": "Extrachromosomal double-stranded circular DNA carrying non-essential genes"
+   },
+   {
+    "l": "C",
+    "t": "Linear double-stranded DNA located inside the bacterial nucleoid"
+   },
+   {
+    "l": "D",
+    "t": "Non-replicating protein structure coding for flagellin"
+   }
+  ],
+  "a": "B",
+  "x": "Plasmids are defined strictly as extrachromosomal, double-stranded, circular DNA molecules that replicate autonomously and carry non-essential accessory genes (e.g., R-factors)."
+ },
+ {
+  "id": "micro-2-gp2",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "Generalized transduction by a lytic bacteriophage occurs primarily as a result of which molecular error?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Mis-release of integrated prophage during excision"
+   },
+   {
+    "l": "B",
+    "t": "Mis-assembly during phage packaging, incorporating host bacterial DNA into the viral head"
+   },
+   {
+    "l": "C",
+    "t": "Formation of a sex pilus bridge between donor and recipient cells"
+   },
+   {
+    "l": "D",
+    "t": "Active uptake of free environmental DNA fragments"
+   }
+  ],
+  "a": "B",
+  "x": "Lytic phages fragment host bacterial DNA during replication. During viral assembly, fragments of bacterial host chromosome are accidentally packaged into phage capsids (mis-assembly)."
+ },
+ {
+  "id": "micro-2-gp3",
+  "lec": "micro-2",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "During the Lag phase of bacterial growth, what is the activity status of the bacterial population?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Rapid exponential cell division and cell count doubling"
+   },
+   {
+    "l": "B",
+    "t": "Equal rates of cell division and cell death"
+   },
+   {
+    "l": "C",
+    "t": "Adaptation to new environment with active enzyme synthesis but ZERO cell division"
+   },
+   {
+    "l": "D",
+    "t": "Net reduction in population due to toxic accumulation"
+   }
+  ],
+  "a": "C",
+  "x": "The Lag phase represents a period of metabolic adjustment where bacteria synthesize enzymes required for growth without undergoing actual cell division."
+ },
+ {
+  "id": "micro-3-gh1",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Which virulence factor allows Staphylococcus aureus to inhibit phagocytosis by binding the Fc portion of IgG antibodies?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Capsule"
+   },
+   {
+    "l": "B",
+    "t": "Protein A"
+   },
+   {
+    "l": "C",
+    "t": "Ordinary Pili"
+   },
+   {
+    "l": "D",
+    "t": "Endotoxin"
+   }
+  ],
+  "a": "B",
+  "x": "Highlighted in transcript: \" الـ Protein A ده سيل وول بروتين موجود في الـ Staph aureus بيمسك في الـ Fc portion بتاع الـ IgG فيمنع الـ Phagocytosis.\"",
+  "doc": 1
+ },
+ {
+  "id": "micro-3-gh2",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Which of the following toxins is an integral part of the Gram-negative cell wall and cannot be converted into a toxoid?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Diphtheria toxin"
+   },
+   {
+    "l": "B",
+    "t": "Tetanus toxin"
+   },
+   {
+    "l": "C",
+    "t": "Endotoxin (Lipopolysaccharide)"
+   },
+   {
+    "l": "D",
+    "t": "Botulinum toxin"
+   }
+  ],
+  "a": "C",
+  "x": "Explicitly highlighted as a major distinction between exotoxins (protein, toxoidable) and endotoxins (LPS, non-toxoidable).",
+  "doc": 1
+ },
+ {
+  "id": "micro-3-gh3",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Doctor-hinted",
+  "q": "Which antibiotic inhibits bacterial protein synthesis by specifically targeting the 30S ribosomal subunit?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Erythromycin"
+   },
+   {
+    "l": "B",
+    "t": "Chloramphenicol"
+   },
+   {
+    "l": "C",
+    "t": "Gentamicin (Aminoglycoside)"
+   },
+   {
+    "l": "D",
+    "t": "Ciprofloxacin"
+   }
+  ],
+  "a": "C",
+  "x": "Aminoglycosides and Tetracyclines target 30S; Macrolides and Chloramphenicol target 50S.",
+  "doc": 1
+ },
+ {
+  "id": "micro-3-gp1",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "A patient undergoing long-term broad-spectrum antibiotic therapy develops white patches on their tongue (oral thrush) due to Candida albicans overgrowth. What complication of antibiotic therapy has occurred?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Direct organ ototoxicity"
+   },
+   {
+    "l": "B",
+    "t": "Superinfection"
+   },
+   {
+    "l": "C",
+    "t": "Endotoxic shock"
+   },
+   {
+    "l": "D",
+    "t": "Immediate hypersensitivity"
+   }
+  ],
+  "a": "B",
+  "x": "Broad-spectrum antibiotics destroy protective normal commensal flora, allowing opportunistic pathogens like Candida to overgrow and cause superinfection."
+ },
+ {
+  "id": "micro-3-gp2",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "What chemical agent is utilized to convert an exotoxin into a non-toxic but immunogenic toxoid for vaccine preparation?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Penicillin"
+   },
+   {
+    "l": "B",
+    "t": "Formalin"
+   },
+   {
+    "l": "C",
+    "t": "Crystal violet"
+   },
+   {
+    "l": "D",
+    "t": "Alcohol"
+   }
+  ],
+  "a": "B",
+  "x": "Formalin treatment alters the toxic subunit of protein exotoxins while preserving antigenic epitopes, producing toxoids suitable for safe vaccination."
+ },
+ {
+  "id": "micro-3-gp3",
+  "lec": "micro-3",
+  "src": "guide",
+  "tag": "Predicted MCQ",
+  "q": "Sulfonamides exhibit selective toxicity against bacteria by competitively inhibiting which metabolic process?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Peptidoglycan cross-linking"
+   },
+   {
+    "l": "B",
+    "t": "Bacterial DNA gyrase activity"
+   },
+   {
+    "l": "C",
+    "t": "Folic acid synthesis by competing with PABA"
+   },
+   {
+    "l": "D",
+    "t": "50S ribosomal translation"
+   }
+  ],
+  "a": "C",
+  "x": "Sulfonamides structurally resemble para-aminobenzoic acid (PABA) and competitively inhibit folic acid synthesis. Humans absorb folic acid from diet and lack this synthetic pathway."
+ }
+]

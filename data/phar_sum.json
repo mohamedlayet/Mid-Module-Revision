@@ -1,0 +1,1405 @@
+{
+"phar": {
+"title": "Pharmacology · Pharmacodynamics & Pharmacokinetics",
+"credit": "Designed and compiled by Mohamed Ellayet",
+"intro": "Dr. Manar’s emphasized points · exact definitions · formulas · MCQ traps",
+"secs": [
+{
+"name": "Must Memorize",
+"ar": "احفظوه صم",
+"kind": "must",
+"sub": "Definitions, classes and lists the doctor asked for word for word. Learn each one exactly as written.",
+"blocks": [
+{
+"t": "h3",
+"h": "PK vs PD",
+"meta": [
+"Slide 3",
+"Doctor: know both definitions"
+],
+"star": true
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "PK",
+"h": "Pharmacokinetics (PK)",
+"b": "<b>What the body does to the drug</b>, or movement of the drug in the body. It studies <b>ADME</b>: Absorption, Distribution, Metabolism, Excretion.",
+"meta": []
+},
+{
+"n": "PD",
+"h": "Pharmacodynamics (PD)",
+"b": "<b>What the drug does to the body</b>, or the effect of the drug. It studies the <b>mechanism of drug action</b> and pharmacological effects.",
+"meta": []
+}
+]
+},
+{
+"t": "must",
+"h": "Receptor",
+"b": "A <b>chemically reactive (chemosensitive) macromolecule, protein in nature</b>, present <b>inside or on the surface of the cell</b>. Can be <b>stimulated by agonist</b> drugs and <b>blocked by antagonist</b> drugs.",
+"meta": [
+"Slide 59",
+"Doctor: memorize word for word"
+]
+},
+{
+"t": "quote",
+"h": "تعريف الريسبتور احفظوه صم، عبارة عن بروتين على السطح أو جوة الخلية"
+},
+{
+"t": "h3",
+"h": "Four receptor classes + example",
+"meta": [
+"Slide 59"
+],
+"star": true
+},
+{
+"t": "dia",
+"name": "receptors4",
+"cap": ""
+},
+{
+"t": "quote",
+"h": "أشكال وأصناف المستقبلات والأمثلة عليها تحفظوها صم، كل نوع بالمثال بتاعه"
+},
+{
+"t": "h3",
+"h": "Core pharmacodynamic definitions",
+"meta": [
+"Slide 60",
+"Doctor: memorize word for word"
+],
+"star": true
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "01",
+"h": "Affinity",
+"b": "The ability of the drug to <b>associate and fit onto the receptor</b> forming a drug–receptor complex.",
+"meta": []
+},
+{
+"n": "02",
+"h": "Intrinsic activity",
+"b": "The ability of the drug–receptor complex to <b>evoke a response</b>.",
+"meta": []
+},
+{
+"n": "03",
+"h": "Efficacy",
+"b": "The <b>magnitude of response</b> a drug causes when it interacts with a receptor. Measured by <b>Emax</b>.",
+"meta": []
+},
+{
+"n": "04",
+"h": "Potency",
+"b": "The <b>amount of drug necessary</b> to produce a given magnitude of response. Usually <b>EC50</b> is used: the concentration of a drug producing <b>50% of the maximum effect</b>.",
+"meta": []
+}
+]
+},
+{
+"t": "quote",
+"h": "الأربع تعريفات دول احفظوهم صم: Affinity, Intrinsic activity, Efficacy, Potency"
+},
+{
+"t": "dia",
+"name": "graded",
+"cap": "Graded dose–response: effect of various doses of a drug <b>on an individual</b>. Potency &amp; efficacy are read from this curve."
+},
+{
+"t": "note",
+"h": "Read the curve",
+"b": "<b>Potency</b> → look at EC50 (left–right). Drug A has the lower EC50, so A is <b>more potent</b> than B.\n<b>Efficacy</b> → look at Emax (height). A and B reach the same Emax: <b>equal efficacy</b>.\nThe <b>partial agonist</b> plateaus lower: <b>low efficacy</b> even at full occupancy.",
+"meta": [
+"From the slides"
+]
+},
+{
+"t": "trick",
+"h": "“More potent” does <b>not</b> mean “more effective”. Potency = EC50 (dose needed); efficacy = Emax (maximum response)."
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "G",
+"h": "Graded dose–response",
+"b": "Describes the effect of various doses of a drug <b>on an individual</b>. Potency &amp; efficacy can be deduced from it.",
+"meta": [
+"From the slides"
+]
+},
+{
+"n": "Q",
+"h": "Quantal dose–response",
+"b": "Shows the effect of various doses of a drug <b>on population individuals</b>: the doses that produce a given effect in a population. Gives ED50, TD50, LD50.",
+"meta": [
+"From the slides"
+]
+}
+]
+},
+{
+"t": "h3",
+"h": "Doses &amp; therapeutic index",
+"meta": [
+"Slides 63, 74"
+],
+"star": false
+},
+{
+"t": "table",
+"cap": "Three doses",
+"meta": [
+"Slide 74",
+"Doctor: know these definitions"
+],
+"rows": [
+[
+"<b>Therapeutic dose</b>",
+"the average dose given to adult patient to produce therapeutic effect"
+],
+[
+"<b>Maximal tolerated dose</b>",
+"the largest dose of drug that can be taken safely"
+],
+[
+"<b>Toxic or lethal dose</b>",
+"the dose that produces toxicity or death"
+]
+],
+"nohead": true
+},
+{
+"t": "dia",
+"name": "quantal",
+"cap": "Quantal curve: doses that produce a given effect <b>in a population</b>."
+},
+{
+"t": "note",
+"h": "From the quantal curve",
+"b": "<b>ED50</b> = dose at which 50% of subjects exhibit a therapeutic response to a drug\n<b>TD50</b> = dose at which 50% of subjects experience a toxic response\n<b>LD50</b> = dose at which 50% of subjects die",
+"meta": [
+"Slide 63"
+]
+},
+{
+"t": "must",
+"h": "Therapeutic Index (TI) = Margin of Safety",
+"formula": [
+"TI",
+"LD50",
+"ED50"
+],
+"b": "<b>Higher TI = safer</b> (e.g. penicillin). <b>Lower TI = greater possibility of toxicity</b> (e.g. warfarin).",
+"meta": []
+},
+{
+"t": "note",
+"h": "TI in the Pharmacodynamics 2 deck",
+"b": "<b>LD50</b> = lethal dose to 50% of the population in animal experiments; <b>ED50</b> = the effective dose in 50% of animals.\n<b>TI is a measure of a drug’s safety</b>: the lower the TI, the greater the possibility of toxicity; the higher the TI, the safer the drug.",
+"meta": [
+"From the slides"
+]
+},
+{
+"t": "quote",
+"h": "يجيلكم اللعب في شكل المعادلة كـ MCQ ويطلب الأمان بين دوائين"
+},
+{
+"t": "trick",
+"h": "Doctor’s MCQ: <b>Therapeutic index equals</b> ED50/LD50 · ED50 + LD50 · <b>LD50/ED50 ✔</b>. Expect the equation to be flipped, or asked as “safety between two drugs”: the drug with the higher LD50/ED50 is safer."
+},
+{
+"t": "h3",
+"h": "Agonists vs antagonists",
+"meta": [
+"Slides 65, 66"
+],
+"star": false
+},
+{
+"t": "table",
+"must": true,
+"cap": "Agonist · competitive antagonist · partial agonist",
+"meta": [
+"Doctor: the whole table, with examples"
+],
+"rows": [
+[
+"Drug type",
+"Affinity",
+"Efficacy (intrinsic activity)",
+"Dissociation",
+"Example"
+],
+[
+"<b>Agonist</b>",
+"Affinity",
+"++++",
+"Rapid",
+"Acetylcholine"
+],
+[
+"<b>Competitive antagonist</b>",
+"Affinity",
+"No efficacy",
+"Slow",
+"Atropine"
+],
+[
+"<b>Partial agonist</b>",
+"Affinity",
+"Low efficacy",
+"Moderate",
+"Nicotine (low dose)"
+]
+]
+},
+{
+"t": "h3",
+"h": "Competitive vs non-competitive",
+"meta": [
+"Slide 66",
+"Doctor: definition only, no examples"
+],
+"star": false
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Competitive antagonist",
+"b": "- Both agonist and antagonist <b>compete for the same receptor</b>.\n- Antagonist prevents the effect of the agonist.\n- <b>Reversed</b> by increasing the agonist concentration.\n- <b>↓ potency</b> of the agonist (EC50 ↑): curve shifts right.",
+"meta": []
+},
+{
+"n": "",
+"h": "Non-competitive antagonist",
+"b": "- Both agonist and antagonist act on the same receptor.\n- Antagonist makes the receptor <b>insensitive</b> to the agonist.\n- <b>Not reversed</b> by increasing the agonist concentration.\n- <b>↓ efficacy</b> of the agonist (Emax ↓): curve shifts down.",
+"meta": []
+}
+]
+},
+{
+"t": "dia",
+"name": "antag",
+"cap": "Redrawn for understanding: right shift = lower potency; down shift = lower efficacy."
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Reversible vs irreversible",
+"b": "Non-competitive is either <b>reversible</b> (binds reversibly, ends by metabolism, short; e.g. succinylcholine) or <b>irreversible</b> (binds covalently, ends by re-synthesis of new receptors, long; e.g. organophosphorus compounds).",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Other antagonists",
+"b": "<b>Inverse agonist</b>: binds the agonist’s receptor, opposite response (H1 blockers). <b>Physiological</b>: adrenaline vs histamine allergic reactions. <b>Chemical</b>: sodium bicarbonate neutralizes gastric acid.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+}
+]
+},
+{
+"t": "h3",
+"h": "Clinical terms &amp; reactions",
+"meta": [
+"Slides 78, 80, 84, 88"
+],
+"star": false
+},
+{
+"t": "cards",
+"cols": 3,
+"items": [
+{
+"n": "01",
+"h": "Tolerance",
+"b": "Failure of responsiveness to the usual dose of a drug.",
+"meta": [
+"Slide 78"
+]
+},
+{
+"n": "02",
+"h": "Tachyphylaxis",
+"b": "Acute rapid development of acquired tolerance. The original effect <b>cannot be obtained by increasing the dose</b>. e.g. <b>ephedrine on blood pressure</b> at short regular intervals.",
+"meta": [
+"Slide 79"
+]
+},
+{
+"n": "03",
+"h": "Tissue / cross tolerance",
+"b": "Tolerance to <b>some</b> actions only. <b>Morphine</b>: tolerance to analgesic and respiratory depression actions, <b>not</b> to its miotic and constipating actions.",
+"meta": [
+"From the slides"
+]
+}
+]
+},
+{
+"t": "note",
+"h": "Drug intolerance (hypersusceptibility)",
+"b": "<b>Exaggerated pharmacological response to the usual dose</b> of the drug, e.g. <b>adrenaline in thyrotoxicosis</b>. Slide 84: an exaggerated *normal* response; may be due to decreased clearance or up-regulation of receptors; avoided by decreasing the dose.",
+"meta": [
+"Slides 80, 84",
+"Doctor: definition + example"
+]
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Idiosyncrasy",
+"b": "Abnormal reactions to drugs due to <b>genetic abnormality</b>; occurs on the <b>1st exposure</b>.\n- <b>Succinylcholine apnea</b>: congenital deficiency of plasma pseudo-cholinesterase.\n- <b>Malignant hyperthermia</b> (succinylcholine): congenital defective uptake of calcium to sarcoplasmic reticulum.\n- <b>Hemolytic anemia in G-6-PD deficiency</b> with aspirin, phenacetin, primaquine, sulfonamides or chloramphenicol.",
+"meta": [
+"Slides 80, 88"
+]
+},
+{
+"n": "",
+"h": "Hypersensitivity",
+"b": "Abnormal reactions to drugs due to <b>antigen–antibody reaction</b>. Example: <b>penicillin</b>.",
+"meta": [
+"Slide 80"
+]
+}
+]
+},
+{
+"t": "trick",
+"h": "Intolerance = exaggerated <b>normal</b> response to the usual dose (adrenaline in thyrotoxicosis). Idiosyncrasy = <b>genetic</b>. Hypersensitivity = <b>immune</b>. Tachyphylaxis = <b>ephedrine</b>."
+},
+{
+"t": "quote",
+"h": "مين اللي مش بيحصلوا مع كل الناس؟ الإيديوسنكريسي والهايبرسينستيفيتي، واحد سببه Genetic abnormality والتاني سببه Antigen-Antibody reaction"
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Acquired tolerance",
+"b": "On repeated administration; more drug is needed for the original effect; reversible (e.g. nitrates, xanthines, barbiturates). Mechanisms: ↓ intestinal absorption · ↑ renal excretion · ↑ metabolism (enzyme induction) · ↓ receptor sensitivity.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Cumulation",
+"b": "Rate of administration of the drug <b>exceeds the rate of its metabolism or excretion</b> → drug accumulation in the body and toxic effect, e.g. <b>digitalis</b>. Listed in the deck’s objectives (“Define”).",
+"meta": [
+"Low priority",
+"From the slides"
+]
+}
+]
+},
+{
+"t": "h3",
+"h": "Habituation vs addiction",
+"meta": [
+"Doctor: definition + examples"
+],
+"star": false
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "H",
+"h": "Habituation",
+"b": "Psychological or emotional dependence for a drug. If suddenly stopped: some <b>emotional distress</b> for a short period, but <b>no physical disturbance</b>.\n*e.g. tobacco smoking, coffee and tea habits*",
+"meta": [
+"Slide 81",
+"Psychological ✔",
+"Physical ✘"
+]
+},
+{
+"n": "A",
+"h": "Addiction",
+"b": "Psychic <b>and</b> physical dependence. Body tissues become adapted to the drug to function normally. Sudden stop → <b>severe withdrawal symptoms / abstinence syndrome</b>, some the reverse of the drug’s normal actions.\n*e.g. morphine, heroin, barbiturates, ethyl alcohol*",
+"meta": [
+"Slide 82",
+"Psychological ✔",
+"Physical ✔"
+]
+}
+]
+},
+{
+"t": "vs",
+"a": "Habituation = psychological only",
+"b": "Addiction = psychological + physical + withdrawal"
+},
+{
+"t": "quote",
+"h": "مين أصعب؟ الإدمان سيكولوجيكال وفيزيكال، إنما الهابيتويشن سيكولوجيكال بس"
+},
+{
+"t": "h3",
+"h": "Drug interactions",
+"meta": [
+"From the slides"
+],
+"star": false
+},
+{
+"t": "dia",
+"name": "interact",
+"cap": ""
+},
+{
+"t": "cards",
+"cols": 3,
+"items": [
+{
+"n": "",
+"h": "Summation / addition",
+"b": "Resultant action = algebraic sum of the two drugs. Only <b>half the normal dose of each</b> is required.",
+"meta": []
+},
+{
+"n": "",
+"h": "Synergism",
+"b": "Both drugs are active; combined, the net effect is <b>more than the sum</b> of their individual effects.",
+"meta": []
+},
+{
+"n": "",
+"h": "Potentiation",
+"b": "One drug has <b>no apparent action</b> on a system but increases the effect of another, e.g. <b>barbiturates potentiate the analgesic effect of salicylates</b>.",
+"meta": []
+}
+]
+},
+{
+"t": "note",
+"h": "Antagonism: “Enumerate its types”",
+"b": "<b>Competitive</b> · <b>Non-competitive (reversible / irreversible)</b> · <b>Physiological</b> · <b>Chemical</b>\nThe interaction slide ends with “Antagonism: Enumerate its types???”. The answer is the antagonist types above.",
+"meta": [
+"From the slides",
+"Enumerate"
+]
+}
+]
+},
+{
+"name": "Essay Questions",
+"ar": "أسئلة مقالي",
+"kind": "essay",
+"sub": "Two “explain” questions the doctor flagged. Write every point; each one is a mark.",
+"blocks": [
+{
+"t": "qhead",
+"tag": "QUESTION 1 · Explain",
+"meta": [
+"Slide 75"
+],
+"h": "Explain on a pharmacological basis: newborn infants, especially premature infants, are more susceptible to drugs and need lower doses."
+},
+{
+"t": "cards",
+"cols": 4,
+"items": [
+{
+"n": "01",
+"h": "Hepatic enzymes",
+"b": "<b>Underdevelopment</b> of many hepatic microsomal enzymes that detoxify drugs.",
+"meta": []
+},
+{
+"n": "02",
+"h": "Renal excretion",
+"b": "<b>Reduced renal excretion</b> of drugs due to low glomerular filtration.",
+"meta": []
+},
+{
+"n": "03",
+"h": "Plasma proteins",
+"b": "<b>Lower total plasma protein</b> levels.",
+"meta": []
+},
+{
+"n": "04",
+"h": "Blood–brain barrier",
+"b": "<b>Immaturity</b> of the blood–brain barrier (BBB).",
+"meta": []
+}
+]
+},
+{
+"t": "quote",
+"h": "السؤال ده مهم جداً وتكتبوا الأربع حاجات اللي عندهم فيهم Immaturity"
+},
+{
+"t": "qhead",
+"tag": "QUESTION 2 · Explain",
+"meta": [
+"From the slides"
+],
+"h": "Explain on a pharmacological basis: adult female patients need a lower dose than male patients."
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "01",
+"h": "More fatty tissue",
+"b": "Females contain <b>more fatty tissues</b>, which have a <b>low oxidation rate</b>.",
+"meta": []
+},
+{
+"n": "02",
+"h": "Sex hormones",
+"b": "<b>Estrogens inhibit</b> hepatic microsomal enzymes, while <b>androgens stimulate</b> these enzymes.",
+"meta": []
+}
+]
+},
+{
+"t": "quote",
+"h": "السببين يخلوا الفيميل محتاجة أقل من الدواء وتفهموهم كويس"
+},
+{
+"t": "p",
+"h": "This exact question is the quiz at the end of the Pharmacodynamics 2 deck: “Explain on pharmacological basis: Female patients need less dose than male patients”."
+}
+]
+},
+{
+"name": "MCQ Tricky Points",
+"ar": "تركة امتحان",
+"kind": "mcq",
+"sub": "Pharmacokinetics and formulas: where the doctor’s MCQs come from. Learn the exception in every topic.",
+"blocks": [
+{
+"t": "must",
+"h": "Absorption",
+"b": "The process by which drug proceeds from the <b>site of administration</b> to the <b>site of measurement (blood stream)</b> within the body. Necessary for the production of a therapeutic effect. <b>Exception: IV</b> administration (no absorption step).",
+"meta": [
+"Slide 8",
+"Doctor: the definition is important"
+]
+},
+{
+"t": "note",
+"h": "Drug passage across cell membranes",
+"b": "1. Simple diffusion (lipid diffusion)\n2. Filtration (aqueous diffusion): through aqueous channels\n3. Facilitated diffusion\n4. Active transport",
+"meta": [
+"Slide 9",
+"Enumerate"
+]
+},
+{
+"t": "trick",
+"h": "<b>Which of the following drugs needs intrinsic factor to be absorbed? → Vitamin B12 ✔</b>\nSpecific (patient) factor. The doctor said the other patient factors are “not a problem” (مش مشكلة): this one is."
+},
+{
+"t": "table",
+"cap": "GIT factors",
+"meta": [
+"Slide 13",
+"Doctor: important, know them"
+],
+"rows": [
+[
+"Factor",
+"Effect on absorption"
+],
+[
+"↑ Gastric motility",
+"more passage of the drug to the intestine → <b>more</b> absorption"
+],
+[
+"↑ Intestinal motility",
+"<b>less</b> absorption (diarrhea decreases GI drug absorption)"
+],
+[
+"↓ Gastric pH (↑ acidity)",
+"↑ absorption of <b>acidic</b> drugs, ↓ absorption of <b>basic</b> drugs"
+]
+]
+},
+{
+"t": "h3",
+"h": "ADME at a glance",
+"meta": [
+"From the slides"
+],
+"star": false
+},
+{
+"t": "dia",
+"name": "adme",
+"cap": ""
+},
+{
+"t": "h3",
+"h": "Bioavailability &amp; distribution",
+"meta": [],
+"star": false
+},
+{
+"t": "must",
+"h": "Bioavailability ★★",
+"b": "The percentage (<b>fraction, F</b>) of the administered dose of a drug that reaches the <b>systemic circulation in the unchanged form</b> after any route of administration. <b>100% after IV</b>; variable after oral. 100 mg given orally, 70 mg absorbed unchanged → bioavailability <b>70%</b>.",
+"meta": [
+"Slide 14",
+"Doctor: definition very important"
+]
+},
+{
+"t": "dia",
+"name": "bioavail",
+"cap": "F = amount reaching systemic circulation unchanged ÷ dose given"
+},
+{
+"t": "trick",
+"h": "Doctor’s MCQ: <b>Which route has 100% bioavailability?</b> subcutaneous · oral · rectal · <b>IV ✔</b>"
+},
+{
+"t": "note",
+"h": "Distribution",
+"b": "Movement of drug from the <b>central compartment (blood)</b> to <b>peripheral compartments (tissues)</b> where the drug is present.",
+"meta": [
+"Slide 16",
+"Doctor: definition important"
+]
+},
+{
+"t": "dia",
+"name": "perfusion",
+"cap": "Drugs go first to organs with rapid blood flow, then are redistributed to slowly perfused tissues."
+},
+{
+"t": "trick",
+"h": "High vs low perfusion comes as MCQ. High: heart, kidney, liver, brain. Low: viscera, skin, fat.\nOrder of perfusion: <b>brain, liver, kidney &gt; skeletal muscle &gt; adipose tissue</b>. Fat is always last."
+},
+{
+"t": "note",
+"h": "Factors affecting distribution",
+"b": "Perfusion, tissue permeability, tissue binding, other drugs, plasma protein binding (more binding → <b>less</b> distribution).",
+"meta": [
+"From the slides",
+"Low priority"
+]
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Other factors affecting absorption",
+"b": "- <b>Physicochemical</b>: more fat soluble / higher lipid–water partition coefficient → more absorption.\n- <b>Formulation</b>: solutions absorbed better than suspensions; calcium, sulfate or lactate ↓ tetracycline absorption.\n- <b>Route</b>: IV &gt; alveolar &gt; sublingual &gt; IM &gt; SC &gt; intestinal &gt; rectal &gt; skin.\n- <b>Shock</b> ↓ absorption; repeated SC insulin at one site ↓ absorption.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Barriers to distribution",
+"b": "<b>Blood–brain barrier</b> · <b>Placental barrier</b> · <b>Blood–testis barrier</b>\nLipophilic drugs cross cell membranes readily; hydrophilic drugs must pass through slit junctions (fenestrations).",
+"meta": [
+"Low priority",
+"From the slides"
+]
+}
+]
+},
+{
+"t": "h3",
+"h": "Protein binding &amp; volume of distribution",
+"meta": [],
+"star": false
+},
+{
+"t": "table",
+"cap": "Plasma protein binding",
+"meta": [
+"Slide 21"
+],
+"rows": [
+[
+"Plasma protein",
+"Binds"
+],
+[
+"<b>Albumin</b>",
+"Acidic drugs"
+],
+[
+"<b>α-1-acid glycoprotein</b>",
+"Basic drugs"
+],
+[
+"<b>Globulins</b>",
+"e.g. thyroxine (and sex hormones)"
+]
+],
+"foot": "Albumin and glycoprotein: no examples needed. Globulin: remember <b>thyroxine</b>."
+},
+{
+"t": "dia",
+"name": "binding",
+"cap": "Displacement: higher-affinity drug → ↑ free fraction of the other → ↑ toxicity"
+},
+{
+"t": "note",
+"h": "Displacement interactions",
+"b": "- <b>NSAIDs</b> displace oral hypoglycemic agents → transient <b>hypoglycemia</b>.\n- <b>Sulfonamides</b> displace bilirubin → hyperbilirubinemia and <b>kernicterus</b> in infants.\n- <b>Sulfonamides</b> displace oral anticoagulants (dicoumarol) → <b>bleeding</b>.",
+"meta": [
+"From the slides"
+]
+},
+{
+"t": "must",
+"h": "Apparent volume of distribution (Vd) ★★",
+"meta": [
+"Slides 25, 27",
+"Doctor: definition + equation very important"
+],
+"b": "A measure of drug distribution: the volume of biological fluids required to contain the <b>total amount of the drug (Q)</b> at the same concentration as that in <b>plasma (Cp)</b>.",
+"formula": [
+"Vd",
+"Q (amount of drug in the body / dose)",
+"Cp (drug concentration in plasma)"
+]
+},
+{
+"t": "note",
+"h": "Significance of Vd",
+"b": "1. Measure of distribution and storage: <b>high Vd</b> → more uptake by tissues and <b>long half-life</b>.\n2. Measure of tissue uptake: <b>low Vd</b> → limited tissue uptake.\n3. Predicts hemodialysis: <b>high Vd drugs are NOT suitable</b> for removal by hemodialysis.",
+"meta": [
+"Enumerate"
+]
+},
+{
+"t": "dia",
+"name": "vd",
+"cap": "Worked example from the slide figure (Slide 25): total drug in body Q = 1000 mg, plasma concentration Cp = 50 mg/L → Vd = 1000 / 50 = <b>20 L</b>."
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Significance of plasma protein binding",
+"b": "- Renders the drug inactive; acts as a reservoir; delays and prolongs action.\n- Limits distribution (e.g. BBB, placenta); ↓ hepatic metabolism and renal excretion.\n- Highly bound drugs cannot be cleared by hemodialysis.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Factors affecting Vd",
+"b": "<b>Lipid/water partition coefficient</b> · <b>Plasma protein binding</b> · <b>Tissue affinity</b> · <b>Body mass</b> · <b>Uremia, cirrhosis</b>",
+"meta": [
+"Low priority",
+"From the slides"
+]
+}
+]
+},
+{
+"t": "h3",
+"h": "Metabolism (biotransformation)",
+"meta": [
+"Slides 32, 33, 35"
+],
+"star": false
+},
+{
+"t": "note",
+"h": "Definition &amp; sites",
+"b": "Changes that occur to drugs <b>after absorption until excretion</b>.\nSites: <b>mainly the liver</b>. Others: intestinal lumen and wall, lungs, plasma, skin and kidney.",
+"meta": [
+"Slide 32"
+]
+},
+{
+"t": "trick",
+"h": "Doctor’s MCQ: <b>The main site of biotransformation is</b> kidney · brain · skin · <b>liver ✔</b>"
+},
+{
+"t": "h3",
+"h": "Phase I → Phase II, and the one exception",
+"meta": [
+"Slides 33, 35"
+],
+"star": false
+},
+{
+"t": "dia",
+"name": "phases",
+"cap": ""
+},
+{
+"t": "trick",
+"h": "<b>In which drug does phase II precede phase I? → Isoniazid ✔</b>. It is first acetylated (phase II) → acetyl isoniazid → hydrolyzed to isonicotinic acid (phase I)."
+},
+{
+"t": "quote",
+"h": "Phase I دايماً بتسبق Phase II ما عدا دواء واحد وهو Isoniazid بيحصل له Acetylation الأول وبعدين Hydrolysis... دي بتجي لكم في الأم سي كيو"
+},
+{
+"t": "table",
+"cap": "Conjugation substrates",
+"meta": [
+"Low priority",
+"Slide 35"
+],
+"low": true,
+"rows": [
+[
+"Drug",
+"Conjugated with",
+"Enzyme"
+],
+[
+"Morphine",
+"Glucuronic acid",
+"UDP-glucuronosyl transferase"
+],
+[
+"Sulfonamides",
+"Acetic acid",
+"N-acetyl transferase"
+],
+[
+"Salicylates",
+"Glycine",
+"Glycine N-acetyl transferase"
+],
+[
+"Catecholamines",
+"Methyl group",
+"Catechol-O-methyl transferase"
+],
+[
+"Paracetamol",
+"Sulfate",
+"Sulfotransferase"
+]
+],
+"foot": "Doctor: from this table only the isoniazid exception is required."
+},
+{
+"t": "h3",
+"h": "Enzyme inducers vs inhibitors",
+"meta": [
+"Slide 37"
+],
+"star": false
+},
+{
+"t": "table",
+"rows": [
+[
+"",
+"A · Enzyme inducers",
+"B · Enzyme inhibitors"
+],
+[
+"<b>Mechanism</b>",
+"↑ enzyme synthesis",
+"Direct enzyme inhibition or damage"
+],
+[
+"<b>Rate</b>",
+"Slow (delayed onset): after few days; reversible after 2–3 weeks",
+"Fast (rapid onset)"
+],
+[
+"<b>Examples</b>",
+"Phenobarbitone, Phenytoin, Carbamazepine, Rifampicin, Androgens, Smoking",
+"Chloramphenicol, Erythromycin, Ciprofloxacin, Ketoconazole, Estrogen, Grapefruit"
+],
+[
+"<b>Effect</b>",
+"↓ activity of coadministered drugs, e.g. oral anticoagulants (→ thrombosis). Tolerance: phenobarbitone ↑ its own metabolism → tolerance to its sedative effect.",
+"↑ effect of coadministered drugs → toxicity (may be serious)"
+]
+]
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Inducers hook",
+"b": "1 A, 2 P’s, 1 C, Rifampicin, Smoking",
+"meta": []
+},
+{
+"n": "",
+"h": "Inhibitors hook",
+"b": "2 E’s, 2 C’s, Ketoconazole, Grapefruit",
+"meta": []
+}
+]
+},
+{
+"t": "quote",
+"h": "يجي لك في الامتحان All of the following are enzyme inducers EXCEPT وتكون الإجابة Estrogen"
+},
+{
+"t": "trick",
+"h": "<b>All of the following are enzyme inducers EXCEPT:</b> androgen · phenobarbital · phenytoin · <b>estrogen ✔</b>. Androgens induce; estrogen inhibits."
+},
+{
+"t": "h3",
+"h": "Excretion",
+"meta": [
+"Slides 42, 43"
+],
+"star": false
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Routes",
+"b": "<b>Renal = main site</b>; also salivary glands, bile, skin, lungs, breast milk.\nActive tubular secretion (from the slides): <b>OAT</b> for weak acids (penicillin); <b>OCT</b> for weak bases (amphetamine).",
+"meta": []
+},
+{
+"n": "",
+"h": "Suppress lactation (3)",
+"b": "<b>Bromocriptine</b> · <b>Female sex hormones</b> · <b>Nicotine</b>\nThe last three names on the breast-milk slide: they reduce milk.",
+"meta": [
+"Slide 43"
+]
+}
+]
+},
+{
+"t": "trick",
+"h": "<b>Main route of excretion:</b> brain · skin · saliva · <b>kidney ✔</b>"
+},
+{
+"t": "h3",
+"h": "Formulas you must write ★★",
+"meta": [
+"Slides 44, 46, 48, 50, 51"
+],
+"star": false
+},
+{
+"t": "must",
+"h": "Total body clearance (CL)",
+"meta": [
+"Slide 44",
+"Doctor: may play with the equation form"
+],
+"b": "Volume of fluid cleared from a drug per unit time.\nCL in ml/min · Cp = plasma concentration (mg/ml). <b>CL = CL kidney + CL other organs</b>.",
+"formula": [
+"CL",
+"Rate of elimination",
+"Cp"
+]
+},
+{
+"t": "must",
+"h": "Plasma half-life (t½)",
+"meta": [
+"Slides 46, 48",
+"Doctor: equation word for word"
+],
+"b": "Time required by the body to <b>reduce plasma concentration of a drug by 50%</b>.\nVd / CL = 1 / Ke (Ke = elimination rate constant).",
+"formula": [
+"t½",
+"0.693 × Vd",
+"CL",
+"0.693",
+"Ke"
+]
+},
+{
+"t": "note",
+"h": "Importance of t½",
+"b": "1. <b>Dosage interval (T)</b>: every t½ is accepted for most drugs.\n2. <b>Time to reach Css</b>: 4–5 t½ (1st order).\n3. <b>Drug toxicity</b>: prolonged t½ → accumulation and toxicity.",
+"meta": [
+"Enumerate"
+]
+},
+{
+"t": "note",
+"h": "Maintenance dose",
+"meta": [
+"From the slides"
+],
+"eq": "Maintenance dose = CL × Css",
+"b": "Clearance is used to calculate the maintenance dose."
+},
+{
+"t": "dia",
+"name": "halflife",
+"cap": "Half-life decay: each t½ halves the plasma level."
+},
+{
+"t": "dia",
+"name": "css",
+"cap": "Css build-up (first order): 50% · 75% · ~95% at 1, 2, 4 t½. *87.5% at 3 t½ is calculated, not on the slide."
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Steady state (Css)",
+"b": "Plasma concentration at which <b>rate of absorption = rate of elimination</b>. Reached after <b>4–5 t½</b>. <b>First order → has Css; zero order → no Css.</b>",
+"meta": [
+"Slide 50"
+]
+},
+{
+"n": "",
+"h": "First vs zero order",
+"b": "<b>First order</b>: a constant <b>fraction (%)</b> of the drug is eliminated per unit time.\n<b>Zero order</b>: a constant <b>amount (mg)</b> is eliminated per unit time.",
+"meta": [
+"Slide 51",
+"Doctor: definitions only"
+]
+}
+]
+},
+{
+"t": "trick",
+"h": "Dosage interval <b>T &gt; t½</b> → level falls below therapeutic → <b>treatment failure</b>.\n<b>T &lt; t½ → accumulation &amp; toxicity.</b>"
+}
+]
+},
+{
+"name": "Conceptual Reading",
+"ar": "افهموها بس",
+"kind": "concept",
+"sub": "Understand-only material. Read it once; it supports the definitions but is low priority for memorizing.",
+"blocks": [
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "",
+"h": "Mechanisms of drug action",
+"b": "1. <b>Physical</b>: adsorption, e.g. kaolin and pectin in diarrhea.\n2. <b>Chemical</b>: neutralization of hyperacidity by antacids.\n3. <b>Interference with cell division</b>: cytotoxic drugs.\n4. <b>Inhibition of enzymes</b>: cholinesterase inhibitors.\n5. <b>Interference with metabolic pathways</b>: sulfonamides vs PABA (bacteria).\n6. <b>Action on cell receptors</b>: the most common.",
+"meta": [
+"Low priority",
+"From the slides",
+"Doctor: understand only"
+]
+},
+{
+"n": "",
+"h": "Receptor theories",
+"b": "<b>Occupational theory</b>: response depends on the <b>number of receptors occupied</b>.\n<b>Rate theory</b>: response depends on the <b>rate of association and dissociation</b> with the receptor.",
+"meta": [
+"Low priority",
+"Doctor: understand only"
+]
+}
+]
+},
+{
+"t": "note",
+"h": "Elderly dose",
+"meta": [
+"Low priority",
+"From the slides"
+],
+"b": "",
+"pies": [
+[
+"Adult",
+"full dose",
+1
+],
+[
+"60–80 y",
+"¾ adult dose",
+0.75
+],
+[
+"> 80 y",
+"½ adult dose",
+0.5
+]
+]
+},
+{
+"t": "cards",
+"cols": 3,
+"items": [
+{
+"n": "",
+"h": "Female patients",
+"b": "- <b>Menstruation</b>: avoid salicylates (increase bleeding).\n- <b>Pregnancy</b>: avoid teratogenic drugs and uterine stimulants.\n- <b>Labor</b>: avoid morphine (respiratory depression of fetus).",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Time of administration",
+"b": "- <b>Irritant drugs</b> after meals.\n- <b>Ephedrine</b> (CNS stimulant): not at night (insomnia).\n- <b>Sedating antihistamines</b>: not in the daytime.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+},
+{
+"n": "",
+"h": "Route &amp; disease",
+"b": "- <b>Magnesium sulfate</b>: orally = purgative; IV = CNS depression.\n- <b>Shock / heart failure</b>: SC drug effect delayed.\n- <b>Renal or hepatic impairment</b>: reduce the dose.",
+"meta": [
+"Low priority",
+"From the slides"
+]
+}
+]
+},
+{
+"t": "p",
+"h": "<b>Practical exam only</b> (في العملي بس): the doctor cancelled the slide diagrams for the written exam. The figures in this guide are redrawn only to help you understand."
+}
+]
+},
+{
+"name": "Essays & checklist",
+"ar": "المراجعة الأخيرة",
+"kind": "final",
+"sub": "Comparison tables for short essays, then tick off the last-minute checklist.",
+"blocks": [
+{
+"t": "h3",
+"h": "Short essays",
+"meta": [],
+"star": false
+},
+{
+"t": "table",
+"cap": "Habituation vs addiction",
+"rows": [
+[
+"",
+"Habituation",
+"Addiction"
+],
+[
+"Dependence",
+"Psychological only",
+"Psychological + physical"
+],
+[
+"Sudden stop",
+"Short emotional distress, no physical disturbance",
+"Severe withdrawal / abstinence syndrome"
+],
+[
+"Examples",
+"Tobacco, coffee, tea",
+"Morphine, heroin, barbiturates, alcohol"
+]
+]
+},
+{
+"t": "table",
+"cap": "Idiosyncrasy vs hypersensitivity",
+"rows": [
+[
+"",
+"Idiosyncrasy",
+"Hypersensitivity"
+],
+[
+"Cause",
+"Genetic abnormality",
+"Antigen–antibody reaction"
+],
+[
+"Exposure",
+"Occurs on the 1st exposure",
+"May have a history of previous exposure"
+],
+[
+"Examples",
+"Succinylcholine apnea, malignant hyperthermia, G-6-PD hemolysis",
+"Penicillin"
+]
+]
+},
+{
+"t": "cards",
+"cols": 2,
+"items": [
+{
+"n": "E3",
+"h": "Why newborns need lower doses",
+"b": "Write the four immaturities: hepatic microsomal enzymes · low GFR (renal excretion) · lower plasma proteins · immature BBB. *Full answer → Essay Questions*",
+"meta": []
+},
+{
+"n": "E4",
+"h": "Why females need lower doses",
+"b": "Two reasons: more fatty tissue (low oxidation rate) · estrogens inhibit, androgens stimulate hepatic microsomal enzymes. *Full answer → Essay Questions*",
+"meta": []
+}
+]
+},
+{
+"t": "h3",
+"h": "Last-minute ★ checklist",
+"meta": [],
+"star": false
+},
+{
+"t": "check",
+"items": [
+[
+"PK vs PD definitions",
+1
+],
+[
+"Receptor definition",
+1
+],
+[
+"4 receptor classes + examples",
+1
+],
+[
+"Affinity · intrinsic activity · efficacy · potency",
+1
+],
+[
+"ED50 · TD50 · LD50 · TI = LD50/ED50",
+1
+],
+[
+"Agonist / antagonist / partial agonist table",
+1
+],
+[
+"Competitive vs non-competitive (definition)",
+1
+],
+[
+"Tolerance, tachyphylaxis (ephedrine)",
+1
+],
+[
+"Intolerance · idiosyncrasy · hypersensitivity",
+1
+],
+[
+"Habituation vs addiction",
+1
+],
+[
+"Newborn: 4 reasons",
+2
+],
+[
+"Female: 2 reasons",
+2
+],
+[
+"Absorption definition + 4 ways",
+3
+],
+[
+"Intrinsic factor → B12; GIT factors",
+3
+],
+[
+"Bioavailability (IV = 100%)",
+3
+],
+[
+"Distribution + high/low perfusion",
+3
+],
+[
+"Albumin · glycoprotein · globulin",
+3
+],
+[
+"Vd = Q/Cp + 3 significances",
+3
+],
+[
+"Main site = liver; isoniazid exception",
+3
+],
+[
+"Inducers vs inhibitors (EXCEPT estrogen)",
+3
+],
+[
+"Kidney = main route; 3 lactation suppressants",
+3
+],
+[
+"CL = rate of elimination / Cp",
+3
+],
+[
+"t½ definition, 3 importances, 0.693 × Vd/CL",
+3
+],
+[
+"Css in 4–5 t½; first vs zero order",
+3
+]
+]
+},
+{
+"t": "p",
+"h": "<b>References.</b> Lecture decks: Pharmacodynamics 1, Pharmacodynamics 2, Pharmacokinetics 1, Pharmacokinetics 2 · Dr. Manar’s emphasized-points notes · the doctor’s recorded revision · *Lippincott Illustrated Reviews: Pharmacology*, 8th ed. · *Katzung Basic &amp; Clinical Pharmacology*, 15th ed."
+}
+]
+}
+]
+}
+}

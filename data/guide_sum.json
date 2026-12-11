@@ -1,0 +1,4526 @@
+{
+ "para-1": {
+  "title": "General Medical Parasitology & Host-Parasite Relationships",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "A. Introduction &amp; Symbiotic Relationships"
+     },
+     {
+      "t": "p",
+      "h": "Medical Parasitology is the branch of medical science concerned with parasites that infect humans and cause pathological disease. The interaction between two different species living together is classified into three fundamental types:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Symbiosis (Mutualism)</b>: A close association where both organisms are interdependent and mutually benefit from each other. Neither host nor associate suffers any harm (e.g., flagellate protozoa in termite intestines).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Commensalism</b>: An association where one organism (the commensal) benefits, while the host neither benefits nor suffers harm (e.g., Entamoeba coli feeding on intestinal bacteria without damaging mucosa).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Parasitism</b>: A relationship in which one living organism (the parasite) lives in or upon another organism (the host), deriving nutrients directly from it, while causing harm to the host.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "h": "متتلخبطش بين الـ Symbiosis والـ Parasitism! في الـ Symbiosis محدش بيلحقه ضرر (No harm to either), لكن في الـ Parasitism الـ Host دايماً بيحصل له Harm!"
+     },
+     {
+      "t": "h3",
+      "h": "B. Classification of Parasites"
+     },
+     {
+      "t": "p",
+      "h": "Parasites are classified based on their location, life habit, and host specificity:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Classification Type</b>",
+        "<b>Definition</b>",
+        "<b>Key Examples &amp; Clinical Notes</b>"
+       ],
+       [
+        "<b>Endoparasite</b>",
+        "Lives within the body of the host. Invasion is termed <b>Infection</b>.",
+        "Helminths (Ascaris, Trematodes), Protozoa (Entamoeba)."
+       ],
+       [
+        "<b>Ectoparasite</b>",
+        "Lives upon the surface/skin of the host. Invasion is termed <b>Infestation</b>.",
+        "Lice, Fleas, Ticks, Scabies."
+       ],
+       [
+        "<b>Temporary Parasite</b>",
+        "Visits the host briefly solely to take a blood meal.",
+        "Mosquitoes, Bed bugs."
+       ],
+       [
+        "<b>Obligatory Parasite</b>",
+        "Cannot exist or complete its lifecycle without a host.",
+        "Lice, Plasmodium."
+       ],
+       [
+        "<b>Facultative Parasite</b>",
+        "Capable of living either as a parasite or free-living in the environment.",
+        "Naegleria, Strongyloides free-living generation."
+       ],
+       [
+        "<b>Specific Parasite</b>",
+        "Confined strictly to one specific host species.",
+        "Pediculus humanus (Lice)."
+       ],
+       [
+        "<b>Non-Specific Parasite</b>",
+        "Possesses a wide host range with no marked preference for a single host.",
+        "Toxoplasma gondii, Trichinella spiralis."
+       ],
+       [
+        "<b>Opportunistic Parasite</b>",
+        "Causes overt disease only in immunodeficient individuals; remains asymptomatic in immunocompetent hosts.",
+        "Cryptosporidium, Toxoplasma in HIV patients."
+       ]
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "C. Classification of Hosts"
+     },
+     {
+      "t": "p",
+      "h": "Understanding host terminology is critical for interpreting lifecycle questions and control strategies:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Definitive Host (DH)</b>: The host that harbors the <b>mature (adult) sexual stage </b>of the parasite (e.g., Human for Ascaris and Heterophyes).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Intermediate Host (IH)</b>: The host that harbors the <b>immature</b> <b>(larval) asexual stage </b>of the parasite (e.g., Pirenella conica snail for Heterophyes; Pig for Taenia solium).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Reservoir Host (RH)</b>: An animal that harbors the <b>mature stage </b>of the parasite, serving as a continuous source of infection to humans (e.g., Dogs and cats for Heterophyes heterophyes).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Vector Host</b>: An arthropod that transmits infective stages of a parasite from one host to another (e.g., Anopheles mosquito for Malaria).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "D. Sources &amp; Modes of Infection"
+     },
+     {
+      "t": "p",
+      "h": "Parasites enter the human host through distinct environmental reservoirs and transmission routes:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Sources</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Human (Man)</b>: Patient excreta (stool, urine, sputum) or blood containing infective stages.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Animals</b>: Raw/undercooked meat or animal feces. Infections naturally transmitted between animals and humans are termed <b>Zoonoses</b> (دي مهمة جداً فـ MCQs!).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Contaminated Soil</b>: Soil polluted with human/animal excreta containing eggs or larvae.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Contaminated Water</b>: Water harboring infective larvae, cysts, or snail vectors.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Modes of Transmission</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "1.",
+        "h": "<b>Ingestion</b>: Fecally contaminated food, water, or unwashed vegetables.",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Skin/Mucous Membrane Penetration</b>: Active larval penetration (e.g., Schistosome cercariae, Hookworm filariform larvae).",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Vector Bites</b>: Inoculation via blood-sucking arthropods.",
+        "lv": 1
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Sexual Contact</b>: Primarily Trichomonas vaginalis.",
+        "lv": 1
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Vertical (Transplacental) Transmission</b>: Mother to fetus (e.g., Toxoplasma gondii).",
+        "lv": 1
+       },
+       {
+        "mk": "6.",
+        "h": "<b>Blood Transfusion / Organ Transplant</b>: Plasmodium, Babesia.",
+        "lv": 1
+       },
+       {
+        "mk": "7.",
+        "h": "<b>Autoinfection</b>:",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "External: Hand-to-mouth transmission of eggs from perianal region (fecal-oral).",
+        "lv": 2
+       },
+       {
+        "mk": "•",
+        "h": "Internal: Eggs hatch inside the gastrointestinal tract without leaving the body (e.g., Hymenolepis nana).",
+        "lv": 2
+       },
+       {
+        "mk": "8.",
+        "h": "<b>Inhalation</b>: Dust containing infective eggs or cysts.",
+        "lv": 1
+       },
+       {
+        "mk": "9.",
+        "h": "<b>Direct Contact</b>: Person-to-person spread (e.g., Sarcoptes scabiei).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "E. Pathogenesis of Parasitic Diseases (Mnemonic: MSTIECA)"
+     },
+     {
+      "t": "p",
+      "h": "Parasites exert damage through diverse pathological mechanisms:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Mechanical Trauma</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Eggs: Trematode eggs deposited in intestinal/bladder mucosa cause mechanical irritation and ulceration.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Larvae: Migration through pulmonary capillaries causes alveolar damage and pneumonitis.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Adults: Anchoring of hookworms or large Ascaris worms damages mucosa.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Space-Occupying Lesions</b>: Hydatid cysts (Echinococcus) or cysticerci compressing adjacent brain/liver tissue.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Toxins &amp; Lytic Enzymes</b>: Secretion of histolytic enzymes causing cell necrosis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Inflammatory Reactions</b>: Eosinophilic and granulomatous responses at multiplication sites.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Neoplasia (Cancer)</b>: Chronic inflammation leading to malignancy (e.g., Schistosoma haematobium causing squamous cell carcinoma of the urinary bladder).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "F. Diagnostic Modalities"
+     },
+     {
+      "t": "p",
+      "h": "Diagnosis requires a multi-pronged clinical and laboratory approach:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Clinical Diagnosis</b>: History taking, endemic exposure, symptoms, and physical signs.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Direct Laboratory Diagnosis</b>: Demonstrating the <b>Diagnostic Stage </b>(eggs, cysts, larvae, adult worms, trophozoites) in collected specimens (stool, urine, sputum, blood, tissue biopsies) via microscopic or macroscopic examination. 3. <b>Indirect Laboratory Diagnosis</b>: Intradermal skin tests, immunodiagnostic serology (ELISA for antibody/antigen detection). 4. <b>Molecular &amp; Imaging Techniques</b>: PCR amplification, X-rays, Ultrasonography (US), CT, and MRI.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Explicitly Skipped/Excluded Topics</b>: Detailed taxonomy of free-living soil amoebae was passed over during the intro lecture."
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition</b>: Must Memorize: Definitions of Host types (DH, IH, RH, Vector), Endoparasite vs Ectoparasite terminology (Infection vs Infestation), Zoonosis definition, and Auto-infection mechanisms. Must Recognize: Broad list of modes of transmission and specific examples."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Diagram &amp; Drawing Rules</b>: No complex parasite life cycle diagrams need to be drawn by hand in written exams; however, recognizing <b>Infective Stage</b> vs <b>Diagnostic Stage</b> images and labeling key structures is mandatory.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Doctor's exam alerts",
+    "kind": "alerts",
+    "blocks": [
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الصورتين بتوع الـ Infective Stage والـ Diagnostic Stage هما أهم حاجة في الـ Life Cycle. بيجوا صورة في الامتحان ويسألك كله: Identify the stage, Host, and Disease!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "سؤال الموانع والـ Control دايماً بيعتمد على فهمك للـ Intermediate host. لو عرفت الـ IH هتعرف تعمل Control بإنك تقضي عليه (Destruction of vector/IH)!"
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Core Concepts</b>: <b>Symbiosis</b>: Both benefit, zero harm.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Commensalism</b>: One benefits, host unharmed.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Parasitism</b>: Parasite benefits, host suffers harm.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Infection vs Infestation</b>: Endoparasite = Infection | Ectoparasite = Infestation.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Host Types</b>: <b>DH</b>: Adult / Sexual stage.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>IH</b>: Larval / Asexual stage.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>RH</b>: Animal harboring Adult stage (Source of infection).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Vector</b>: Arthropod transmitter.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Transmission High-Yields</b>: Zoonosis: Disease transmitted from animals to humans.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Autoinfection: External (hand-to-mouth) vs Internal (egg hatches in gut without leaving, e.g., Hymenolepis nana).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pathogenesis Mnemonic (MSTIECA)</b>: Mechanical trauma, Space-occupying, Toxins, Inflammatory, Enzymes, Cancer (e.g., Bladder cancer from S. haematobium).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "trick",
+      "h": "<b>Exam Trick (خلي بالك!)</b>: الـ Infective Stage هي المرحلة اللي بتدخل الجسم وتسبب العدوى، أما الـ Diagnostic Stage هي المرحلة اللي بنشوفها تحت الميكروسكوب في الاستول أو الدم للتشخيص!"
+     }
+    ]
+   }
+  ]
+ },
+ "para-2": {
+  "title": "Trematodes & Heterophyes heterophyes",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "A. General Characteristics of Class Trematoda (Flukes)"
+     },
+     {
+      "t": "p",
+      "h": "Trematodes are flatworms belonging to the phylum Platyhelminthes."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Morphology</b>: Unsegmented, leaf-shaped, dorsoventrally flattened worms (خلي بالك: ALL trematodes are leaf-shaped EXCEPT female and male Schistosoma, which are cylindrical!).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Sexuality</b>: Most trematodes are <b>Hermaphrodites</b> (monoecious, containing both male and female genital organs in one worm) <b>EXCEPT Schistosoma</b>, which has separate sexes (dioecious).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Suckers</b>: Possess organs of attachment—an <b>Oral sucker </b>surrounding the mouth and a <b>Ventral sucker</b> (acetabulum).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Digestive System</b>: Incomplete digestive tract with mouth, muscular pumping pharynx, short esophagus, and two blind intestinal ceca (NO anus). Exception: Schistosoma lacks a pharynx!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Excretory System</b>: Consists of flame cells, collecting tubules, excretory bladder, and posterior excretory pore. Excretion also occurs across the tegument.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Eggs</b>: Characterized by an <b>operculum </b>(lid) at one pole (EXCEPT Schistosoma eggs, which are non-operculated and possess spines).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Life Cycle Dynamics</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Requires aquatic environments and <b>Snails as mandatory First Intermediate Hosts (1st IH)</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Asexual multiplication inside snail: Miracidium → Sporocyst → Redia → Cercaria. (Exception: No redia stage in Schistosoma!).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Adults reside in the Definitive Host (DH); sexual reproduction produces eggs excreted in stool, urine, or sputum.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "B. Medical Overview of Heterophyes heterophyes (Dwarf Fluke)"
+     },
+     {
+      "t": "p",
+      "h": "Heterophyes heterophyes is the smallest trematode infecting humans, highly prevalent in fish-eating regions."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Detailed Description &amp; Medical Specifics</b>"
+       ],
+       [
+        "<b>Disease Name</b>",
+        "<b>Heterophyiasis</b>"
+       ],
+       [
+        "<b>Geographical Distribution</b>",
+        "Fish-eating countries: <b>Egypt</b> (especially Nile Delta &amp; brackish lakes: Manzala, Burullus), Sudan, Tunisia, Turkey, China, Japan, Korea, Taiwan, Philippines."
+       ],
+       [
+        "<b>Habitat</b>",
+        "<b>Small intestine</b> (lodged deep between the intestinal villi)."
+       ],
+       [
+        "<b>Definitive Host (DH)</b>",
+        "Man, and fish-eating mammals/birds (Dogs, Cats, Foxes)."
+       ],
+       [
+        "<b>1st Intermediate Host</b>",
+        "<b>Pirenella conica</b> snail (brackish water snail)."
+       ],
+       [
+        "<b>2nd Intermediate Host</b>",
+        "Fresh/brackish water fish: <b>Boury </b>(Mullet - Mugil cephalus) and <b>Bolty</b> (Tilapia)."
+       ],
+       [
+        "<b>Infective Stage</b>",
+        "<b>Encysted Metacercaria</b> in fish muscles/gills."
+       ],
+       [
+        "<b>Diagnostic Stage</b>",
+        "<b>Mature operculated egg</b> passed in stool."
+       ]
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": "",
+      "nodes": [
+       "Adult in SI Villi",
+       "Eggs in Stool",
+       "Ingested by Pirenella conica Snail (1st IH)",
+       "Miracidium",
+       "Sporocyst",
+       "Redia",
+       "Cercaria",
+       "Penetrates Boury/Bolty Fish (2nd IH)",
+       "Encysted Metacercaria",
+       "Man Eats Raw Fish"
+      ],
+      "branches": []
+     },
+     {
+      "t": "h3",
+      "h": "C. Morphological Features"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Adult Worm</b>: Tiny, pear-shaped (pyriform), grayish, measuring <b>1.3–1.7 mm in length </b>by <b>0.3–0.4 mm in width</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Broadly rounded posterior end. Cuticle covered with fine scale-like spines.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Three Suckers (CRUCIAL IDENTIFIER!)</b>: Oral Sucker (small, anterior).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Ventral Sucker (acetabulum, mid-body, larger than oral sucker).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Genital Sucker (Gonotyl)</b>: Situated posterolateral to the ventral sucker, surrounding the genital pore, provided with 28–30 chitinous spines/rodlets.",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Egg (Diagnostic Stage)</b>: <b>Size</b>: <b>30 µm × 15 µm </b>(extremely small!).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Shape</b>: Oval, thick double-walled shell.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Color</b>: Brownish-yellow (bile-stained).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Features</b>: Operculated at one pole with a small <b>posterior knob </b>at the opposite pole.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Contents</b>: Contains a fully developed, mature <b>Miracidium </b>when passed in stool.",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Encysted Metacercaria (Infective Stage)</b>: Location: Embedded in fish muscles, gills, or under scales.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Size &amp; Shape: Spherical/oval, <b>125–150 µm</b> in diameter, enclosed within a thick cyst wall.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Internal structure: Displays the three suckers characteristic of the adult fluke.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "D. Life Cycle &amp; Transmission Pathway"
+     },
+     {
+      "t": "steps",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "Adult worms live embedded between intestinal villi of DH (man, dog, cat).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Mature eggs containing miracidia pass in stool into brackish water lakes.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Eggs <b>do not hatch in water</b>; they must be <b>ingested by the snail 1st IH (Pirenella conica)</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Inside Pirenella conica, the egg hatches into a miracidium, which penetrates snail tissues and undergoes asexual development: <b>Miracidium</b> <b>→ Sporocyst → Redia → Cercaria (pleurolophocercous cercaria)</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Cercariae escape from the snail after ~30 days, swim in water (die within 24 hours if no 2nd IH is found).",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "Cercaria penetrates the skin/scales of 2nd IH fish (Boury or Bolty), loses its tail, and encysts as an <b>Encysted Metacercaria</b> in muscles/gills, becoming infective after 2–3 weeks.",
+        "lv": 0
+       },
+       {
+        "mk": "7.",
+        "h": "<b>Human Infection</b>: Occurs via ingestion of raw, undercooked, or inadequately salted fish (<b>Feseekh</b> salted for less than 10 days) containing encysted metacercariae.",
+        "lv": 0
+       },
+       {
+        "mk": "8.",
+        "h": "Metacercariae excyst in the small intestine, attach between villi, and mature into egg-laying adults in <b>3 weeks</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "E. Clinical Manifestations &amp; Fatal Complication"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Mild / Light Infection</b>: Mostly asymptomatic or mild abdominal discomfort.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Heavy Infection</b>: Mucous diarrhea, colicky abdominal pain, anorexia, lethargy, and <b>intermittent neurasthenia </b>(persistent fatigue following mental effort). Symptoms subside spontaneously after one month, though worms persist.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "Dangerous Complication",
+      "h": "Due to the extremely small size of Heterophyes eggs (30 × 15 µm), they can penetrate the intestinal mucosa, enter mucosal venules, and travel via the systemic circulation to distant organs."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Embolization</b>: Eggs settle in the <b>Heart </b>(causing myocarditis, heart failure) or <b>Brain &amp; Spinal Cord </b>(causing focal neurological deficits, cerebral hemorrhage, <b>hemiplegia</b>, or <b>paraplegia</b>)!",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "F. Laboratory Diagnosis &amp; Treatment"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Clinical History</b>: Habitual consumption of raw, undercooked, or under-salted fish (Feseekh).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Direct Microscopic Stool Examination</b>: Detection of characteristic tiny, brownish-yellow, operculated eggs (30 × 15 µm) with a posterior knob.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Treatment</b>: <b>Drug of Choice (DOC)</b>: <b>Praziquantel</b> administered as a single oral dose of <b>10–20 mg/kg</b>. (احفظ الدوا ده زي اسمك!).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Prevention &amp; Control</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "1.",
+        "h": "Thorough cooking of all freshwater/brackish fish.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Salting fish (Feseekh) for <b>AT LEAST 10 days</b> before consumption (kills metacercariae).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Proper sanitary sewage disposal away from lakes/ponds.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Snail control (Pirenella conica destruction).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Treatment of patients and reservoir hosts (cats/dogs).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Explicitly Skipped/Excluded Topics</b>: Intricate anatomical details of internal vitellaria and excretory canal branching are excluded from required exam recall."
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization Requirements</b>: Must Memorize: Snail 1st IH name (<b>Pirenella conica</b>), 2nd IH fish (<b>Boury &amp; Bolty</b>), Drug of Choice &amp; Dosage (<b>Praziquantel 10–20 mg/kg</b>), Egg dimensions (30 × 15 µm), and Salting duration (<b>&gt; 10 days</b>)."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Drawing &amp; Identification</b>: No need to draw the adult worm.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Must be able to <b>identify the egg image</b> under a microscope and recognize the presence of 3 suckers (Oral, Ventral, Genital/Gonotyl) on morphological diagrams.",
+        "lv": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Doctor's exam alerts",
+    "kind": "alerts",
+    "blocks": [
+     {
+      "t": "alert",
+      "tag": "Clinical Case Scenario",
+      "h": "بيجيلك عيان فـ الكيس بيقولك: عيان بيحب اكل الفسيخ والسمك غير المطبوخ جيداً، عنده Mucous diarrhea بقالها فترة وماستجابتش للـ Flagyl ولا الانتيبيوتكس العادية، أو جاي بـ Paraplegia أو Hemiplegia ومفيش سبب واضح. فحصت الاستول لقيت Egg size 30x15 um فيها Operculum و Knob! التشخيص ايه؟ Heterophyes heterophyes!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "سؤال الشفوي والام سي كيو الشهير: ايه الدودة الوحيدة اللي عندها 3 Suckers؟ هي الـ Heterophyes heterophyes عشان عندها Genital sucker (Gonotyl)!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الـ Feseekh لازم يتملّح أكتر من 10 أيام! لو أقل من 10 أيام الـ Encysted metacercaria بتفضل عايشة وتعدي الإنسان!"
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Organism</b>: Heterophyes heterophyes (Smallest human trematode).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Habitat</b>: Small intestine (between villi).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Hosts</b>: DH: Man, dogs, cats.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "1st IH: <b>Pirenella conica</b> snail (Brackish water).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "2nd IH: <b>Boury </b>and <b>Bolty</b> fish.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Key Stages</b>: Infective Stage: <b>Encysted Metacercaria</b> (in fish muscle/gills).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Diagnostic Stage: <b>Operculated Egg</b> with posterior knob (30 × 15 µm).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Mode of Infection</b>: Eating raw/undercooked or insufficiently salted fish (Feseekh &lt;10 days).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Highlight</b>: Mucous diarrhea + <b>Intermittent Neurasthenia</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Fatal Complication (خلي بالك جداً!)</b>: Egg embolization to brain/spinal cord → Hemiplegia/Paraplegia, or to heart → Myocarditis/Heart failure.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Unique Morphology</b>: Has <b>3 Suckers </b>(Oral, Ventral, Genital/Gonotyl).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Drug of Choice</b>: <b>Praziquantel </b>(10–20 mg/kg single dose).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "para-3": {
+  "title": "Cestodes (Hymenolepis nana, Hymenolepis diminuta, Dipylidium caninum)",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "A. General Characteristics of Class Cestoda (Tapeworms)"
+     },
+     {
+      "t": "p",
+      "h": "Cestodes are elongated, ribbon-like, dorsoventrally flattened segmented flatworms."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Lack Systems</b>: Entirely lack digestive, respiratory, and circulatory systems! Nutrients are absorbed directly from host intestinal chyme across their specialized tegument (covered with microtriches).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Anatomical Regions</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "1.",
+        "h": "<b>Scolex (Head)</b>: Attachment organ equipped with 4 muscular suckers or longitudinal sucking grooves (bothria). May possess a prominent <b>rostellum</b> armed with hooks (armed scolex) or remain unarmed. 2. <b>Neck</b>: Unsegmented narrow region acting as the budding/germinative zone producing new proglottids. 3. <b>Strobila</b>: Chain of repeating body units called <b>Proglottids</b>, categorized into:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Immature Proglottids: Near the neck, underdeveloped genitalia.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Mature Proglottids: Mid-body, contain fully functional male and female hermaphroditic organs.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Gravid Proglottids: Distal end, male/female organs atrophy, uterus filled with fertilized eggs.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "B. Comparative Triad of Intestinal Tapeworms"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Hymenolepis nana (Dwarf Tapeworm)</b>",
+        "<b>Hymenolepis diminuta (Rat Tapeworm)</b>",
+        "<b>Dipylidium caninum (Dog/Pumpkin Seed Tapeworm)</b>"
+       ],
+       [
+        "<b>Common Name</b>",
+        "Dwarf Tapeworm",
+        "Rat Tapeworm",
+        "Dog / Pumpkin Seed Tapeworm"
+       ],
+       [
+        "<b>Epidemiology</b>",
+        "<b>Most common human cestode worldwide</b>, highly prevalent in children.",
+        "Parasite of rats/mice; human infection is rare.",
+        "Common in dogs/cats; incidental human infection in young children."
+       ],
+       [
+        "<b>Habitat</b>",
+        "Small intestine",
+        "Small intestine",
+        "Small intestine"
+       ],
+       [
+        "<b>Definitive Host</b>",
+        "<b>Man</b> (and rodents).",
+        "Rats, mice (rarely man).",
+        "Dogs, cats, occasionally man."
+       ],
+       [
+        "<b>Intermediate Host</b>",
+        "<b>NO IH REQUIRED</b> (Direct cycle)! (Accidental IH: Flea/beetle larvae).",
+        "<b>Rat flea larva</b> (Xenopsylla cheopis) or flour beetle.",
+        "<b>Dog flea larva</b> (Ctenocephalides canis), cat flea larva."
+       ],
+       [
+        "<b>Adult Size</b>",
+        "<b>Smallest human tapeworm</b>: 1–4 cm long × 1 mm wide.",
+        "20–90 cm long.",
+        "10–70 cm long."
+       ],
+       [
+        "<b>Scolex Morphology</b>",
+        "Subglobular, 4 suckers, short retractile rostellum with <b>1 ring of 20–30 Y- shaped hooks</b> (Armed).",
+        "Club-shaped, 4 suckers, <b>unarmed rostellum (NO hooks!)</b>.",
+        "Small (0.5 mm), 4 suckers, pointed retractile rostellum with <b>1–7 rows of rose-thorn hooks</b>."
+       ],
+       [
+        "<b>Proglottid Shape</b>",
+        "Broader than long (trapezoidal); 3 testes; unilateral marginal genital pores.",
+        "Broader than long; 3 testes; unilateral marginal genital pores.",
+        "<b>Resembles Pumpkin / Cucumber Seeds</b>; <b>Double set of reproductive organs &amp; double genital pores</b>!"
+       ],
+       [
+        "<b>Egg Characteristics</b>",
+        "Oval/round (30–47 µm), colorless; inner embryophore has <b>2 polar knobs with 4–8 POLAR FILAMENTS</b>!",
+        "Oval/round (60–80 µm), yellowish-brown; inner embryophore has polar thickenings <b>WITHOUT FILAMENTS</b>!",
+        "Passed in <b>EGG PACKETS</b> (embryonic membrane enclosing 8–15 or 5–30 eggs)."
+       ],
+       [
+        "<b>Larval Stage</b>",
+        "<b>Cysticercoid nana</b> (Cercocystic cysticercoid with tail).",
+        "<b>Cysticercoid diminuta</b> (Cercocystic cysticercoid with tail).",
+        "<b>Cysticercoid caninum </b>(Cryptocystic cysticercoid,<b> WITHOUT tail</b>)."
+       ],
+       [
+        "<b>Infective Stage</b>",
+        "<b>Embryonated Egg </b>OR <b>Cysticercoid larva</b>.",
+        "<b>Cysticercoid larva</b> (in rat flea).",
+        "<b>Cysticercoid larva</b> (in dog/cat flea)."
+       ],
+       [
+        "<b>Diagnostic Stage</b>",
+        "<b>Egg in stool</b>.",
+        "<b>Egg in stool</b>.",
+        "<b>Gravid proglottid </b>(pumpkin seed) or<b> Egg packets</b> in stool."
+       ]
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": "H. nana Lifecycle - Direct & Autoinfection Pathways",
+      "nodes": [
+       "Ingested Egg / Hands / Food",
+       "Hatches in Intestine",
+       "Oncosphere",
+       "Embeds in Intestinal Villi",
+       "Develops to Cysticercoid (1 wk)",
+       "Returns to Intestinal Lumen",
+       "Disintegrates in Lumen",
+       "Adult in Lumen"
+      ],
+      "branches": [
+       "Internal Autoinfection: Eggs hatch in gut → Repeat cycle (Heavy load!)",
+       "External Autoinfection: Hand-to-mouth ingestion of eggs"
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "C. Unique Transmission Mechanisms of Hymenolepis nana"
+     },
+     {
+      "t": "p",
+      "h": "H. nana is unique among tapeworms because it can complete its lifecycle within a single host without an intermediate host:"
+     },
+     {
+      "t": "steps",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Ingestion of Eggs</b>: Direct fecal-oral transmission via contaminated food, water, soil, or unwashed hands.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Internal Autoinfection</b>: Eggs released from disintegrating gravid proglottids in the intestinal lumen hatch inside the gut. Released hexacanth embryos penetrate villi, develop into cysticercoids, re-enter the lumen, and mature into adult worms. This leads to <b>massive hyperinfections (thousands of worms) </b>in malnourished children!",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>External Autoinfection</b>: Patient ingests eggs from their own perianal skin via contaminated fingers.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Indirect Cycle</b>: Ingestion of accidental insect IH (fleas/beetles) containing cysticercoids.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "D. Clinical Picture"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Hymenolepis nana</b>: Light: Asymptomatic.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Heavy: Abdominal pain, anorexia, diarrhea, vomiting, dizziness, headache.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Nervous Manifestations in Children (DOCTOR ALERT)</b>: Caused by systemic absorption of worm metabolic toxins → <b>Vertigo, extreme</b> <b>irritability, insomnia, night talk (الكلام والفرزع أثناء النوم)</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Hymenolepis diminuta</b>: Mostly asymptomatic; mild nausea, abdominal pain, diarrhea in heavy rodent-contact cases.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Dipylidium caninum</b>: Asymptomatic in light infections. Heavy infections cause indigestion, abdominal colic, diarrhea, and <b>Anal Pruritus </b>caused by active crawling of gravid pumpkin-seed proglottids out of the anus.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "E. Diagnosis &amp; Medical Management"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>H. nana Diagnosis</b>: Microscopy detecting characteristic eggs (30–47 µm) displaying <b>polar filaments </b>emerging from embryophore knobs. ELISA test (80% sensitivity).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>H. diminuta Diagnosis</b>: Detection of larger bile-stained eggs (60–80 µm) <b>lacking polar filaments</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>D. caninum Diagnosis</b>: Microscopic or macroscopic identification of <b>pumpkin-seed gravid proglottids </b>or <b>egg packets </b>in stool/perianal area.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Treatment Protocols (CRUCIAL EXAM RULES)</b>: <b>Drug of Choice</b>: <b>Praziquantel </b>(15–20 mg/kg single oral dose). Alternative: Niclosamide or Paromomycin.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>DOCTOR'S EXAM RULE 1 (FAMILY TREATMENT)</b>: All family members living with an H. nana patient <b>MUST be treated simultaneously </b>to eradicate direct person-to-person spread and autoinfection!",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>DOCTOR'S EXAM RULE 2 (REPEAT DOSAGE)</b>: Treatment <b>MUST BE REPEATED after 2–3 weeks</b>! Reason: Praziquantel destroys adult worms in the intestinal lumen but does NOT kill cysticercoid larvae embedded inside the intestinal villi. Repeating the dose after 2–3 weeks kills the newly emerged adult worms before they lay eggs!",
+        "lv": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Explicitly Skipped/Excluded Topics</b>: Complete anatomical count of vitelline follicles in mature proglottids was skipped."
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization Requirements</b>: Must Memorize: Structural distinction between H. nana egg (<b>has polar filaments</b>) vs H. diminuta egg (<b>no polar filaments</b>); D. caninum <b>egg packets</b> and <b>double genital pores</b>; treatment repetition rule (2–3 weeks)."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Drawing &amp; Identification</b>: Must be able to identify images of H. nana egg, H. diminuta egg, Dipylidium egg packet, Dipylidium pumpkin-seed proglottid, and Cysticercoid larvae.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Doctor's exam alerts",
+    "kind": "alerts",
+    "blocks": [
+     {
+      "t": "alert",
+      "tag": "EGG COMPARISON MCQs",
+      "h": "السؤال الأهم في كل امتحانات البارا: الفرق بين بيضة الـ H. nana وبيضة الـ H. diminuta! بيضة الـ H. nana فيها Polar filaments طالعة من الـ Polar knobs وشكلها Clear، بينما بيضة الـ H. diminuta أكبر ومافيهاش Polar filaments وأغمق!"
+     },
+     {
+      "t": "alert",
+      "tag": "Treatment Rule",
+      "h": "ليه بنكرر علاج الـ Hymenolepis nana بعد أسبوعين لـ 3 أسابيع؟ وليه بنعالج كل العيلة؟ بنكرره عشان الـ Praziquantel بيموت الـ Adults اللي في الـ Lumen بس، ومابيموتش الـ Cysticercoids المستخبية جوة الـ Villi! ولما بتكبر بعد أسبوعين بتبقى Adults فلازم نموتها بالجرعة الثانية! وعلاج العيلة كلها عشان الـ Autoinfection والعدوى المباشرة!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "طفل بيجيله كلام وفرزع ونرفزة بالليل (Night talk &amp; Irritability) وعنده وجع في بطنه، ايه الدودة المسببة؟ Hymenolepis nana بسبب امتصاص الـ Metabolic products بتاعتها!"
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Hymenolepis nana (Dwarf Tapeworm)</b>: Size: Smallest human tapeworm (1–4 cm).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Scolex: Armed with 1 ring of hooks.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Egg: 30–47 µm, <b>has 4–8 Polar Filaments</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Lifecycle: <b>NO IH required</b> (Direct cycle).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Unique: <b>Internal &amp; External Autoinfection</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Symptoms: Abdominal pain + <b>Nervous symptoms in kids (Irritability, Night talk)</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Treatment Rules: <b>Praziquantel </b>+ Treat whole family + <b>Repeat dose after 2–3 weeks</b> (to kill emerged cysticercoids!).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Hymenolepis diminuta (Rat Tapeworm)</b>: Scolex: <b>Unarmed (NO hooks!)</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Egg: 60–80 µm, bile-stained, <b>NO polar filaments</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "IH: Rat flea larva (Xenopsylla).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Dipylidium caninum (Dog Tapeworm)</b>: Proglottid: <b>Pumpkin seed shape</b>, <b>Double genital pores</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Egg: Passed in <b>Egg Packets</b> (8–15 eggs in a packet).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "IH: Dog/Cat flea larva (Ctenocephalides).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Symptoms: <b>Anal Pruritus</b> (proglottids crawl out of anus).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "trick",
+      "h": "<b>Exam Trick (متتلخبطش!)</b>: لو Egg مع Polar filaments → H. nana. لو Egg من غير Filaments وأكبر → H. diminuta. لو Egg packets أو قطعة شبه بذرة القرع → Dipylidium!"
+     }
+    ]
+   }
+  ]
+ },
+ "para-4": {
+  "title": "Nematodes & Ascaris lumbricoides",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "A. General Characteristics of Class Nematoda (Roundworms)"
+     },
+     {
+      "t": "p",
+      "h": "Nematodes are unsegmented, cylindrical worms tapering at both ends."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Body Wall &amp; Cuticle</b>: Covered by a tough, non-cellular cuticle. Body cavity is a pseudocoel.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Sexuality</b>: <b>Diecious (Separate Sexes) </b>with distinct sexual dimorphism:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Male Worm: Smaller, posterior end ventrally curved/coiled, equipped with copulatory spicules or bursa.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Female Worm: Larger, posterior end straight and conical. Extremely high reproductive capacity.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Digestive</b> <b>Tract</b>: Complete digestive tract comprising mouth, muscular <b>club-shaped esophagus</b>, straight intestine, and anus.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Lifecycle Pattern</b>: Direct lifecycle (no intermediate host required for most intestinal nematodes). Females lay unembryonated (immature) eggs that require environmental soil maturation.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "B. Medical Overview of Ascaris lumbricoides (Giant Intestinal Roundworm)"
+     },
+     {
+      "t": "p",
+      "h": "Ascaris lumbricoides is the largest nematode parasitizing the human intestine."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Detailed Description &amp; Clinical Specifics</b>"
+       ],
+       [
+        "<b>Disease Name</b>",
+        "<b>Ascariasis</b>"
+       ],
+       [
+        "<b>Geographical Distribution</b>",
+        "Cosmopolitan, worldwide; highest in warm, moist, tropical/subtropical regions with inadequate sanitation."
+       ],
+       [
+        "<b>Habitat</b>",
+        "Lumen of the <b>Small Intestine</b> (jejunum). Unattached, maintains position by muscle tone."
+       ],
+       [
+        "<b>Definitive Host (DH)</b>",
+        "<b>Human</b>. (NO Intermediate Host!)."
+       ],
+       [
+        "<b>Infective Stage</b>",
+        "<b>Embryonated Egg containing 2nd-stage (L2/L3) Rhabditiform Larva</b>."
+       ],
+       [
+        "<b>Diagnostic Stage</b>",
+        "<b>Fertilized or Unfertilized Egg in Stool</b>."
+       ]
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "C. Morphological Identification"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Adult Worms</b>: Elongated, cylindrical, creamy-white or pinkish. Mouth surrounded by <b>three finely toothed lips </b>(1 dorsal, 2 ventrolateral). Club-shaped esophagus. <b>Male</b>: Length 15–30 cm × 3–4 mm width; ventrally curved tail carrying two equal copulatory spicules.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Female</b>: Length 20–40 cm × 5–6 mm width; straight conical tail. Oviparous, laying up to <b>200,000 eggs per day </b>(uteri contain up to 27 million eggs).",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Egg Varieties (CRUCIAL EXAM DIFFERENTIATION)</b>:",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Fertilized Egg</b>",
+        "<b>Unfertilized Egg</b>",
+        "<b>Decorticated Egg</b>"
+       ],
+       [
+        "<b>Shape &amp; Size</b>",
+        "Oval / Round; 45–75 µm × 35–50 µm.",
+        "Elongated / Narrower; 80–90 µm × 40–50 µm.",
+        "Variable (fertilized or unfertilized)."
+       ],
+       [
+        "<b>Outer Coat</b>",
+        "Thick shell covered by coarse, golden- brown <b>mammillated albuminous coat</b> (bile-stained).",
+        "Thinner shell with irregular, prominent <b>mammillated coat</b>.",
+        "<b>Lacks outer albuminous mammillated coat</b> (smooth shell)."
+       ],
+       [
+        "<b>Internal Content</b>",
+        "Contains unsegmented ovum with clear crescentic spaces at both poles.",
+        "Filled with disorganized, highly refractile granules (no ovum).",
+        "Contains ovum or granules depending on fertilization."
+       ]
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": "Ascaris Heart-Lung Migration Pathway",
+      "nodes": [
+       "Ingested Embryonated Egg (L2)",
+       "Hatches in Small Intestine",
+       "L2 Larva penetrates Gut Wall",
+       "Porto-Hepatic Circulation",
+       "Liver",
+       "IVC",
+       "Right Heart",
+       "Pulmonary Artery",
+       "Lungs",
+       "Alveoli (Molts 2x)",
+       "Trachea",
+       "Pharynx",
+       "Swallowed to SI",
+       "Matures to Adult"
+      ],
+      "branches": []
+     },
+     {
+      "t": "h3",
+      "h": "D. Life Cycle &amp; Heart-Lung Migration"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "Adult females lay unembryonated eggs passed in human feces onto soil.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Eggs embryonate in moist, warm, shaded soil; larva develops into the <b>infective 2nd-stage rhabditiform larva (L2)</b> inside the egg shell after 18 days to several weeks.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Transmission</b>: Ingestion of embryonated eggs in fecally contaminated food, water, unwashed vegetables, or dirty fingers (geophagy in children). Houseflies act as mechanical vectors.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Intestinal Hatching &amp; Complex Migration</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Ingested eggs hatch in the small intestine, releasing L2 larvae.",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "Larvae penetrate the intestinal mucosa → enter portal venules → travel to <b>Liver</b> → hepatic vein → Inferior Vena Cava → <b>Right side of Heart </b>→ <b>Pulmonary Artery </b>→ <b>Lungs</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "7.",
+        "h": "Larvae break out of pulmonary capillaries into <b>Alveoli</b>, where they <b>molt twice </b>and enlarge.",
+        "lv": 0
+       },
+       {
+        "mk": "8.",
+        "h": "Juvenile worms migrate up the bronchial tree → <b>Bronchi </b>→ <b>Trachea </b>→ <b>Pharynx</b> → swallowed down the esophagus → stomach → <b>Small Intestine</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "9.",
+        "h": "In the small intestine, larvae mature into adult worms. Total cycle duration from ingestion to egg laying is <b>2–3 months</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "E. Clinical Manifestations &amp; Complications"
+     },
+     {
+      "t": "p",
+      "h": "Ascariasis pathology is divided into three distinct phases:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Pulmonary Phase (Larval Migration)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Loeffler's Syndrome (Verminous Pneumonia)</b>: Caused by larval migration breaking through alveolar capillaries, triggering allergic hypersensitivity reactions.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Symptoms: Low-grade fever, cough, blood- tinged sputum, dyspnea, asthma-like wheezing, transient pulmonary infiltrates on X-ray, and marked <b>Peripheral Eosinophilia</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Visceral Larva Migrans: If larvae enter pulmonary veins → left heart → systemic circulation → lodge in ectopic organs (brain, liver, eyes), forming eosinophilic granulomas.",
+        "lv": 1
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Intestinal Phase (Adult Worms)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Nausea, vomiting, colicky abdominal pain, diarrhea, malnutrition, impaired protein absorption, and stunted growth in children.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Heavy Worm Burden: Can tangle into boluses causing <b>Mechanical Intestinal Obstruction</b>, volvulus, intussusception, or intestinal perforation.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Toxic Reactions: Absorption of worm excretory products causes urticaria, facial edema, and nervous irritability (convulsions/insomnia).",
+        "lv": 1
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Ectopic Ascariasis (Wanderlust Migration)</b>:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Adult worms wander when provoked by fever, anesthesia, or improper dosage of anthelmintics!",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Upward Migration: Worms vomited up through mouth/nose, or migrate into the <b>Biliary Duct</b> (causing acute biliary colic, obstructive jaundice, cholangitis, hepatic abscess) or <b>Pancreatic Duct</b> (acute pancreatitis).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Downward Migration: Migration into vermiform appendix causing <b>Obstructive Appendicitis</b>.",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "F. Laboratory Diagnosis &amp; Treatment"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Direct Stool Examination</b>: Microscopic detection of characteristic <b>fertilized, unfertilized, or decorticated eggs </b>using saline wet mounts or floatation concentration techniques.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>DOCTOR'S EXAM TRAP (MALE-ONLY INFECTION)</b>: If a patient harbors <b>only male Ascaris worms</b>, <b>NO eggs will be found in stool examination</b>! Diagnosis relies on X-ray, US, or worm expulsion.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Imaging &amp; Visual Detection</b>: Barium Swallow X-ray: Worms appear as radio-opaque \"curling cords\" or \"tramline\" parallel lines in the intestine.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Ultrasonography / CT / Endoscopy: Visualization of adult worms in biliary/intestinal tracts.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Sputum / Gastric Washings: Detection of migrating larvae during the pulmonary phase.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Blood: Marked <b>Eosinophilia</b> during early larval pulmonary migration.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Treatment Protocols</b>: <b>First-line Drugs</b>: <b>Albendazole </b>(400 mg single oral dose) OR <b>Mebendazole </b>(100 mg BID for 3 days or 500 mg single dose) OR <b>Ivermectin</b> (150–200 µg/kg).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pediatric Care</b>: Provide <b>Vitamin A supplementation</b>.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Surgical Intervention</b>: Emergency surgery required for intestinal, appendiceal, or biliary obstruction.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Retreatment recommended after 3–6 months in endemic regions.",
+        "lv": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Explicitly Skipped/Excluded Topics</b>: Detailed neuro-muscular anatomy of nematode body walls was omitted."
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization Requirements</b>: Must Memorize: Egg types (Fertilized vs Unfertilized vs Decorticated characteristics), Heart-Lung migration pathway order, Loeffler's syndrome definition, Ectopic migration triggers, Albendazole single dose (400 mg)."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Drawing &amp; Identification</b>: Must be able to identify under the microscope: Fertilized Egg, Unfertilized Egg, Decorticated Egg, Adult Male (curved tail with spicules) vs Female (straight tail).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Doctor's exam alerts",
+    "kind": "alerts",
+    "blocks": [
+     {
+      "t": "alert",
+      "tag": "The Male-Only Trap",
+      "h": "سؤال موضع امتحان مشهور جداً: عيان عنده كل الأعراض الكلينيكال بتاعت الـ Intestinal Ascariasis وعملنا له Stool examination طلع Negative! ايه السبب؟ The patient harbors MALE worms only! وطالما مفيش Females مش هيبقى فيه Eggs فـ الاستول!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الـ Migration بتاعة لارفة الاسكاريس في الرئة بتعمل حاجة اسمها Loeffler's syndrome! عبارة عن Pneumonia وتظهر في الـ X-ray مع Cough و Blood-tinged sputum و Eosinophilia عالية جداً!"
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "الـ Wanderlust دي ظاهرة خروج الاسكاريس عن مسارها الطبيعي! لما العيان يسخن أو ياخد دوا بجرعة غلط، الدودة تتهيج وتطلع في الـ Biliary duct تعمل Jaundice و Liver abscess أو تنزل في الـ Appendix تعمل Appendicitis!"
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Organism</b>: Ascaris lumbricoides (Giant Intestinal Roundworm).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Habitat</b>: Small intestine lumen (jejunum). NO Intermediate Host!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Adult Morphology</b>: 3 finely toothed lips. Male = 15–30 cm (curved tail + 2 spicules). Female = 20–40 cm (straight tail, lays 200k eggs/day).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Egg Types</b>: Fertilized: Round (45–75 µm), bile-stained, coarse mammillated coat, central ovum.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Unfertilized: Elongated (80–90 µm), filled with refractile granules.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Decorticated: Lacks outer mammillated albuminous coat.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Migration Route</b>: Gut → Portal Vein → Liver → Heart → <b>Lungs (Alveoli) </b>→ Trachea → Pharynx → Gut.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Highlights</b>: Lungs: <b>Loeffler's Syndrome</b> (Pneumonia + Eosinophilia + Blood-tinged sputum).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Gut: Intestinal obstruction, malnutrition, Vitamin A deficiency.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Wanderlust (Ectopic): Biliary obstruction, liver abscess, appendicitis (provoked by fever/improper drugs!).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "trick",
+      "h": "<b>Exam Traps (خلي بالك جداً!)</b>: لو عيان عنده أعراض ومافيش Eggs فـ الاستول → عنده <b>Male worms ONLY</b>!"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "الـ Diagnosis فـ الرئة بالـ Eosinophilia والـ Sputum examination.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Drug of Choice</b>: <b>Albendazole 400 mg </b>single dose (or Mebendazole).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "path-1": {
+  "title": "Introduction to Pathology & Acute Inflammation",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Overview &amp; Foundational Definitions"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Pathology (علم الأمراض):</b> The scientific study of disease structure and function.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Core Scope: </b>Pathology examines disease <b>Definition</b>, <b>Etiology </b>(causative agents/factors), <b>Pathogenesis </b>(mechanisms of disease development), <b>Morphologic Changes </b>(Gross and Microscopic examination), <b>Clinical Significance </b>(signs and symptoms), <b>Complications</b>, and <b>Fate</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Crucial Boundary: </b>Pathology does<b> NOT</b> study treatment or drug dosages (خلي بالك جداً، احنا في الباثولوجي مالناش دعوة بالعلاج!).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Etiology vs. Pathogenesis Example:</b> In Helicobacter pylori infection, the Etiology is the bacterium H. pylori. The Pathogenesis comprises the sequence of events (cytotoxin release, mucosal barrier disruption, chronic immune activation) leading to acute/chronic gastritis, peptic ulceration, or gastric carcinoma.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Gross Examination Standard (The 3 S's &amp; 3 C's Rule)"
+     },
+     {
+      "t": "p",
+      "h": "When describing pathological organ specimens (Jars/Grosstargets), evaluate systematically:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>3 S's: Size </b>(enlarged/shrunken), <b>Shape </b>(normal/deformed), <b>Surface </b>(smooth/nodular/granular).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>3 C's: Color</b> (pale/yellow/red), <b>Consistency </b>(soft/firm/hard), <b>Cut-section </b>(greasy/hemorrhagic/necrotic).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Capsule &amp; Borders:</b> Tense/intact/thickened capsule; sharp or rounded borders.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Definition and Core Prerequisites of Inflammation"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Inflammation is defined as the \"dynamic response of vascularized living tissue to injury.\"",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Two Absolute Prerequisites:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Living Tissue (نسيج حي):</b> Dead or necrotic tissue cannot undergo inflammation independently because inflammatory vascular and cellular responses require active microcirculation and systemic cell signaling.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Vascularized Tissue (حتة فيها blood vessels):</b> Tissue must possess blood vessels.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Cartilage is an avascular tissue (bacterially or mechanically damaged cartilage gets nutrients by diffusion from synovium). Therefore, primary cartilage inflammation does not occur—inflammation occurs in the surrounding vascularized synovial membrane!"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Aims of Inflammation:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Protective mechanism to isolate and eliminate the initial cause of cell injury.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Clear out necrotic cells and tissue debris.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Serve as a mandatory preparatory step before tissue repair, healing, and immune response activation.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Causes &amp; Nomenclature of Inflammation"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Causes:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Physical:</b> Mechanical trauma, extreme heat/cold, ionizing radiation.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Chemical:</b> Strong acids, alkalis, organic/inorganic toxins, poisons.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Infection:</b> Bacteria, viruses, fungi, parasites.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Immunological:</b> Antigen-antibody complexes (Type I-III hypersensitivity), cell-mediated immune responses (Type IV hypersensitivity).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Nomenclature (Medical Suffix -itis):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Dermatitis (skin), Gastritis (stomach), Stomatitis (mouth/oral mucosa), Arthritis (joint), Orchitis (testis), Oophoritis (ovary).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "h": ""
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "During an oral exam, a student incorrectly said \"lungitis\" for lung inflammation! Lung inflammation is correctly named <b>Pneumonia</b> (alveolar parenchymal inflammation), <b>Bronchitis </b>(bronchial airways), or <b>Bronchiolitis</b>. There is no medical term called \"lungitis\"!"
+     },
+     {
+      "t": "h3",
+      "h": "Cardinal Clinical Signs of Acute Inflammation"
+     },
+     {
+      "t": "p",
+      "h": "The classical local manifestations (Cardinal Signs) include:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Redness (Rubor / Redness): </b>Caused by arteriolar vasodilation and engorgement of the capillary bed (erythema).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Heat (Calor / Hotness):</b> Caused by increased blood flow of warm core blood to the dilated cutaneous/peripheral vessels.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Swelling (Tumor / Swelling): </b>Caused by fluid exudation into the interstitial space.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Pain (Dolor / Pain):</b> Caused by pressure of fluid exudate on local sensory nerve endings and stimulation by chemical mediators (Bradykinin, Prostaglandin E2).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Loss of Function (Functio Laesa):</b> Caused by pain, tissue swelling, and reflex muscle inhibition (e.g., a patient with a deep neck abscess holding their neck rigid, or a patient with a leg boil dragging their foot).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Vascular Events in Acute Inflammation"
+     },
+     {
+      "t": "p",
+      "h": "Following tissue injury, the microcirculation undergoes a distinct sequence of vascular changes:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Transient Vasoconstriction:</b> Neurogenic reflex constriction of arterioles lasting a few seconds to minutes.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Vasodilation &amp; Increased Blood Flow: </b>Arteriolar dilation followed by opening of new capillary beds. Mediated by Histamine and Nitric Oxide (NO). Leads to hyperemia, redness, and heat. 3. <b>Increased</b> <b>Vascular Permeability: </b>Escape of protein-rich fluid (exudate) into extravascular tissues. 4. <b>Stasis &amp; Leukocyte Margination:</b> Loss of intravascular fluid increases blood viscosity and slows circulation, causing red blood cells to form central rouleaux and pushing leukocytes to the peripheral vascular wall.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Mechanisms of Increased Vascular Permeability"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Mechanism</b>",
+        "<b>Mediators &amp; Stimuli</b>",
+        "<b>Vessel Site Affected</b>",
+        "<b>Duration / Pattern</b>"
+       ],
+       [
+        "<b>Endothelial Cell Contraction</b>",
+        "Histamine, Bradykinin, Leukotrienes",
+        "Post-capillary venules",
+        "Immediate transient response (15–30 min)"
+       ],
+       [
+        "<b>Direct Endothelial Injury</b>",
+        "Severe burns, lytic toxins, trauma",
+        "Arterioles, capillaries, venules",
+        "Immediate sustained response (hours to days)"
+       ],
+       [
+        "<b>Leukocyte-Mediated Injury</b>",
+        "Neutrophil ROS &amp; lysosomal enzymes",
+        "Venules &amp; pulmonary capillaries",
+        "Delayed prolonged response"
+       ],
+       [
+        "<b>Transcytosis</b>",
+        "VEGF via vesiculo-vacuolar organelles (VVOs)",
+        "Venules",
+        "Prolonged leakage"
+       ]
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Vesiculo-vacuolar organelles (VVOs) are interconnected uncoated cytoplasmic vesicles and vacuoles that enlarge during inflammation to facilitate transcytosis across endothelial cells."
+     },
+     {
+      "t": "h3",
+      "h": "Inflammatory Exudate vs. Transudate"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Parameter</b>",
+        "<b>Inflammatory Exudate</b>",
+        "<b>Transudate</b>"
+       ],
+       [
+        "<b>Definition</b>",
+        "Inflammatory fluid output due to increased vascular permeability",
+        "Non-inflammatory fluid output due to hydrostatic/oncotic imbalance"
+       ],
+       [
+        "<b>Capillary Permeability</b>",
+        "<b>Increased</b> (endothelial gaps open)",
+        "<b>Normal</b> (intact endothelium)"
+       ],
+       [
+        "<b>Protein Content</b>",
+        "<b>High (&gt; 3.0 g/dL)</b> (contains albumin, globulin, fibrinogen)",
+        "<b>Low (&lt; 3.0 g/dL)</b> (mostly albumin)"
+       ],
+       [
+        "<b>Specific Gravity</b>",
+        "<b>High (&gt; 1.020)</b>",
+        "<b>Low (&lt; 1.020)</b>"
+       ],
+       [
+        "<b>Cellular Content</b>",
+        "<b>Numerous inflammatory cells</b> (neutrophils, debris)",
+        "<b>Scanty cells</b> (few mesothelial/epithelial cells)"
+       ],
+       [
+        "<b>Appearance &amp; Clotting</b>",
+        "Turbid, viscous, clots spontaneously (high fibrinogen)",
+        "Clear, watery, does not clot"
+       ]
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Cellular Events: The Leukocyte Journey"
+     },
+     {
+      "t": "p",
+      "h": "Leukocytes undergo a 5-step sequential journey from the blood vessel to the site of injury."
+     },
+     {
+      "t": "p",
+      "h": ""
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "You <b>MUST</b> memorize these 5 steps in exact chronological order for MCQs! (متتلخبطش في الترتيب خالص!)."
+     },
+     {
+      "t": "h4",
+      "h": "Intravascular Compartment"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Margination (ترصيف):</b> Slowing of blood flow causes leukocytes to migrate from the central axial stream toward the endothelial surface.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Rolling &amp; Adhesion (دحرجة والتصاق):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Rolling: Leukocytes roll loosely on endothelium. Mediated by <b>Selectins</b> (E-selectin, P-selectin on endothelium; L-selectin on leukocytes).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Firm Adhesion: Leukocytes adhere firmly to endothelium. Mediated by <b>Integrins </b>(LFA-1, Mac-1, VLA-4 on leukocytes) binding to endothelial adhesion molecules (<b>ICAM-1</b>, <b>VCAM-1</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Transmigration / Diapedesis / Emigration (الهجرة):</b> Leukocytes squeeze through intercellular endothelial junctions into extravascular tissue, crossing the basement membrane by releasing collagenases. Mediated by <b>PECAM-1 (CD31)</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Extravascular Compartment"
+     },
+     {
+      "t": "steps",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Chemotaxis (الانجذاب الكيميائي):</b> Directed movement of leukocytes along a chemical concentration gradient toward the injury site (moving from low concentration to high concentration).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Chemotactic Factors: Endogenous (C5a, Leukotriene B4 [LTB4], IL-8) and Exogenous (bacterial peptides e.g., N-formyl methionine).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Phagocytosis (البلعمة):</b> Ingestion and intracellular destruction of microbes, necrotic cells, and foreign material by phagocytes (Neutrophils, Macrophages).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Phagocytosis Steps: 1) Recognition and Attachment (enhanced by opsonins: IgG Fc region, C3b), 2) Engulfment (pseudopods enclose microbe forming a <b>phagosome</b>), 3) Fusion with lysosome forming a <b>phagolysosome</b>, 4) Intracellular Killing and Degradation (Oxygen-dependent NADPH oxidase MPO system producing ROS &amp; hypochlorite HOCl; Oxygen-independent lysozyme, defensins, acid hydrolases).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Doctor's Analogy: Phagocytosis functions identically to the feeding process of an amoeba!",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Classification &amp; Types of Inflammation"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Acute Inflammation:</b> Short duration (minutes to days), rapid onset, prominent vascular response, fluid exudation, neutrophilic infiltrate.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Suppurative (Purulent) Inflammation: </b>Acute inflammation characterized by pus formation (<b>liquefactive necrosis</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Causative Organisms (Pyogenic Organisms): Staphylococcus aureus, Streptococcus pyogenes, Pneumococci, Gonococci.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Composition of Pus: Living and dead pyogenic bacteria, necrotic tissue debris, inflammatory fluid exudate, dead and dying neutrophils (pus cells), bacterial toxins.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Types of Suppurative Inflammation:",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Localized Suppurative (Abscess - الخراج): </b>Focal pus collection within an organ or tissue. Staphylococcus aureus produces <b>Coagulase</b>, an enzyme that converts fibrinogen to fibrin, creating a thick fibrous walling-off around the lesion → <b>Thick, yellow, localized pus</b>, rapid onset (48 hours).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Furuncle (Boil): Acute suppurative inflammation of a single hair follicle and its associated sebaceous gland.",
+        "lv": 2
+       },
+       {
+        "mk": "•",
+        "h": "Carbuncle: Extensive, deep, communicating suppurative lesion formed by multiple furuncles connected in subcutaneous tissue (common on upper back/neck in diabetic patients).",
+        "lv": 2
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diffuse Suppurative (Cellulitis - التهاب خلوي): </b>Spreading, non-circumscribed acute suppurative inflammation in loose connective tissue. Hemolytic Streptococci produce <b>Fibrinolysin</b> (breaks fibrin clots) and <b>Hyaluronidase </b>(degrades connective tissue ground substance) → <b>Thin, watery, sanguineous, widespread diffuse exudate</b>, slow resolution.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Non-Suppurative Acute Inflammation:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Catarrhal: Mild mucosal inflammation with abundant mucus secretion (e.g., common cold rhinitis).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Membranous / Pseudomembranous: Formation of a false membrane composed of necrotic fibrin, dead cells, and bacteria over mucosa (e.g., Diphtheria in pharynx, Clostridium difficile colitis).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Serous: Marked fluid exudation with low protein/cell content (e.g., skin burn blisters).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Fibrinous: Exudate rich in fibrinogen that forms thick fibrin threads (e.g., \"Bread-and-butter\" fibrinous pericarditis in rheumatic fever).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Hemorrhagic: Severe vascular damage with RBC extravasation (e.g., Smallpox, Anthrax).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Necrotizing &amp; Allergic.",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Chronic Non-Specific Inflammation:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infiltrate of chronic mononuclear cells: Lymphocytes, Plasma cells, Macrophages.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Angiogenesis (new capillary formation) and fibroblastic proliferation.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Tissue destruction and scarring.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Endarteritis Obliterans:</b> Progressive fibrous thickening of the intima of small arteries leading to luminal narrowing or obliteration.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Endarteritis obliterans is a classic histological landmark described in chronic non-specific inflammatory tissue sections!"
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Detailed pharmacologic drug dosages for anti-inflammatory agents were explicitly excluded (مالناش دعوة بالعلاج).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> The exact chronological 5-step order of the Leukocyte Journey (Margination → Rolling → Adhesion → Transmigration → Chemotaxis → Phagocytosis).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> Comparison parameters between Exudate vs. Transudate (Protein &gt; 3 g/dL, Specific Gravity &gt; 1.020).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: </b>Bacterial enzymes dictating localized vs. diffuse suppuration (<b>Coagulase </b>in Staph vs. <b>Fibrinolysin/Hyaluronidase</b> in Strep).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diagrams &amp; Identification Requirements:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Diagrams of leukocyte transmigration and vascular changes are for <b>identification only</b> in MCQ case scenarios—students are not required to draw vascular networks.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Specific Exam Instructions:</b> Clinical case scenarios will describe patient symptoms (e.g., \"A patient presents with a localized, hot, red, painful neck mass with an opaque yellow center...\"). Students must recognize these cardinal signs as an <b>Acute Suppurative Abscess</b>.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Essential Concepts &amp; Doctor Alerts"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition Rule:</b> Inflammation = Dynamic response of vascularized living tissue to injury. Cartilage (avascular) doesn't inflame primarily! Dead tissue can't inflame!",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "h": "<b>Doctor Exam Alert (Lungitis Warning):</b> مفيش حاجة اسمها \"lungitis\"! التهاب الرئة اسمه Pneumonia أو Bronchitis."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>5 Cardinal Signs:</b> Redness (Rubor), Heat (Calor), Swelling (Tumor), Pain (Dolor), Loss of Function (Functio laesa).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Permeability Mechanisms:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Histamine/Bradykinin → Endothelial contraction in post-capillary venules (Immediate transient).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Direct injury → Immediate sustained.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Transcytosis → Vesiculo-vacuolar organelles (VVOs).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Crucial Numbers &amp; Comparisons"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Exudate: </b>Protein <b>&gt; 3.0 g/dL</b>, Specific Gravity <b>&gt; 1.020</b>, Increased permeability, High neutrophils.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Transudate: </b>Protein <b>&lt; 3.0 g/dL</b>, Specific Gravity <b>&lt; 1.020</b>, Normal permeability, Clear fluid.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Enzymes &amp; Bacterial Traps"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Abscess (Staph aureus): </b>Produces <b>Coagulase</b> → Fibrin wall → Localized, thick pus, rapid 48h onset.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cellulitis (Streptococci): </b>Produces <b>Hyaluronidase &amp; Fibrinolysin</b> → Breaks tissue barriers → Diffuse, thin, spreading exudate.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Chronological MCQ Order (Leukocyte Journey)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "Margination → 2. Rolling (Selectins) &amp; Adhesion (Integrins: ICAM-1/VCAM-1) → 3. Transmigration (PECAM-1 / CD31) → 4. Chemotaxis (C5a, LTB4, IL-8) → 5. Phagocytosis (Amoeba-like).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "path-2": {
+  "title": "Cell Injury, Degeneration, Steatosis, Necrosis & Apoptosis",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Definition &amp; Causes of Cell Injury"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Cell Injury: </b>A set of biochemical, morphological, and functional changes that occur when the state of cellular <b>Homeostasis</b> (maintenance of a constant internal environment) is disrupted by physical, chemical, or biological stresses.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Adaptation vs. Injury: </b>If stress is mild/moderate and cell can adjust → <b>Adaptation </b>(Atrophy, Hypertrophy, Hyperplasia, Metaplasia). If cell cannot adapt or stress is severe → <b>Cell Injury</b> (Reversible Degeneration vs. Irreversible Cell Death).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Causes of Cell Injury"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Hypoxia (Decreased O2 Supply):</b> Most common cause of cell injury.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Ischemia: Cut-off of blood supply due to arterial occlusion or atherosclerosis (<b>Ischemia is the most common cause of hypoxia</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Inadequate Oxygenation: Cardiopulmonary failure.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Decreased O2-Carrying Capacity: Anemia, Carbon Monoxide (CO) poisoning.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Infectious Agents:</b> Viruses, bacteria, fungi, parasites.",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "<b>Physical Agents:</b> Trauma, extreme heat/cold, radiation, electrical shock.",
+        "lv": 0
+       },
+       {
+        "mk": "7.",
+        "h": "<b>Chemical Agents &amp; Drugs:</b> Poisons (cyanide, arsenic), strong acids/alkalis, environmental pollutants, therapeutic drugs.",
+        "lv": 0
+       },
+       {
+        "mk": "8.",
+        "h": "<b>Immunological Reactions:</b> Autoimmune diseases, anaphylactic reactions.",
+        "lv": 0
+       },
+       {
+        "mk": "9.",
+        "h": "<b>Nutritional Imbalances:</b> Protein-calorie malnutrition, vitamin deficiencies, lipid excess (atherosclerosis, obesity).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Reversible Cell Injury (Degeneration)"
+     },
+     {
+      "t": "p",
+      "h": "Reversible injury affects the cytoplasm while the <b>NUCLEUS REMAINS NORMAL</b> (خد بالك، طالما النواة سليمة الخلية تقدر ترجع للنورمال تاني!). If the injurious stimulus is removed, the cell returns to normal structure and function."
+     },
+     {
+      "t": "h4",
+      "h": "1. Cloudy Swelling (Cellular Swelling / Hydropic Change)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Earliest, mildest form of reversible cell injury characterized by intracellular accumulation of water.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pathogenesis:</b> Hypoxia → impaired mitochondrial oxidative phosphorylation → decreased ATP production → failure of the cell membrane Na⁺/K⁺ ATPase pump → influx of Na⁺ and water into cytoplasm → cellular swelling.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gross Appearance:</b> Organ (liver, kidney) is enlarged, increased in weight, soft in consistency, capsule is tense, cut surface bulges and appears pale/opaque (cloudy).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Microscopic Appearance: </b>Cells are swollen, cytoplasm contains fine eosinophilic granules, cell margins are indistinct, <b>nucleus is normal</b>, local blood capillaries are compressed.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "2. Hydropic Change"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Advanced stage of cloudy swelling where water accumulation forms large, distinct cytoplasmic vacuoles.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Examples:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Epidermal keratinocytes in thermal burns, urticaria, and viral infections (e.g., poxvirus vesicles).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Ballooning Degeneration of Hepatocytes:</b> Hepatocyte swelling with clear vacuolated cytoplasm seen in acute viral hepatitis and toxic alcohol injury.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Fatty Change (Steatosis)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Pathological accumulation of excess neutral fat (triglycerides) within parenchymatous cells (most commonly liver, heart, kidneys).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Pathogenesis of Fatty Liver (Steatosis)"
+     },
+     {
+      "t": "p",
+      "h": "Normal liver processes free fatty acids (FFAs) into triglycerides, which complex with apoproteins to form lipoproteins exported into blood. Steatosis occurs via:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "Increased delivery of FFAs to liver (starvation, uncontrolled diabetes mellitus).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Increased esterification of FFAs to triglycerides.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Decreased mitochondrial fatty acid oxidation (alcohol toxicity).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Decreased Apoprotein Synthesis:</b> Carbon tetrachloride (CCl4) poisoning and severe protein malnutrition (<b>Kwashiorkor</b>) inhibit apoprotein synthesis, blocking triglyceride export.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Chronic Alcohol Abuse: Combines increased FFA mobilization, decreased oxidation, and direct hepatotoxicity.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "converge",
+      "a": "Increased FFA Delivery (Starvation/Diabetes)",
+      "mid": "Hepatocyte Triglycerides",
+      "edge": "Blocked Export",
+      "out": "Accumulation / Steatosis",
+      "b": "Inhibited Apoprotein Synthesis (CCl4 / Kwashiorkor)"
+     },
+     {
+      "t": "h4",
+      "h": "Morphology of Fatty Liver"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Gross:</b> Liver is markedly enlarged, heavy (weight increased), soft, capsule is tense, bright yellow color, greasy to touch on cut section, rounded borders.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Microscopic: </b>Hepatocytes are swollen. Cytoplasm contains tiny lipid vacuoles that coalesce into a single large fat droplet, pushing and flattening the nucleus against the cell membrane → <b>Signet-Ring</b> <b>Cell</b> appearance.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Histological Stains for Fat:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Routine H&amp;E preparation dissolves fat during alcohol processing, leaving empty white round vacuoles.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Special Frozen Section Stains: <b>Sudan III </b>(stains fat orange), <b>Oil Red O </b>(stains fat bright red), <b>Osmic Acid</b> (stains fat black).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Heart Patterns of Fatty Change (DOCTOR’S EXAM ALERT!)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Diffuse Fatty Myocardium: </b>Caused by severe bacterial toxemia (e.g., <b>Diphtheria toxin</b>). Entire myocardium shows uniform yellow discoloration and softening.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Patchy Fatty Myocardium:</b> Caused by moderate, prolonged systemic hypoxia (e.g., severe chronic anemia). Alternating yellow bands of fatty myocardium and dark red bands of normal myocardium create the classic <b>Tigered Effect (Tiger-Striped Heart)</b>! (دي من أهم أسئلة المقارنة والـ MCQs!).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Irreversible Cell Injury &amp; Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Necrosis: </b>Localized death of cells or tissues in a living organism, accompanied by nuclear breakdown, cytoplasmic destruction, and an <b>inflammatory response</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Essential Mechanisms:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Enzymatic Digestion (Lysis): Autolysis by cell's own lysosomal enzymes and heterolysis by lysosomal enzymes from invading leukocytes.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Denaturation of Structural and Enzymatic Proteins.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Morphologic Hallmarks of Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Nuclear Changes (3 Sequential Stages - MUST KNOW!):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pyknosis (انكماش النواة):</b> Nuclear shrinkage and condensation of chromatin into a dense, dark, intense basophilic (blue) mass.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Karyorrhexis (تفتت النواة):</b> Fragmentation of the pyknotic nucleus into multiple small chromophilic dust-like nuclear pieces.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Karyolysis (ذوبان النواة):</b> Dissolution and fading of nuclear chromatin due to enzymatic hydrolysis by endonucleases and DNases; nucleus fails to stain and disappears.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "parts": [
+       "Normal Nucleus",
+       "Pyknosis (Shrinkage)",
+       "Karyorrhexis (Fragmentation)",
+       "Karyolysis (Dissolution)"
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Cytoplasmic Changes: </b>Marked <b>Eosinophilia</b> (loss of cytoplasmic basophilic RNA which normally binds blue hematoxylin dye, combined with denatured cytoplasmic proteins binding red eosin dye), glassy homogeneous appearance (loss of glycogen), myelin figures, and cell membrane rupture.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Morphologic Types of Necrosis"
+     },
+     {
+      "t": "h4",
+      "h": "1. Coagulative Necrosis (Ischemic Necrosis)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Cause:</b> Sudden ischemia / cut-off of arterial blood supply (thrombosis, embolism).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Occurrence: Affects ALL solid organs (Heart, Kidney, Spleen) EXCEPT the Central Nervous System (CNS / Brain)!</b>",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Ischemic necrosis of the Brain produces Liquefactive Necrosis, NOT Coagulative Necrosis! (أوعى تختار coagulative في المخ!)."
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Gross:</b> Raised, pale/yellow, wedge-shaped firm necrotic area surrounded by a hyperemic red border.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Microscopic: </b>Preservation of basic cellular outlines and tissue architecture for several days (<b>Ghost cells / Ghost outlines</b>). Cytoplasm is homogenous and intensely eosinophilic; nuclei are absent (pyknotic/karyolytic).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "2. Liquefactive Necrosis (Colliquative Necrosis)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Cause: </b>Bacterial/fungal pyogenic infections (abscesses) or <b>ischemic injury in the CNS / Brain</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pathogenesis:</b> Powerful lysosomal enzymes digest dead cells rapidly, transforming solid tissue into a liquid viscous mass (pus).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "3. Caseous Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Cause: </b>Characteristic hallmark of <b>Tuberculosis (TB)</b> infection.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gross:</b> Friable, soft, yellow-white, \"cheese-like\" appearance.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Microscopic:</b> Structureless, acellular, eosinophilic granular debris surrounded by granulomatous inflammation (epithelioid macrophages, Langhans giant cells, lymphocytes).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "4. Fat Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Enzymatic Fat Necrosis: </b>Occurs in <b>Acute Pancreatitis</b>. Escape of pancreatic lipases digests acinar cells and omental fat. Lipases hydrolyze triglycerides into free fatty acids, which bind calcium ions → <b>Saponification</b> (chalky-white deposits).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Traumatic Fat Necrosis:</b> Occurs following mechanical trauma to fat-rich tissues (e.g., female breast), causing a giant cell reaction.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "5. Fibrinoid Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Immune-mediated vascular damage. Antigen-antibody complexes deposited in arterial walls combine with leaked plasma fibrin, producing a bright pink, amorphous, structureless material in vessel walls (e.g., Polyarteritis Nodosa, Malignant Hypertension).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "6. Gangrenous Necrosis"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Clinical term for coagulative necrosis with superadded bacterial infection/liquefaction:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Dry Gangrene:</b> Ischemia of extremities (frostbite, senile atherosclerosis). Slow spread, clear line of demarcation, minimal bacterial infection.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Wet Gangrene:</b> Venous obstruction + severe bacterial infection (diabetic foot, strangulated bowel). Moist tissue, rapid spread, no clear demarcation, severe toxemia.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Gas Gangrene:</b> Deep wound infection by anaerobic Clostridium perfringens producing gas bubbles and lecithinase toxins.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Fate of Necrotic Tissue"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Small Area:</b> Enzymatic lysis → phagocytosis by macrophages → repair by regeneration or fibrosis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Large Area: </b>Encapsulation by a fibrous capsule → <b>Dystrophic Calcification</b> (calcium salt deposition in necrotic tissue with normal serum calcium levels).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Apoptosis (Programmed Cell Death)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> An active, energy-dependent (ATP-dependent), genetically regulated pathway of cell death where single isolated cells activate intrinsic enzymes that degrade their own nuclear DNA and cytoplasmic proteins.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Physiological Examples:</b> Embryogenesis (digit separation), hormone-dependent involution (menstrual endometrial shedding, lactating breast post-weaning), cell turnover in intestinal crypts, death of self-reactive T-cells in thymus.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Pathological Examples:</b> DNA damage (radiation, chemotherapy), misfolded protein accumulation, viral infections (hepatitis virus-induced councilman body death), atrophy after duct obstruction.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Morphology:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Single cell shrinkage and intense eosinophilic cytoplasm.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Chromatin condensation under nuclear membrane and internucleosomal DNA cleavage into 180-200 base pair fragments.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Cell membrane blebbing and formation of membrane-bound <b>Apoptotic Bodies</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Rapid phagocytosis by macrophages.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>CRUCIAL FEATURE: </b>Plasma membrane remains intact, no cellular leakage occurs → <b>NO INFLAMMATORY RESPONSE IS ELICITED!</b>",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Comparison: Necrosis vs. Apoptosis"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Feature</b>",
+        "<b>Necrosis</b>",
+        "<b>Apoptosis</b>"
+       ],
+       [
+        "<b>Pathologic Context</b>",
+        "<b>Always Pathological</b>",
+        "<b>Physiological or Pathological</b>"
+       ],
+       [
+        "<b>Cell Distribution</b>",
+        "<b>Groups of contiguous cells</b>",
+        "<b>Single isolated cells</b>"
+       ],
+       [
+        "<b>Cell Size</b>",
+        "<b>Swollen</b> (cellular edema)",
+        "<b>Shrunken</b> (cell contraction)"
+       ],
+       [
+        "<b>Energy Requirement</b>",
+        "<b>Passive</b> (No ATP required)",
+        "<b>Active</b> (ATP-dependent)"
+       ],
+       [
+        "<b>Plasma Membrane</b>",
+        "<b>Disrupted &amp; Leaky</b>",
+        "<b>Intact</b> (blebs into apoptotic bodies)"
+       ],
+       [
+        "<b>Inflammatory Response</b>",
+        "<b>Always present</b>",
+        "<b>NO Inflammatory Reaction</b>"
+       ],
+       [
+        "<b>Mechanism</b>",
+        "Enzymatic digestion &amp; protein denaturation",
+        "Gene activation &amp; caspase cascade"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Complex molecular biochemical caspase cascades (extrinsic vs intrinsic pathways) were covered conceptually without requiring memorization of individual caspase subunit numbers.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: </b>The 3 nuclear stages of necrosis (<b>Pyknosis</b>, <b>Karyorrhexis</b>, <b>Karyolysis</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: </b>Organ exceptions: Coagulative necrosis affects ALL solid organs <b>EXCEPT CNS/Brain</b> (which undergoes Liquefactive necrosis).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: </b>Heart fatty change patterns: <b>Diphtheria toxin = Diffuse </b>vs. <b>Anemia = Patchy / Tigered Effect</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diagrams &amp; Identification Requirements:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Histological slides showing Signet-Ring cells (Fatty liver), Ghost cells (Coagulative necrosis), Caseous necrosis (Cheesy TB), and Apoptotic bodies are required for <b>Microscopic Identification</b>.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Reversible vs. Irreversible Indicators"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Reversible (Degeneration): </b>Cytoplasm swollen/vacuolated, <b>Nucleus is NORMAL</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Irreversible (Cell Death): Nuclear breakdown (Pyknosis → Karyorrhexis → Karyolysis)</b> + Membrane rupture.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Steatosis &amp; Heart Traps"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Fatty Liver Stains:</b> Sudan III (Orange), Oil Red O (Red), Osmic Acid (Black). Empty white spaces on routine H&amp;E.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Fatty Liver Mechanisms:</b> CCl4 &amp; Kwashiorkor → Decreased apoproteins.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Heart Fatty Change (Exam Alert!):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diphtheria Toxin:</b> Diffuse yellow myocardium.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Anemia (Hypoxia): </b>Patchy yellow/red bands → <b>Tigered Effect (Tiger-Striped Heart)</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Necrosis Types Summary"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Coagulative: </b>All solid organs (Heart, Kidney, Spleen) <b>EXCEPT CNS/Brain!</b> Ghost cell outlines preserved.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Liquefactive: Brain Infarcts</b> &amp; Pyogenic Abscesses (Pus).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Caseous: Tuberculosis (TB)</b> - Cheesy, structureless eosinophilic debris.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Fat Necrosis: </b>Acute Pancreatitis (Lipase → Free Fatty Acids + Ca²⁺ → <b>Saponification</b> / Chalky white).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Fibrinoid:</b> Immune vessel damage (Polyarteritis nodosa).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Necrosis vs. Apoptosis Flash Comparison"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Necrosis: </b>Groups of cells, Swollen, Passive, Membrane disrupted, <b>Always Inflamed</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Apoptosis: </b>Single cells, Shrunken, Active (ATP), Membrane intact (Apoptotic bodies), <b>NO Inflammation!</b>",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "path-3": {
+  "title": "Tissue Response, Repair, Wound Healing & Granulomatous Inflammation",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Overview &amp; Core Concepts of Repair"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Repair:</b> The restoration of tissue architecture and function after injury.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Two Distinct Pathways:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Regeneration: </b>Replacement of injured damaged cells by new healthy cells of the <b>same cell type</b>. Restores complete original tissue architecture and function.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Fibrosis / Scarring: </b>Replacement of injured tissue by <b>granulation tissue</b>, which matures into dense collagenous fibrous tissue (scar formation). Occurs when tissue damage is severe, chronic, or affects non-dividing cells.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Classification of Body Cells by Regenerative Capacity"
+     },
+     {
+      "t": "p",
+      "h": "Body cells are divided into 3 categories based on their proliferative capacity and cell cycle status:"
+     },
+     {
+      "t": "h4",
+      "h": "1. Labile Cells (خلايا مستمرة الانقسام)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Continuously dividing cells that proliferate throughout life to replace aged or shed cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Cycle Status:</b> Continuously in cell cycle (G1 → S → G2 → M).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Examples:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Surface epithelia: Epidermis of skin, oral cavity mucosa, GI tract epithelium, respiratory tract lining, urinary tract mucosa.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Hematopoietic stem cells in bone marrow.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Regeneration Power:</b> Excellent power of regeneration.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "2. Stable Cells (خلايا ساكنة تنقسم عند الحاجة)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Quiescent cells that normally express low baseline proliferation, but retain the capacity to undergo rapid division in response to stimuli or injury.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Cycle Status:</b> Resting in G0 phase; stimulated into G1 by growth factors.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Examples:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Parenchymal cells of solid organs: Liver hepatocytes, renal tubular epithelium, pancreatic acini.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Mesenchymal cells: Fibroblasts, smooth muscle cells, vascular endothelial cells, osteoblasts.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Regeneration Power:</b> Good regenerative capacity, provided the connective tissue stromal framework (basement membrane) is intact.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "3. Permanent Cells (خلايا غير قابلة للانقسام نهائياً)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Terminally differentiated cells that have permanently lost the capacity for mitotic division after birth.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cell Cycle Status:</b> Permanently left cell cycle.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Examples:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Neurons in the Central Nervous System (Brain and Spinal Cord).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Cardiac myocytes (Heart muscle).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Skeletal muscle cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Regeneration Power: NO capacity for regeneration! </b>Injury to permanent cells is healed <b>EXCLUSIVELY BY FIBROSIS / SCAR FORMATION</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "A brain infarct or myocardial infarction can NEVER regenerate—healing is always by Gliosis (brain) or Fibrosis/Scarring (heart)! (المعلومة دي دايماً بتيجي في الامتحان!)."
+     },
+     {
+      "t": "h3",
+      "h": "Mechanisms of Healing"
+     },
+     {
+      "t": "h4",
+      "h": "1. Regeneration Examples"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Epidermis &amp; Mucous Membranes:</b> Marginal epithelial cells proliferate and creep/migrate over the clean wound bed until opposing edges meet (contact inhibition), followed by basement membrane reconstruction.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Liver Regeneration:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Mild Injury: Hepatocyte proliferation with intact reticulin framework restores normal lobular architecture.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Partial Hepatectomy: Resection of up to 60% of liver triggers <b>Compensatory Hyperplasia</b> driven by cytokines (TNF, IL-6) and growth factors (HGF, TGF-alpha). Oval cells (hepatic stem cells) proliferate when hepatocyte proliferation is blocked.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "2. Healing by Fibrosis / Scarring Steps"
+     },
+     {
+      "t": "p",
+      "h": "When ECM framework is destroyed or cells are permanent, repair proceeds through 3 overlapping stages:"
+     },
+     {
+      "t": "flow",
+      "parts": [
+       "Injury",
+       "1. Angiogenesis (VEGF)",
+       "2. Fibrogenesis (TGF- β, Collagen III)",
+       "3. Remodeling (MMPs, Collagen I, Myofibroblasts)"
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Angiogenesis (Neovascularization):</b> Formation of new blood vessels.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "From Pre-existing Vessels: Proteolysis of vessel basement membrane → endothelial cell migration toward VEGF gradient → endothelial proliferation → lumen formation → pericyte recruitment.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "From Bone Marrow Endothelial Precursor Cells (EPCs).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Fibrogenesis (Fibroblast Migration &amp; Collagen Deposition):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Migration and proliferation of fibroblasts at injury site driven by <b>PDGF</b>, <b>FGF-2</b>, and <b>TGF-beta</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "<b>TGF-beta (Transforming Growth Factor-beta):</b> The single most important fibrogenic cytokine. Stimulates fibroblast migration, collagen synthesis, and suppresses matrix degradation.",
+        "lv": 0
+       },
+       {
+        "mk": "7.",
+        "h": "Fibroblasts deposit proteoglycans and <b>Type III Collagen</b> (thin, flexible, immature fibers).",
+        "lv": 0
+       },
+       {
+        "mk": "8.",
+        "h": "<b>Maturation &amp; Remodeling:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "9.",
+        "h": "Replacement of Type III collagen by <b>Type I Collagen</b> (thick, strong, mature bundles).",
+        "lv": 0
+       },
+       {
+        "mk": "10.",
+        "h": "Differentiated <b>Myofibroblasts</b> (expressing alpha-smooth muscle actin) contract the wound.",
+        "lv": 0
+       },
+       {
+        "mk": "11.",
+        "h": "Matrix Metalloproteinases (MMPs e.g. collagenases) degrade excess matrix, regulated by TIMPs.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Granulation Tissue (نسيج حبيبي)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Soft, pink, granular, highly vascularized young connective tissue that forms during early wound repair.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Granulation tissue is the hallmark tissue of repair by fibrosis!"
+     },
+     {
+      "t": "h4",
+      "h": "Comparison: Granulation Tissue vs. Mature Scar"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "<b>Parameter</b>",
+        "<b>Granulation Tissue</b>",
+        "<b>Mature Scar</b>"
+       ],
+       [
+        "<b>Gross Appearance</b>",
+        "Moist, pink-to-red, granular texture, soft",
+        "Firm, grayish-white, smooth, avascular"
+       ],
+       [
+        "<b>Microscopic Components</b>",
+        "1. Newly formed thin-walled capillaries (Angiogenesis) 2. Active plump fibroblasts &amp; myofibroblasts 3. Inflammatory cells (Macrophages, Lymphocytes) 4. Scanty Type III Collagen",
+        "1. Dense, parallel Type I Collagen bundles 2. Inactive, flat fibrocytes 3. Few or no blood vessels (avascular) 4. Absence of inflammatory cells"
+       ],
+       [
+        "<b>Bleeding Tendency</b>",
+        "Bleeds easily with minor trauma",
+        "Does not bleed"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Doctor’s Question Alert: </b>The <b>Macrophage</b> is the \"Maestro Cell\" of granulation tissue and repair—it phagocytoses debris and secretes crucial cytokines (TGF-beta, PDGF, VEGF).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Cutaneous Wound Healing"
+     },
+     {
+      "t": "h4",
+      "h": "Primary Intention (First Intention / Healing by 1st Intention)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Conditions:</b> Clean, uninfected surgical incision, non-gaping with closely approximated margins, minimal tissue loss.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Sequence:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "24 Hours: Neutrophils enter clot; basal epithelial cells proliferate from margins.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "24–48 Hours: Epithelial spurs merge under scab.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Day 3: Macrophages replace neutrophils; granulation tissue invades wound space.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Day 5: Granulation tissue bridges gap; collagen fibers accumulate.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Week 2: Leukocytes, edema, and vascularity diminish; blanching begins.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Month 1: Minimal white scar without significant wound contraction.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Secondary Intention (Second Intention / Healing by 2nd Intention)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Conditions:</b> Large gaping wounds, wide tissue loss, infected wounds, deep ulcers, severe burns, or tooth extraction sockets.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Key Differences from Primary Intention:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Much greater tissue loss → larger volume of necrotic debris and clot.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Abundant <b>Granulation Tissue</b> required to fill the massive defect.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Basal epithelial cells fail to meet early</b> → prolonged re-epithelialization.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Marked Wound Contraction: </b>Driven by <b>Myofibroblasts</b>, reducing wound surface area by up to 80%.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Results in a large, prominent, irregular scar.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Factors Impairing Wound Healing"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Local Factors:</b> Infection (single most common cause of delayed healing), foreign bodies (sutures, glass, wood), blood supply inadequacy (ischemia), movement/mechanical stress, deep/extensive damage.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Systemic Factors:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Nutritional Deficiencies: <b>Vitamin C deficiency (Scurvy) </b>impairs proline/lysine hydroxylation, blocking collagen cross-linking; <b>Zinc deficiency </b>inhibits MMP enzymes; <b>Protein malnutrition</b> suppresses cell proliferation.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Metabolic Diseases: <b>Diabetes Mellitus</b> (microvascular disease, impaired neutrophil function, delayed collagen synthesis).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Hormonal &amp; Pharmacologic: <b>Corticosteroids</b> (inhibit TGF-beta, suppress inflammation and fibroplasia).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Complications of Wound Healing"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Chronic Ulcer:</b> Localized destruction/loss of surface epithelium creating a non-healing open sore.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Sinus (ناصور أعمى / جيب):</b> A blind-ended tract opening onto the skin or mucous membrane, lined by granulation tissue.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Fistula (ناصور متصل):</b> An abnormal patent passage connecting two internal hollow organs or connecting an internal hollow organ to the external skin surface.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Wound Dehiscence (انفتاق الجرح):</b> Surgical complication where a closed incision ruptures and reopens (most common after abdominal surgery due to elevated intra-abdominal pressure from coughing or straining).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Hypertrophic Scar vs. Keloid (DOCTOR’S EXAM ALERT!):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "<b>Hypertrophic Scar: </b>Excessive collagen accumulation raised above skin level, but <b>REMAINS LOCALIZED WITHIN THE ORIGINAL BOUNDARIES OF THE WOUND</b>. Tends to regress spontaneously over time.",
+        "lv": 0
+       },
+       {
+        "mk": "7.",
+        "h": "<b>Keloid: </b>Excessive collagen production that <b>EXTENDS BEYOND THE ORIGINAL MARGINS OF THE WOUND</b> into adjacent normal skin. Does not regress, high recurrence after excision, genetic predisposition in dark-skinned individuals.",
+        "lv": 0
+       },
+       {
+        "mk": "8.",
+        "h": "<b>Contracture:</b> Excessive contraction by myofibroblasts resulting in severe tissue deformity and joint stiffness. Common following extensive third-degree skin burns over flexor joints.",
+        "lv": 0
+       },
+       {
+        "mk": "9.",
+        "h": "<b>Epidermal Inclusion Cyst:</b> Trapped island of surface epithelium buried in dermis during wound closure, forming a keratin-filled cyst.",
+        "lv": 0
+       },
+       {
+        "mk": "10.",
+        "h": "<b>Marjolin's Ulcer: </b>Malignant transformation (<b>Squamous Cell Carcinoma - SCC</b>) developing in a chronic non-healing wound, burn scar, or long-standing osteomyelitis sinus tract after many years.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Chronic Granulomatous Inflammation"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Granuloma Definition: </b>A specific pattern of chronic inflammation characterized by focal microscopic aggregates of <b>modified macrophages called Epithelioid Cells</b>, surrounded by a collar of lymphocytes, plasma cells, fibroblasts, and Giant Cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Epithelioid Cells:</b> Activated macrophages stimulated by IFN-gamma; pale pink cytoplasm, indistinct cell borders, slipper-shaped elongated nucleus, specialized for cytokine secretion.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Giant Cells (Fusion of Epithelioid Cells):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Langhans Giant Cell: </b>Nuclei arranged in a horseshoe/arch pattern at periphery (characteristic of <b>Tuberculosis</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Foreign Body Giant Cell:</b> Nuclei scattered randomly throughout cytoplasm (characteristic of foreign materials e.g., sutures, talc).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Etiology of Granulomas:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infective Bacterial: <b>Tuberculosis</b> (Mycobacterium tuberculosis → Caseating Granuloma), Leprosy (Mycobacterium leprae).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infective Parasitic/Fungal: Schistosomiasis (Bilharzia egg granuloma), Histoplasmosis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Non-Infective / Foreign Body: Surgical sutures, Silicosis, Berylliosis. Unknown Origin: <b>Sarcoidosis</b> (Non-caseating granulomas), Crohn's disease.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Detailed gene sequencing of matrix metalloproteinases (MMPs) was omitted.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> Cell regenerative classifications: Labile (Skin/GI), Stable (Liver/Kidney), Permanent (Neurons/Cardiac Muscle).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: </b>Differences between <b>Primary vs. Secondary Intention</b> wound healing.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE: Hypertrophic Scar </b>(within wound borders) vs. <b>Keloid</b> (extends beyond wound borders).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diagrams &amp; Identification Requirements:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Microscopic identification of Granulation Tissue (capillaries + fibroblasts + macrophages), Langhans Giant Cells, Foreign Body Giant Cells, and Keloids.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Cell Proliferative Capacity Flash Memory"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Labile (Continuous):</b> Skin, GI mucosa, Bone marrow stem cells.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Stable (G0 → Divide on demand):</b> Liver (Hepatocytes), Kidney tubules, Fibroblasts, Endothelium.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Permanent (No Division → SCAR ONLY):</b> Neurons (Brain), Cardiac Myocytes (Heart), Skeletal Muscle.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Granulation Tissue vs. Scar"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Granulation Tissue:</b> Moist red, highly vascular (thin capillaries), plump fibroblasts, Type III Collagen, Macrophage = Maestro!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Mature Scar:</b> Gray-white, avascular, resting fibrocytes, dense Type I Collagen.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Primary vs. Secondary Intention"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Primary:</b> Clean surgical incision, close edges, minimal scar, NO wound contraction.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Secondary: </b>Large gap/infected/burns, abundant granulation tissue, <b>Myofibroblast-driven Wound Contraction</b>, prominent scar.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Scar &amp; Complications Traps"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Hypertrophic Scar: </b>Remains <b>WITHIN</b> original wound margins.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Keloid: </b>Extends <b>BEYOND</b> original wound margins into normal skin.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Contracture:</b> Excessive myofibroblast contraction (severe burn deformities across joints).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Marjolin's Ulcer: Squamous Cell Carcinoma (SCC)</b> arising in chronic non-healing burn scars or sinus tracts!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Sinus: </b>Blind-ended tract. <b>Fistula:</b> Patent tract connecting 2 hollow organs or organ to skin.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Granuloma Highlights"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Epithelioid Cells:</b> Modified macrophages (IFN-gamma stimulated, slipper nucleus).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Langhans Giant Cell:</b> Horseshoe peripheral nuclei (TB).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Foreign Body Giant Cell:</b> Scattered random nuclei.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "path-4": {
+  "title": "Cellular Adaptations, Dysplasia, Precancerous Lesions & Carcinoma in Situ",
+  "secs": [
+   {
+    "name": "Study guide",
+    "kind": "guide",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Cellular Adaptations Summary &amp; Review"
+     },
+     {
+      "t": "p",
+      "h": "Cells respond to physiological demands or pathological stresses through reversible structural adaptations:"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Atrophy (ضمور):</b> Decrease in cell size and organ size due to loss of cell substance (organelles/proteins).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Physiological: Thymus involution at puberty, postmenopausal uterine/ovarian atrophy, senile brain atrophy (hippocampus).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Pathological: Disuse atrophy (casted fractured limb), Denervation atrophy (polio motor neuron damage), Ischemic atrophy, Pressure atrophy (tumor/amyloid pressing on organ), Starvation atrophy.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Hypertrophy (ضخامة): </b>Increase in the <b>SIZE</b> of individual cells, resulting in organ enlargement. Occurs in permanent non-dividing cells (cardiac &amp; skeletal muscle).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Physiological: Skeletal muscle in bodybuilders; Pregnant uterine smooth muscle (hypertrophy + hyperplasia).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Pathological: Left Ventricular Hypertrophy (LVH) in hypertension or aortic valve stenosis.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Hyperplasia (فرط التنسج): </b>Increase in the <b>NUMBER</b> of cells in an organ or tissue. Occurs in labile and stable cell populations capable of mitosis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Physiological: Lactating breast development, compensatory liver regeneration post-resection.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Pathological: Unopposed Estrogen stimulation → <b>Endometrial</b> <b>Hyperplasia </b>(precursor to endometrial carcinoma); HPV infection → skin warts (verruca vulgaris); Benign Prostatic Hyperplasia (BPH).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Metaplasia (تحول النسيج):</b> Reversible substitution of one adult fully differentiated cell type by another adult differentiated cell type better suited to withstand chronic stress.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Epithelial Metaplasia:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cigarette Smokers:</b> Respiratory ciliated pseudostratified columnar epithelium → Stratified squamous epithelium (loses mucus clearance; risk of progressing to dysplasia → Squamous Cell Carcinoma).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Barrett's Esophagus:</b> Distal esophageal stratified squamous epithelium → Intestinal-type columnar epithelium with <b>Goblet Cells </b>due to chronic GERD acid reflux (<b>DOCTOR’S EXAM ALERT: Risk of Adenocarcinoma!</b>).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "Mesenchymal Metaplasia: <b>Myositis Ossificans</b> (formation of bone in skeletal muscle following repeated blunt trauma e.g. in quadriceps of horse riders; fibroblasts convert to osteoblasts/chondroblasts).",
+        "lv": 1
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Dysplasia (Atypical Hyperplasia)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition:</b> Disordered epithelial growth, proliferation, and maturation characterized by cellular atypia and loss of architectural orientation.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "h": ""
+     },
+     {
+      "t": "alert",
+      "tag": "",
+      "h": "Dysplasia is a <b>precancerous (premalignant)</b> lesion! (خلوا بالكم جداً!)."
+     },
+     {
+      "t": "h4",
+      "h": "Cytological Hallmarks of Dysplasia (5 Classic Features)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "<b>Cellular &amp; Nuclear Pleomorphism:</b> Marked variation in cell size and nuclear shape.",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "<b>Nuclear Hyperchromasia:</b> Darkly stained nuclei with clumped chromatin.",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "<b>Increased Nuclear-to-Cytoplasmic (N/C) Ratio:</b> Increases from normal 1:4 or 1:6 up to 1:1.",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "<b>Loss of Polarity:</b> Disarrayed architectural arrangement; basal cells lose their orderly orientation and failure of normal surface maturation.",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "<b>Increased &amp; Abnormal Mitotic Figures:</b> Mitotic figures appear in upper layers above the normal basal proliferation zone.",
+        "lv": 0
+       },
+       {
+        "mk": "6.",
+        "h": "Mucin-Secreting Glands Dysplasia: Disruption of glandular architecture and loss of intracellular mucin secretion.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Grading of Dysplasia"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Mild Dysplasia:</b> Atypical cellular changes confined to the lower 1/3 of epithelial thickness.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Moderate Dysplasia:</b> Atypical cellular changes occupying lower 2/3 of epithelial thickness.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Severe Dysplasia / Carcinoma in Situ:</b> Atypical cellular changes involving full thickness of epithelium.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h4",
+      "h": "Dysplasia vs. Neoplasia (Cancer)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Reversibility: </b>Mild to moderate dysplasia is <b>REVERSIBLE</b> if the inciting chronic irritant/stimulus is completely removed!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Basement Membrane Status: THE BASEMENT MEMBRANE REMAINS ABSOLUTELY INTACT (INVIOLATE) IN DYSPLASIA!</b> Dysplasia does not invade surrounding stroma, does not enter blood vessels, and <b>CANNOT METASTASIZE</b>.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "parts": [
+       "Normal Epithelium",
+       "Metaplasia",
+       "Dysplasia (Intact BM - Reversible)",
+       "Carcinoma in Situ (Full-Thickness, Intact BM)",
+       "Invasive Cancer (Breaks BM)"
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Carcinoma in Situ (CIS)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Definition: </b>An advanced precancerous lesion characterized by severe dysplasia involving the <b>FULL THICKNESS </b>of the epithelium, displaying all cytological features of malignancy, <b>BUT WITHOUT</b> <b>INVASION THROUGH THE BASEMENT MEMBRANE</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Presentation:</b> Unlike mild dysplasia (found incidentally on biopsy), Carcinoma in Situ can form gross visible mucosal lesions:",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Leukoplakia:</b> Thickened, white mucosal patches on oral mucosa, tongue, or vocal cords.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Erythroplakia:</b> Red, velvety, eroded mucosal patches (higher malignant transformation rate).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Clinical Equivalents &amp; Terminology:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Cervical Intraepithelial Neoplasia (CIN):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "CIN 1: Mild Dysplasia (lower 1/3).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "CIN 2: Moderate Dysplasia (lower 2/3).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "CIN 3: Severe Dysplasia &amp; Carcinoma in Situ (Full thickness).",
+        "lv": 1
+       },
+       {
+        "mk": "•",
+        "h": "<b>Prostatic Intraepithelial Neoplasia (PIN).</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Ductal Carcinoma in Situ (DCIS) of Breast:</b> Malignant epithelial proliferation inside mammary ducts without basement membrane breach. Once it breaches basement membrane → Invasive Ductal Carcinoma.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Doctor's Exam Notes on Carcinogens &amp; Molecular Oncology"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Carcinogen Examples Highlighted by Doctor:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Chemical Carcinogens: Aflatoxin B1 (produced by Aspergillus flavus in moldy grains/peanuts → <b>Hepatocellular Carcinoma - HCC</b>); Carbon tetrachloride (CCl4).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Infectious / Viral Carcinogens: Human Papillomavirus (HPV strains 16 &amp; 18 → <b>Cervical Carcinoma</b>); Hepatitis B Virus (HBV) &amp; Hepatitis C Virus (HCV) → <b>HCC</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Hormonal Carcinogens: Unopposed Estrogen → <b>Endometrial Carcinoma</b>.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Molecular Control Systems in Tumorogenesis (4 Systems):</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "DNA Repair Genes: Repair damaged DNA (e.g., mismatch repair).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Proto-oncogenes: Promote cell growth (mutated into hyperactive <b>Oncogenes</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Tumor Suppressor Genes: Inhibit cell division (e.g., <b>p53 </b>\"guardian of the genome\", <b>Rb</b> gene; loss of function → cancer).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Apoptosis Regulator Genes: Regulate programmed cell death (e.g., Bcl-2).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Exam requirements",
+    "kind": "req",
+    "blocks": [
+     {
+      "t": "x",
+      "h": "<b>Excluded / Skipped Topics:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "Detailed gene sequencing of individual oncogenes beyond p53/Rb and basic carcinogen classification were excluded from exam requirements.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "must",
+      "h": "<b>Memorization vs. Recognition:</b>"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> Cytological features of Dysplasia (Pleomorphism, Hyperchromasia, Increased N/C ratio, Loss of polarity, Abnormal mitoses).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> Reversibility rule: Dysplasia is reversible if irritant removed; Basement membrane MUST be intact in Dysplasia and Carcinoma in Situ.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>MUST MEMORIZE:</b> CIN classification (CIN 1 = Mild, CIN 2 = Moderate, CIN 3 = Severe / CIS).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Diagrams &amp; Identification Requirements:</b>",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Microscopic identification of Barrett's Esophagus (Goblet cells), Cervical Intraepithelial Neoplasia (CIN 1-3), and Ductal Carcinoma in Situ (DCIS) of breast.",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Quick revision sheet",
+    "kind": "sheet",
+    "blocks": [
+     {
+      "t": "h3",
+      "h": "Adaptations Fast Review"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Atrophy:</b> Decrease cell size/number. Thymus at puberty = Phys; Casted leg = Disuse; Polio = Denervation.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Hypertrophy: </b>Increase cell <b>SIZE</b>. Permanent cells (Heart LVH in hypertension, Bodybuilders).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Hyperplasia: </b>Increase cell <b>NUMBER</b>. Labile/stable cells. Unopposed Estrogen → Endometrial Hyperplasia (<b>Cancer risk!</b>).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Metaplasia:</b> Reversible conversion of adult cell type to another.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Smokers: Columnar → Squamous (Respiratory).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Barrett's Esophagus (GERD): Squamous → Columnar with <b>Goblet Cells </b>→ Risk of <b>Adenocarcinoma</b>!",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "Myositis Ossificans: Muscle trauma → Fibroblasts convert to bone/osteoblasts (Mesenchymal).",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Dysplasia Hallmarks (5 Signs)"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "1.",
+        "h": "Pleomorphism (size/shape variation).",
+        "lv": 0
+       },
+       {
+        "mk": "2.",
+        "h": "Hyperchromasia (dark nuclei).",
+        "lv": 0
+       },
+       {
+        "mk": "3.",
+        "h": "Increased N/C ratio (1:1).",
+        "lv": 0
+       },
+       {
+        "mk": "4.",
+        "h": "Loss of Polarity (architectural disarray).",
+        "lv": 0
+       },
+       {
+        "mk": "5.",
+        "h": "Abnormal Mitoses above basal layer.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "The Golden Rule: Reversibility &amp; Basement Membrane"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Dysplasia: </b>Reversible if irritant removed! <b>Basement membrane is INTACT!</b> No invasion or metastasis.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Carcinoma in Situ (CIS): </b>Full-thickness atypia (CIN 3), <b>Basement membrane STILL INTACT!</b> Grossly forms Leukoplakia (white patch) or Erythroplakia (red patch).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Invasive Cancer: BREACHES Basement Membrane</b> → Storms stroma &amp; vessels.",
+        "lv": 0
+       }
+      ]
+     },
+     {
+      "t": "h3",
+      "h": "Carcinogen Flash Highlights"
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "mk": "•",
+        "h": "<b>Aflatoxin B1 &amp; HBV/HCV:</b> Hepatocellular Carcinoma (HCC).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>HPV (16, 18):</b> Cervical Carcinoma (CIN 1 → CIN 2 → CIN 3 → Invasive SCC).",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>Unopposed Estrogen:</b> Endometrial Carcinoma.",
+        "lv": 0
+       },
+       {
+        "mk": "•",
+        "h": "<b>p53 &amp; Rb:</b> Tumor Suppressor Genes (Guardian of the genome).",
+        "lv": 0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+"""Build the site: python build.py  ->  index.html
+reads data/ (questions, summaries, fonts, images) and src/ (app.css + *.js, joined in name order; 9-boot.js last)
+"""
+import sys, os, re, json, base64, glob
+sys.stdout.reconfigure(encoding='utf-8')
+PROJ = os.path.dirname(os.path.abspath(__file__))
+SCR = os.path.join(PROJ, 'data')
+CACHE = os.path.join(SCR, 'assets')
+SRC = os.path.join(PROJ, 'src')
+
+h = open(os.path.join(SCR, 'old_v2.html'), encoding='utf-8').read()
+D = json.loads(re.search(r'window\.MMR=(.*?);\n</script>', h, re.S).group(1).replace('<\\/', '</'))
+AUD = json.load(open(os.path.join(SCR, 'audit_decisions.json'), encoding='utf-8'))
+# micro study guide (2026-12-11): its MCQs join the bank; summaries merged below
+D['questions'] += json.load(open(os.path.join(SCR, 'micro_q.json'), encoding='utf-8'))
+# Apex formative quiz (2026-12-11): first, so it wins over identical bank copies in the dedupe
+FQ = json.load(open(os.path.join(SCR, 'fq_q.json'), encoding='utf-8'))
+D['questions'] = FQ + D['questions']
+# pharma 'doctor' questions come from the pharma summary, so they share the summaries source
+for q in D['questions']:
+    if q.get('src') == 'doctor': q['src'] = 'guide'
+
+# ---------- subjects & lectures ----------
+SUBJECTS = [
+    {'id': 'micro', 'name': 'Microbiology', 'short': 'Micro', 'code': 'Micro'},
+    {'id': 'para', 'name': 'Parasitology', 'short': 'Para', 'code': 'Para'},
+    {'id': 'path', 'name': 'Pathology', 'short': 'Path', 'code': 'Path'},
+    {'id': 'phar', 'name': 'Pharmacology', 'short': 'Pharma', 'code': 'Pharma'},
+]
+TITLES = {'micro-3': 'Normal flora, virulence factors & antimicrobials'}
+lectures = []
+for l in D['lectures']:
+    if l['id'] == 'path-4': continue
+    lectures.append({'id': l['id'], 's': l['s'], 'label': l['label'], 'badge': l['badge'], 'title': TITLES.get(l['id'], l['title'])})
+
+# ---------- questions: audit ----------
+drop = set(k for k in AUD['drop'] if not k.endswith('*'))
+dropp = [k[:-1] for k in AUD['drop'] if k.endswith('*')]
+qs = []
+for q in D['questions']:
+    if q['id'] in drop or any(q['id'].startswith(p) for p in dropp) or q['lec'] == 'path-4':
+        continue
+    q = dict(q)
+    if q['id'] in AUD['move']: q['lec'] = AUD['move'][q['id']]
+    if q['id'] == 'para-lec4-46':
+        q['q'] = re.sub(r'\s*3\)\s.*$', '', q['q'])
+        q['ma'] = [m for m in q.get('ma', []) if not m.strip().startswith('3)')]
+    qs.append(q)
+# dedupe identical question + answer within a lecture
+def norm(s): return re.sub(r'[^a-z0-9]+', '', s.lower())
+seen, out, dups = set(), [], 0
+for q in qs:
+    ans = q.get('a', '') and ' '.join(o['t'] for o in q['o'] if o['l'] in q['a']) or ' '.join(q.get('ma', []))
+    k = (q['lec'], norm(q['q'])[:160], norm(ans)[:80])
+    if k in seen: dups += 1; continue
+    seen.add(k); out.append(q)
+qs = out
+# fewer written questions (user, 2026-12-11): picture-less "Identify" items + near-repeats
+WDROP = {'para-lec3-29', 'para-lec3-32', 'phar-lect1-30',
+         # 2nd trim (user): repeats of formative written Qs + minor ones; formative Qs are never dropped
+         'phar-lect1-27', 'phar-rev-w1', 'para-lec3-17', 'para-lec3-24', 'para-lec3-26', 'para-paray-60',
+         'para-lec3-23', 'para-lec3-30', 'para-lec3-31', 'para-lec3-33', 'para-lec3-16', 'micro-lect2-17', 'micro-lect2-14', 'phar-lect2-33'}
+nw0 = sum(1 for q in qs if q.get('w'))
+qs = [q for q in qs if q.get('src') == 'formative' or not (q.get('w') and (q['id'] in WDROP or (re.search(r'-g[78]$', q['id']) and not q.get('pics'))))]
+print('written', nw0, '->', sum(1 for q in qs if q.get('w')))
+print('dropped', len(D['questions']) - len(qs) - dups, 'audited ·', dups, 'duplicates · kept', len(qs))
+from collections import Counter
+c = Counter(q['lec'] for q in qs)
+for l in lectures: print(f"  {l['id']:9} {c[l['id']]:4}  {l['title']}")
+
+# ---------- summaries ----------
+G = json.load(open(os.path.join(SCR, 'guide_sum.json'), encoding='utf-8'))
+G.update(json.load(open(os.path.join(SCR, 'micro_sum.json'), encoding='utf-8')))
+P = json.load(open(os.path.join(SCR, 'phar_sum.json'), encoding='utf-8'))
+AR = {'guide': 'الشرح', 'req': 'المطلوب في الامتحان', 'alerts': 'تنبيهات الدكتور', 'sheet': 'مراجعة سريعة'}
+sums = []
+for k, v in G.items():
+    s, n = k.split('-')
+    for sec in v['secs']: sec.setdefault('ar', AR.get(sec['kind'], ''))
+    sums.append({'id': k, 's': s, 'lab': 'Extra' if k == 'path-4' else f'Lec {n}', 'title': v['title'], 'lecs': [] if k == 'path-4' else [k],
+                 'extra': k == 'path-4', 'secs': v['secs']})
+ph = P['phar']
+sums.append({'id': 'phar', 's': 'phar', 'lab': 'Lec 1–4', 'title': ph['title'], 'intro': ph['intro'], 'credit': ph['credit'],
+             'lecs': ['phar-1', 'phar-2', 'phar-34', 'phar-rev'], 'secs': ph['secs']})
+order = {'micro': 0, 'para': 1, 'path': 2, 'phar': 3}
+sums.sort(key=lambda s: (order[s['s']], s['extra'] if 'extra' in s else False, s['id']))
+
+data = {'subjects': SUBJECTS, 'lectures': lectures, 'questions': qs, 'sums': sums}
+
+# ---------- assemble ----------
+def b64(f, m): return f'data:{m};base64,' + base64.b64encode(open(os.path.join(CACHE, f), 'rb').read()).decode()
+FONTS = [('Anton', 400, 'normal', 'assets_fonts_anton-400.woff2', 'woff2'), ('Cairo', 400, 'normal', 'assets_fonts_cairo-400.woff2', 'woff2'),
+         ('Cairo', 800, 'normal', 'assets_fonts_cairo-800.woff2', 'woff2'), ('IBM Plex Sans', 400, 'normal', 'assets_fonts_plex-400.woff2', 'woff2'),
+         ('IBM Plex Sans', 600, 'normal', 'assets_fonts_plex-600.woff2', 'woff2'), ('Instrument Serif', 400, 'italic', 'instrument-0.font', 'ttf'),
+         ('Instrument Serif', 400, 'normal', 'instrument-1.font', 'ttf')]
+ff = ''.join(f"@font-face{{font-family:'{n}';font-weight:{w};font-style:{st};font-display:swap;src:url({b64(f, 'font/' + t)}) format('{'woff2' if t == 'woff2' else 'truetype'}')}}\n" for n, w, st, f, t in FONTS)
+css = ff + open(os.path.join(SRC, 'app.css'), encoding='utf-8').read()
+js = '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(SRC, '*.js'))))
+data_js = 'window.MMR=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
+icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C41E3A'/%3E%3Ctext x='32' y='43' font-family='Impact,Arial Narrow,sans-serif' font-size='26' fill='white' text-anchor='middle'%3EMMR%3C/text%3E%3C/svg%3E"
+html = f"""<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mid-Module Revision</title>
+<meta name="claude:search" content="A study app for medical students revising for a mid-module exam in microbiology, parasitology, pathology and pharmacology. Students read lecture summaries, answer a multiple-choice question bank, take timed mock exams, flip flashcards and review their mistakes. Mixed Arabic and English interface with a crimson header, subject emblems and an istighfar break page where a tree grows as you tap. Similar to a question bank or revision app.">
+<meta name="description" content="Mid-Module Revision · Foundation 2: verbatim lecture summaries, {len(qs)} lecture-checked questions, mock exams, flashcards and spaced review. Made by Mohamed Ellayet.">
+<meta name="theme-color" content="#C41E3A">
+<link rel="icon" href="{icon}">
+<script>try{{var s=JSON.parse(localStorage.getItem('mmr-v3')||'{{}}').set||{{}},t=s.theme||'auto';document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}}catch(e){{}}</script>
+<style>
+{css}
+</style>
+</head>
+<body>
+<noscript>Mid-Module Revision محتاج JavaScript يكون شغال.</noscript>
+<script>
+{data_js}
+</script>
+<script>
+{js}
+</script>
+</body>
+</html>
+"""
+dst = os.path.join(PROJ, 'index.html')
+open(dst, 'w', encoding='utf-8').write(html)
+print('wrote', dst, round(os.path.getsize(dst) / 1024), 'KB ·', len(sums), 'summaries')
