@@ -99,7 +99,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if
 /* ---------- shell ---------- */
 const LOGO = '<svg class="lg" viewBox="0 0 40 40" aria-hidden="true"><path d="M7.5 26.5h4.2l3.6-13 4.7 12.5 4.7-12.5 3.6 13h4.2"/></svg>';
 const NAV = [['', 'الرئيسية', 'home'], ['sums', 'الملخصات والتأكيدات', 'book'], ['bank', 'بنك الأسئلة', 'qs'], ['review', 'المراجعة', 'review'], ['mistakes', 'غلطاتي', 'mist'], ['dash', 'الداشبورد', 'dash']];
-const TABS = [['', 'الرئيسية', 'home'], ['sums', 'الملخصات والتأكيدات', 'book'], ['bank', 'الأسئلة', 'qs'], ['review', 'المراجعة', 'review'], ['more', 'المزيد', 'more']];
+const TABS = [['', 'الرئيسية', 'home'], ['sums', 'الملخصات', 'book'], ['bank', 'الأسئلة', 'qs'], ['review', 'المراجعة', 'review'], ['more', 'المزيد', 'more']];
 function shell() {
   document.body.insertAdjacentHTML('afterbegin', `
   <header class="top"><div class="top-in">
@@ -188,13 +188,14 @@ function vHome() {
     <div class="card"><div class="row" style="margin-bottom:8px"><h3 style="font-size:16px">أضعف المحاضرات عندك</h3><span class="sp"></span><a class="btn xs ghost" href="#/dash">الداشبورد ${ic('chevL')}</a></div>
       ${weak.length ? `<div class="weak">${weak.map(({ l, a }) => `<a href="#/bank/${l.s}?l=${l.id}" data-s="${l.s}"><span class="badge">${esc(l.badge)}</span><div style="flex:1;min-width:0"><div class="li-t ltr" style="text-align:right">${esc(l.title)}</div><div class="li-s">${esc(lecName(l))} · حليت ${a.done}</div></div>${ring(a.acc, a.acc < 50 ? 'var(--bad)' : a.acc < 75 ? 'var(--guess)' : 'var(--ok)', a.acc + '%', 'sm')}</a>`).join('')}</div>` : `<p class="muted" style="margin:6px 0 0">حل 4 أسئلة على الأقل في أي محاضرة عشان تظهر هنا.</p>`}
     </div>
-    <div class="card"><h3 style="font-size:16px;margin-bottom:12px">جرّب كمان</h3><div class="weak">
-      <a href="#/duel"><span class="bigico" style="width:42px;height:42px;background:var(--guess-soft);color:var(--guess)">${ic('duel')}</span><div><div class="li-t">تحدّى صاحبك</div><div class="li-s">ابعتله كود وتحلّوا نفس الأسئلة سوا</div></div></a>
-      <a href="#/bank?mode=exam"><span class="bigico" style="width:42px;height:42px;background:var(--crimson-soft);color:var(--crimson)">${ic('exam')}</span><div><div class="li-t">امتحان تجريبي بوقت</div><div class="li-s">اختار المحاضرات والعدد وشوف نفسك</div></div></a>
-      <a href="#/cards"><span class="bigico" style="width:42px;height:42px;background:var(--violet-soft);color:var(--violet)">${ic('cards')}</span><div><div class="li-t">كروت سريعة</div><div class="li-s">اقلب الكارت وقيّم نفسك، والمراجعة تتظبط لوحدها</div></div></a>
-      <a href="#/mistakes"><span class="bigico" style="width:42px;height:42px;background:var(--bad-soft);color:var(--bad)">${ic('mist')}</span><div><div class="li-t">إعادة الغلط</div><div class="li-s">${mistakes().length ? `${nq(mistakes().length)} غلطت أو خمّنت فيهم` : 'لسه مفيش غلطات، كمّل كده'}</div></div></a>
-      <a href="#/break"><span class="bigico" style="width:42px;height:42px;background:var(--ok-soft);color:var(--ok)">${ic('leaf')}</span><div><div class="li-t">استراحة استغفار 5 دقايق</div><div class="li-s">استغفر وازرع شجرة في حديقتك · ${S.istg.trees} شجرة لحد دلوقتي</div></div></a>
-      <a href="#" id="go-pomo"><span class="bigico" style="width:42px;height:42px;background:var(--ok-soft);color:var(--ok)">${ic('timer')}</span><div><div class="li-t">تايمر مذاكرة 25 دقيقة</div><div class="li-s">ركّز 25 وريّح 5</div></div></a>
+    <div class="card tryk"><div class="tk-h"><h3>جرّب كمان</h3><span class="eyebrow">6 tools</span></div><div class="tk-g">
+      ${[['#/duel', 'duel', 'orange', 'تحدّى صاحبك', 'ابعتله كود وتحلّوا نفس الأسئلة'],
+         ['#/bank?mode=exam', 'exam', 'red', 'امتحان تجريبي', 'بوقت، زي الامتحان بالظبط'],
+         ['#/cards', 'cards', 'violet', 'كروت سريعة', 'اقلب الكارت وقيّم نفسك'],
+         ['#/mistakes', 'mist', 'rose', 'إعادة الغلط', mistakes().length ? `${nq(mistakes().length)} مستنيينك` : 'لسه مفيش غلطات 👌'],
+         ['#/break', 'leaf', 'green', 'استراحة استغفار', `${S.istg.trees} شجرة في حديقتك`],
+         ['#', 'timer', 'teal', 'تايمر 25 دقيقة', 'ركّز 25 وريّح 5']].map(([h, i, c, t, s]) => `
+        <a class="tk" href="${h}" style="--t:${TC[c]}"${i === 'timer' ? ' id="go-pomo"' : ''}>${tile(i, c)}<b>${t}</b><small>${s}</small><span class="tk-go">${ic('arrowL')}</span></a>`).join('')}
     </div></div>
   </div>`);
   $('#go-pomo').onclick = e => { e.preventDefault(); pomo(); };

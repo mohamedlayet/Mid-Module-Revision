@@ -26,7 +26,7 @@ function afterRender(r) {
   const pr = $('.ses-top .pr i');
   if (pr && LASTPR != null && !CALM()) { const w = pr.style.width; pr.style.transition = 'none'; pr.style.width = LASTPR; pr.offsetWidth; pr.style.transition = ''; pr.style.width = w; }
   LASTPR = pr ? pr.style.width : null;
-  dress(r);
+  dress(r); polish(r);
   reveal();
   if (FINE && !CALM()) { tilt(); spotlight(); }
 }
@@ -55,12 +55,7 @@ addEventListener('pointerdown', e => {
 // header gets a shadow and tightens once you scroll
 addEventListener('scroll', () => document.body.classList.toggle('scrolled', scrollY > 10), { passive: true });
 // short logo intro on the first visit of a browser session
-(() => {
-  if (CALM() || sessionStorage.getItem('mmr-intro')) return;
-  sessionStorage.setItem('mmr-intro', '1');
-  const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im mark">' + LOGO + '</span><span class="it">Mid-Module Revision</span>';
-  document.body.appendChild(o); setTimeout(() => o.classList.add('out'), 950); setTimeout(() => o.remove(), 1500);
-})();
+// (the intro itself now lives in 8b-polish.js)
 
 /* ---------- v4.3 · page banners + decorated cards ---------- */
 const PH_IC = { sums: 'book', sum: 'book', bank: 'qs', review: 'review', cards: 'cards', mistakes: 'mist', saved: 'bookmark', dash: 'dash', more: 'more', settings: 'gear', break: 'leaf', duel: 'duel' };

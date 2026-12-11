@@ -94,11 +94,12 @@ function vDash() {
 
 /* ---------- settings / more ---------- */
 function vMore() {
-  const it = (h, i, t, s, c = '') => `<a class="card stat" href="${h}"><div class="bigico" style="background:var(--paper-2);${c}">${ic(i)}</div><div><h3>${t}</h3><p>${s}</p></div></a>`;
+  const it = (h, i, c, t, s, id = '') => `<a class="card stat mi" href="${h}" style="--t:${TC[c]}"${id ? ` id="${id}"` : ''}>${tile(i, c)}<div style="flex:1;min-width:0"><h3>${t}</h3><p>${s}</p></div><span class="mi-go">${ic('chevL')}</span></a>`;
   view(`<div class="ph"><div><span class="eyebrow">More</span><h1>المزيد</h1></div></div><div class="grid g2">
-    ${it('#/mistakes', 'mist', 'غلطاتي', `${nq(mistakes().length)}`, 'color:var(--bad)')}${it('#/saved', 'bookmark', 'المحفوظة', `${Object.keys(S.flag).length} محفوظ`, 'color:#E0A800')}
-    ${it('#/dash', 'dash', 'الداشبورد', 'دقتك وأيام مذاكرتك')}${it('#/cards', 'cards', 'الكروت', 'راجع بسرعة')}
-    ${it('#/duel', 'duel', 'تحدّى صاحبك', 'تحلّوا نفس الأسئلة مع بعض', 'color:var(--guess)')}${it('#/settings', 'gear', 'الإعدادات', 'الثيم، الهدف، ميعاد الامتحان')}${it('#/break', 'leaf', 'استراحة استغفار', `${S.istg.trees} شجرة في حديقتك · ${S.istg.total} استغفار`, 'color:var(--ok)')}<a class="card stat" href="#" id="m-pomo"><div class="bigico" style="background:var(--paper-2);color:var(--ok)">${ic('timer')}</div><div><h3>تايمر مذاكرة</h3><p>25 دقيقة تركيز</p></div></a>
+    ${it('#/mistakes', 'mist', 'red', 'غلطاتي', `${nq(mistakes().length)}`)}${it('#/saved', 'bookmark', 'gold', 'المحفوظة', `${Object.keys(S.flag).length} محفوظ`)}
+    ${it('#/dash', 'dash', 'blue', 'الداشبورد', 'دقتك وأيام مذاكرتك')}${it('#/cards', 'cards', 'violet', 'الكروت', 'راجع بسرعة')}
+    ${it('#/duel', 'duel', 'orange', 'تحدّى صاحبك', 'تحلّوا نفس الأسئلة مع بعض')}${it('#/settings', 'gear', 'slate', 'الإعدادات', 'الثيم، اللون، الهدف، ميعاد الامتحان')}
+    ${it('#/break', 'leaf', 'green', 'استراحة استغفار', `${S.istg.trees} شجرة في حديقتك · ${S.istg.total} استغفار`)}${it('#', 'timer', 'teal', 'تايمر مذاكرة', '25 دقيقة تركيز', 'm-pomo')}
   </div>`);
   $('#m-pomo').onclick = e => { e.preventDefault(); pomo(); };
 }

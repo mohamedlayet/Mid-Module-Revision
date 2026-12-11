@@ -2,16 +2,18 @@
 const mins = s => Math.max(3, Math.round(words(s) / 120));
 function vSums(r) {
   const card = s => { const p = sumRead(s.id); return `
-    <a class="card sumc" data-s="${s.s}" href="#/sum/${s.id}">
-      <div class="lb"><span class="disp">${esc(s.lab)}</span>${s.extra ? '<span class="pill low">Extra · مش في المحاضرات</span>' : ''}<span class="sp"></span>${ring(p, 'var(--s)', p + '%', 'sm')}</div>
+    <a class="card sumc sc2" data-s="${s.s}" href="#/sum/${s.id}">
+      <div class="lb"><span class="sm-lab">${esc(s.lab)}</span>${s.extra ? '<span class="pill low">Extra · مش في المحاضرات</span>' : ''}<span class="sp"></span>${ring(p, 'var(--s)', p + '%', 'sm')}</div>
       <div class="t">${s.title}</div>
-      <div class="ft"><span>${s.secs.length} أقسام</span><span>·</span><span>${mins(s)} دقيقة قراية</span>${p === 100 ? '<span class="sp"></span><span style="color:var(--ok)">خلصته ✓</span>' : ''}</div>
+      <div class="ft"><span class="sm-m">${ic('note')} ${s.secs.length} أقسام</span><span class="sm-m">${ic('clock')} ${mins(s)} دقيقة</span><span class="sp"></span>${p === 100 ? '<span class="sm-done">خلصته ✓</span>' : `<span class="sm-go">${p ? 'كمّل' : 'اقرا'} ${ic('arrowL')}</span>`}</div>
+      <span class="sm-pr" style="--p:${p}%"></span>
     </a>`; };
   view(`
   <div class="ph"><div><span class="eyebrow">Summaries · ${D.sums.length} guides</span><h1>الملخصات والتأكيدات</h1><p>ملخصات لكل المحاضرات وتنبيهات الدكاترة داخل المحاضرة.</p></div></div>
+  <div class="lib-jump">${D.subjects.map(s => `<a href="#/sums?s=${s.id}" data-s="${s.id}">${emb(s.id, 'xs')}<span>${esc(s.name)}</span><b>${sumsOfS(s.id).length}</b></a>`).join('')}</div>
   ${D.subjects.map(s => { const list = sumsOfS(s.id); return `
   <section class="lib-s" id="s-${s.id}" data-s="${s.id}">
-    <div class="lib-h">${emb(s.id, 'lg')}<span class="code">${esc(s.code)}</span><div><h2 class="ltr" style="text-align:right">${esc(s.name)}</h2><p>${list.length ? `${list.length} ${list.length > 2 ? 'ملخصات' : 'ملخص'}${s.id === 'phar' ? ' · دليل الدكتورة لمحاضرات 1–4' : ''}` : 'جاي قريب'}</p></div></div>
+    <div class="lib-h lh2"><span class="lh-code">${esc(s.code)}</span><span class="lh-emb">${emb(s.id, 'lg')}</span><div class="lh-t"><h2>${esc(s.name)}</h2><p>${list.length ? `${list.length} ${list.length > 2 ? 'ملخصات' : 'ملخص'}${s.id === 'phar' ? ' · دليل الدكتورة لمحاضرات 1–4' : ''}` : 'جاي قريب'}</p></div><a class="btn sm lh-b" href="#/bank/${s.id}">${ic('play')} حل أسئلته</a></div>
     <div class="grid g3">${list.length ? list.map(card).join('') : `<div class="card sumc soon" data-s="${s.id}"><div class="lb"><span class="disp">Lec 1–3</span></div><div class="t">Microbiology study guide</div><div class="muted" style="font-size:14px">ملخص المايكرو لسه هيتضاف. لحد ما ييجي، تقدر تحل أسئلة المايكرو من بنك الأسئلة.</div><div class="ft"><a class="btn sm" href="#/bank/micro">${ic('play')} أسئلة المايكرو</a></div></div>`}</div>
   </section>`; }).join('')}`);
   const s = r.q.get('s'); if (s && $('#s-' + s)) setTimeout(() => $('#s-' + s).scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
