@@ -108,7 +108,7 @@ html = f"""<!doctype html>
 <meta name="description" content="Mid-Module Revision · Foundation 2: verbatim lecture summaries, {len(qs)} lecture-checked questions, mock exams, flashcards and spaced review. Made by Mohamed Ellayet.">
 <meta name="theme-color" content="#C41E3A">
 <link rel="icon" href="{icon}">
-<script>try{{var s=JSON.parse(localStorage.getItem('mmr-v3')||'{{}}').set||{{}},t=s.theme||'auto';document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}}catch(e){{}}</script>
+<script>try{{var s=JSON.parse(localStorage.getItem('mmr-v3')||'{{}}').set||{{}},t=s.theme||'auto';document.documentElement.dataset.accent=s.accent||'crimson';document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}}catch(e){{}}</script>
 <style>
 {css}
 </style>

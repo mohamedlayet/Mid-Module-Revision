@@ -107,6 +107,7 @@ function vSettings() {
   const el = view(`<div class="ph"><div><span class="eyebrow">Settings</span><h1>الإعدادات</h1></div></div>
   <div class="card" style="max-width:760px">
     <div class="set-row"><div style="flex:1"><h4>الثيم</h4><p>فاتح، غامق، أو زي الجهاز</p></div><div class="seg" id="st-th"><button data-v="light" class="${t === 'light' ? 'on' : ''}">الفاتح</button><button data-v="dark" class="${t === 'dark' ? 'on' : ''}">الغامق</button><button data-v="auto" class="${t === 'auto' ? 'on' : ''}">تلقائي</button></div></div>
+    <div class="set-row"><div style="flex:1"><h4>لون الموقع</h4><p>اختار اللون اللي يريّح عينك</p></div><div class="swatches" id="st-ac">${ACCENTS.map(([v, c, l]) => `<button data-v="${v}" title="${l}" aria-label="${l}" style="--sw:${c}" class="${(S.set.accent || 'crimson') === v ? 'on' : ''}"></button>`).join('')}</div></div>
     <div class="set-row"><div style="flex:1"><h4>هدفك اليومي</h4><p>عدد الأسئلة اللي عايز تحلها كل يوم</p></div><input type="number" id="st-goal" min="5" max="300" step="5" value="${S.set.goal}" style="width:90px"></div>
     <div class="set-row"><div style="flex:1"><h4>ميعاد الامتحان</h4><p>هيظهرلك عدّاد في الرئيسية، والمراجعة بتتظبط عليه (المتسجّل: الاتنين 21 ديسمبر)</p></div><input type="date" id="st-exam" value="${examDay()}"></div>
     <div class="set-row"><div style="flex:1"><h4>ترتيب الاختيارات عشوائي</h4><p>عشان متحفظش مكان الإجابة</p></div><label class="toggle"><input type="checkbox" id="st-sh" ${S.set.shuffle ? 'checked' : ''}></label></div>
@@ -117,6 +118,7 @@ function vSettings() {
   </div>
   <p class="muted" style="margin-top:18px;font-size:13px">Mid-Module Revision · Foundation 2 · Made by Mohamed Ellayet</p>`);
   $('#st-th').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.theme = b.dataset.v; save(); applyTheme(); render(); };
+  $('#st-ac').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.accent = b.dataset.v; save(); applyTheme(); render(); };
   $('#st-fs').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.fs = +b.dataset.v; save(); applyTheme(); render(); };
   $('#st-goal').onchange = e => { S.set.goal = Math.max(5, +e.target.value || 40); save(); toast('اتحفظ'); };
   $('#st-exam').onchange = e => { S.set.exam = e.target.value; save(); toast('اتحفظ'); };

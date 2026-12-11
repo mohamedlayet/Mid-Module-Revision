@@ -91,6 +91,7 @@ function applyTheme() {
   const t = S.set.theme; const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   document.documentElement.style.setProperty('--fs', S.set.fs || 1);
+  document.documentElement.dataset.accent = S.set.accent || 'crimson';
 }
 const isDark = () => document.documentElement.dataset.theme === 'dark';
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (S.set.theme === 'auto') applyTheme(); });
@@ -132,7 +133,7 @@ function render() {
   document.body.classList.toggle('in-session', r.v === 'session' || r.v === 'cards');
   $('#rbar').style.width = '0';
   (V[r.v] || vHome)(r);
-  paintNav();
+  paintNav(); reveal();
   if (!r.q.get('keep')) window.scrollTo({ top: 0 });
 }
 const view = (html, cls = '') => { app().innerHTML = `<div class="view ${cls}">${html}</div>`; return app().firstElementChild; };

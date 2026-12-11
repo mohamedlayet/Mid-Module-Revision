@@ -1,34 +1,47 @@
 {
-  "drop": {
-    "micro-lect3-8": "Airborne transmission: not in Micro Lec 3 slides",
-    "micro-lect3-9": "Transmission by particle size: not in slides",
-    "micro-lect3-10": "Zoonosis: not in micro slides",
-    "micro-lect3-11": "Transmission by particle size: not in slides",
-    "micro-lect3-12": "Droplet transmission of N. meningitidis: not in slides",
-    "micro-lect3-14": "Coagulase: Staph lecture, not in your slides",
-    "micro-lect3-15": "Staph aureus virulence factors list: Staph lecture",
-    "micro-lect3-16": "Protein A classification use: Staph lecture",
-    "micro-lect3-17": "M protein: Strep lecture",
-    "micro-lect3-18": "Staph skin toxins: Staph lecture",
-    "micro-lect3-19": "M protein typing: Strep lecture",
-    "micro-lect3-20": "Staph food poisoning: Staph lecture",
-    "micro-lect3-21": "Toxic shock syndrome: Staph lecture",
-    "micro-lect3-22": "SSSS exfoliative toxins: Staph lecture",
-    "micro-lect3-31": "Key says 'cell wall' spreads resistance, which is wrong; slides say resistance genes spread by gene transfer",
-    "para-paray-53": "S. haematobium not in your parasitology slides",
-    "para-paray-56": "Malaria not in your slides",
-    "para-paray-58": "Malaria / Anopheles not in your slides",
-    "para-lec3-14": "Paragonimus (lung trematode) not in your slides",
-    "path-cellinj-13": "Brain infarct colour (myelin) not in slides",
-    "path-4-*": "Metaplasia/dysplasia/CIS details are not in your pathology lectures (only named in Lec 2)"
-  },
-  "move": {
-    "micro-lect3-23": "micro-2", "micro-lect3-24": "micro-2", "micro-lect3-25": "micro-2", "micro-lect3-26": "micro-2",
-    "micro-lect3-27": "micro-2", "micro-lect3-28": "micro-2", "micro-lect3-29": "micro-1", "micro-lect3-30": "micro-2",
-    "micro-lect3-32": "micro-2", "micro-lect3-33": "micro-2", "micro-lect3-34": "micro-2", "micro-lect3-35": "micro-2",
-    "micro-lect3-36": "micro-2"
-  },
-  "patch": {
-    "para-lec4-46": "remove part 3 (Taenia saginata not in slides)"
-  }
+ "drop": {
+  "micro-lect3-8": "Airborne transmission: not in Micro Lec 3 slides",
+  "micro-lect3-9": "Transmission by particle size: not in slides",
+  "micro-lect3-10": "Zoonosis: not in micro slides",
+  "micro-lect3-11": "Transmission by particle size: not in slides",
+  "micro-lect3-12": "Droplet transmission of N. meningitidis: not in slides",
+  "micro-lect3-14": "Coagulase: Staph lecture, not in your slides",
+  "micro-lect3-15": "Staph aureus virulence factors list: Staph lecture",
+  "micro-lect3-16": "Protein A classification use: Staph lecture",
+  "micro-lect3-17": "M protein: Strep lecture",
+  "micro-lect3-18": "Staph skin toxins: Staph lecture",
+  "micro-lect3-19": "M protein typing: Strep lecture",
+  "micro-lect3-20": "Staph food poisoning: Staph lecture",
+  "micro-lect3-21": "Toxic shock syndrome: Staph lecture",
+  "micro-lect3-22": "SSSS exfoliative toxins: Staph lecture",
+  "micro-lect3-31": "Key says 'cell wall' spreads resistance, which is wrong; slides say resistance genes spread by gene transfer",
+  "para-paray-53": "S. haematobium not in your parasitology slides",
+  "para-paray-56": "Malaria not in your slides",
+  "para-paray-58": "Malaria / Anopheles not in your slides",
+  "para-lec3-14": "Paragonimus (lung trematode) not in your slides",
+  "path-cellinj-13": "Brain infarct colour (myelin) not in slides",
+  "path-4-*": "Metaplasia/dysplasia/CIS details are not in your pathology lectures (only named in Lec 2)",
+  "para-paray-5": "user 2026-12-11: answer key mistake",
+  "para-paray-9": "user 2026-12-11: answer key mistake",
+  "para-paray-27": "user 2026-12-11: copy of a question with a mistake",
+  "para-paray-39": "user 2026-12-11: copy of a question with a mistake"
+ },
+ "move": {
+  "micro-lect3-23": "micro-2",
+  "micro-lect3-24": "micro-2",
+  "micro-lect3-25": "micro-2",
+  "micro-lect3-26": "micro-2",
+  "micro-lect3-27": "micro-2",
+  "micro-lect3-28": "micro-2",
+  "micro-lect3-29": "micro-1",
+  "micro-lect3-30": "micro-2",
+  "micro-lect3-32": "micro-2",
+  "micro-lect3-33": "micro-2",
+  "micro-lect3-34": "micro-2",
+  "micro-lect3-35": "micro-2",
+  "micro-lect3-36": "micro-2"
+ },
+ "patch": {
+  "para-lec4-46": "remove part 3 (Taenia saginata not in slides)"
+ }
 }
