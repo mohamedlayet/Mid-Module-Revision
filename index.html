@@ -1197,6 +1197,23 @@ a.card.mi:hover{box-shadow:0 18px 36px -18px color-mix(in srgb,var(--t) 55%,tran
 }
 @media (max-width:600px){.set-row{flex-wrap:wrap;row-gap:10px}.set-row>.tile+div{flex:1 1 calc(100% - 56px)!important}.set-row>.tile+div~*{margin-inline-start:52px}}
 
+/* ===== v4.6 · credit + finished tree ===== */
+.foot .by{font-size:15px;display:inline-flex;align-items:baseline;gap:6px}
+.foot .by b{font:italic 400 24px/1 var(--f-serif);color:var(--crimson);letter-spacing:.2px}
+.foot .by .hrt{font-size:17px}
+.tree{position:relative}
+.tree-svg .t-halo{transform-box:fill-box;transform-origin:center;animation:thalo 3s ease-in-out infinite}
+.tree-svg .t-sp{transform-box:fill-box;transform-origin:center;animation:tsp 1.8s ease-in-out infinite both}
+@keyframes thalo{0%,100%{opacity:.75;transform:scale(.96)}50%{opacity:1;transform:scale(1.03)}}
+@keyframes tsp{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.tree.done .tree-svg{animation:tdone 1s cubic-bezier(.3,1.5,.5,1)}
+@keyframes tdone{0%{transform:scale(.94)}60%{transform:scale(1.04)}100%{transform:none}}
+.t-msg{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 18px;border-radius:16px;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--line);box-shadow:var(--sh-2);white-space:nowrap;animation:tmsg 2.8s var(--ease-o) both;pointer-events:none}
+.t-msg b{font-size:16px;color:var(--ok)}
+.t-msg small{font-size:12px;color:var(--muted);font-weight:700}
+@keyframes tmsg{0%{opacity:0;transform:translate(-50%,14px) scale(.9)}12%,82%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-8px)}}
+@media (prefers-reduced-motion:reduce){.tree-svg .t-halo,.tree-svg .t-sp{animation:none}}
+
 </style>
 </head>
 <body>
@@ -2051,67 +2068,55 @@ const emb = (id, cls = '') => `<span class="emb ${cls}" data-s="${id}">${embSvg(
 
 /* ---------- istighfar break ---------- */
 const PHR = ['أستغفر الله', 'أستغفر الله وأتوب إليه', 'رب اغفر لي وتب عليّ'];
-const TREE_N = 100, BREAK_MS = 5 * 6e4;
+const TREE_N = 33, BREAK_MS = 5 * 6e4;
 let BR = null, PREVH = '#/';
 const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-const TM = {};
-function treeModel(seed) {
-  if (TM[seed]) return TM[seed];
-  const R = rng(seed * 7919 + 13), br = [];
-  const grow = (x, y, a, len, w, d) => {
-    const x2 = x + Math.cos(a) * len, y2 = y + Math.sin(a) * len, k = (R() - .5) * len * .22;
-    const cx = (x + x2) / 2 - Math.sin(a) * k, cy = (y + y2) / 2 + Math.cos(a) * k;
-    const b = { d: `M${x.toFixed(1)} ${y.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`, w, dep: d, x2, y2 }; br.push(b);
-    if (d >= 4) return;
-    const n = d === 0 ? 2 : 2 + (R() < .4 ? 1 : 0);
-    for (let i = 0; i < n; i++) { const sp = n === 2 ? (i ? 1 : -1) * (.32 + R() * .26) : (i - 1) * (.48 + R() * .16); grow(x2, y2, a + sp + (R() - .5) * .18, len * (.7 + R() * .1), w * .66, d + 1); }
-  };
-  grow(100, 188, -Math.PI / 2 + (R() - .5) * .1, 44, 10, 0);
-  br.sort((p, q) => p.dep - q.dep);
-  br.forEach((b, i) => b.i = i);
-  const tips = br.filter(b => b.dep >= 2);
-  const G = ['#2E8B57', '#3FA86B', '#5DBB63', '#1E7A46', '#76C043'];
-  const leaves = [];
-  for (let j = 0; j < TREE_N - 10; j++) {
-    const t = tips[Math.floor(R() * tips.length)], r = 2 + R() * 13, an = R() * Math.PI * 2;
-    leaves.push({ b: t.i, x: t.x2 + Math.cos(an) * r, y: t.y2 + Math.sin(an) * r * .8, rot: Math.round(R() * 180), s: 6.5 + R() * 4, c: G[Math.floor(R() * G.length)], o: t.i + R() * 14 });
-  }
-  leaves.sort((p, q) => p.o - q.o);
-  const blos = leaves.filter((_, j) => j % 7 === 3).slice(0, 12);
-  return TM[seed] = { br, leaves, blos };
-}
+// v4.6 tree: a rounded crown that fills in blob by blob while the whole tree grows, fruit at the end, glow when complete
+const TPAL = [['#2E7D4F', '#43A562', '#7CCB72', '#E5484D'], ['#2F7A5A', '#4CAF7D', '#8FD694', '#FF8FB1'], ['#3D7A2E', '#5FA83F', '#A6D66A', '#FFA53D'], ['#246B5E', '#3C9A7E', '#7FD0B0', '#F06292']];
+const CROWN = [[100, 100, 26, 1], [76, 108, 20, 0], [124, 106, 21, 0], [100, 76, 24, 1], [80, 84, 20, 2], [121, 82, 21, 1], [62, 98, 16, 0], [139, 96, 16, 0], [100, 56, 18, 2], [84, 62, 16, 1], [117, 62, 16, 2], [68, 118, 14, 0], [133, 120, 14, 0], [100, 120, 18, 2]];
+const FRUIT = [[84, 92], [117, 96], [100, 70], [70, 106], [131, 110], [92, 118], [112, 58], [87, 63]];
+const SPARK = [[38, 70], [166, 82], [58, 34], [146, 30], [30, 128], [172, 140]];
 function treeSvg(cur, seed, fresh) {
-  const dark = isDark(), bark = dark ? '#B07C52' : '#7A4E2D';
+  const dark = isDark(), bark = dark ? '#B07C52' : '#7A4E2D', P = TPAL[seed % TPAL.length], id = 'tp' + (seed % TPAL.length);
+  const p = Math.min(1, cur / TREE_N), full = cur >= TREE_N;
   let g = '';
-  if (cur === 0) g = `<ellipse cx="100" cy="186" rx="7" ry="5" fill="${bark}" class="${fresh ? 'nw' : ''}"/><path d="M100 181c0-4 2-6 4-7" stroke="#3FA86B" stroke-width="2" fill="none" stroke-linecap="round"/>`;
-  else if (cur < 10) {
-    const h = 10 + cur * 3.6, s = .5 + cur * .08;
-    g = `<path d="M100 188C100 ${188 - h * .5} 99 ${188 - h * .8} 100 ${188 - h}" stroke="#3B8F4E" stroke-width="${2.5 + cur * .2}" fill="none" stroke-linecap="round"/>
-      <path d="M100 ${188 - h}c-4-6-12-7-17-3 4 5 12 6 17 3z" fill="#5DBB63" style="transform-origin:100px ${188 - h}px;transform:scale(${s})" class="${fresh ? 'nw' : ''}"/>
-      <path d="M100 ${188 - h}c4-6 12-7 17-3-4 5-12 6-17 3z" fill="#3FA86B" style="transform-origin:100px ${188 - h}px;transform:scale(${s})"/>`;
+  if (cur === 0) g = `<ellipse cx="100" cy="186" rx="7" ry="5" fill="${bark}" class="${fresh ? 'nw' : ''}"/><path d="M100 181c0-4 2-6 4-7" stroke="${P[1]}" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  else if (p < .15) {
+    const k = p / .15, h = 14 + k * 30, s = .55 + k * .5;
+    g = `<path d="M100 188C100 ${188 - h * .5} 99 ${188 - h * .8} 100 ${188 - h}" stroke="${P[0]}" stroke-width="${2.6 + k}" fill="none" stroke-linecap="round"/>
+      <path d="M100 ${188 - h}c-4-6-12-7-17-3 4 5 12 6 17 3z" fill="${P[2]}" style="transform-origin:100px ${188 - h}px;transform:scale(${s})" class="${fresh ? 'nw' : ''}"/>
+      <path d="M100 ${188 - h}c4-6 12-7 17-3-4 5-12 6-17 3z" fill="${P[1]}" style="transform-origin:100px ${188 - h}px;transform:scale(${s})"/>`;
   } else {
-    const M = treeModel(seed), f = Math.min(1, (cur - 7) / 25), nb = Math.max(1, Math.round(f * M.br.length));
-    const prevNb = Math.max(1, Math.round(Math.min(1, (cur - 8) / 25) * M.br.length));
-    g += M.br.slice(0, nb).map((b, i) => `<path d="${b.d}" stroke="${bark}" stroke-width="${(b.w * (.55 + .45 * f)).toFixed(1)}" fill="none" stroke-linecap="round" ${fresh && i >= prevNb ? 'pathLength="1" class="grow"' : ''}/>`).join('');
-    const nl = cur - 10; let shown = 0;
-    M.leaves.forEach((l, j) => { if (j >= nl || l.b >= nb) return; shown++;
-      g += `<ellipse cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}" rx="${l.s.toFixed(1)}" ry="${(l.s * .55).toFixed(1)}" fill="${l.c}" transform="rotate(${l.rot} ${l.x.toFixed(1)} ${l.y.toFixed(1)})" ${fresh && j === nl - 1 ? 'class="nw"' : ''}/>`; });
-    const nbl = cur >= 70 ? Math.min(M.blos.length, Math.floor((cur - 68) / 2.6)) : 0;
-    M.blos.slice(0, nbl).forEach((l, j) => { g += `<g class="${fresh && j === nbl - 1 ? 'nw' : ''}"><circle cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}" r="3.6" fill="#FFF4F7"/><circle cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}" r="1.5" fill="#F06292"/></g>`; });
+    const q = (p - .15) / .7, sc = (.55 + .45 * Math.min(1, q)).toFixed(3);
+    const nb = Math.max(1, Math.min(CROWN.length, Math.ceil(q * CROWN.length)));
+    const prevNb = Math.max(1, Math.min(CROWN.length, Math.ceil(((cur - 1) / TREE_N - .15) / .7 * CROWN.length)));
+    const nf = p >= .85 ? Math.min(FRUIT.length, Math.ceil((p - .85) / .15 * FRUIT.length)) : 0;
+    const prevNf = (cur - 1) / TREE_N >= .85 ? Math.min(FRUIT.length, Math.ceil(((cur - 1) / TREE_N - .85) / .15 * FRUIT.length)) : 0;
+    g = `<g style="transform-origin:100px 188px;transform:scale(${sc})">
+      <path d="M90 189c4-3 5-8 5-16 0-16 1-30-1-44h12c-2 14-1 28-1 44 0 8 1 13 5 16z" fill="${bark}"/>
+      <g stroke="${bark}" fill="none" stroke-linecap="round"><path d="M98 142Q86 126 72 118" stroke-width="5"/><path d="M102 138Q114 122 128 114" stroke-width="5"/><path d="M100 132Q99 112 100 92" stroke-width="5.5"/><path d="M97 152Q84 146 70 140" stroke-width="3.5"/></g>
+      ${CROWN.slice(0, nb).map(([x, y, r, t], i) => `<g class="${fresh && i >= prevNb - 0 && i === nb - 1 && nb !== prevNb ? 'nw' : ''}"><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${id}-${t})"/><circle cx="${x - r * .32}" cy="${y - r * .34}" r="${(r * .42).toFixed(1)}" fill="#fff" opacity=".13"/></g>`).join('')}
+      ${FRUIT.slice(0, nf).map(([x, y], i) => `<g class="${fresh && i === nf - 1 && nf !== prevNf ? 'nw' : ''}"><circle cx="${x}" cy="${y}" r="4.6" fill="${P[3]}"/><circle cx="${x - 1.5}" cy="${y - 1.6}" r="1.4" fill="#fff" opacity=".75"/></g>`).join('')}
+    </g>`;
   }
   const sky = dark ? ['#1B2A3A', '#141B24'] : ['#E6F4FF', '#F7FBF4'];
-  return `<svg viewBox="0 0 200 206" class="tree-svg" role="img" aria-label="شجرة الاستغفار">
-    <defs><radialGradient id="sky" cx="50%" cy="38%" r="62%"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}" stop-opacity="0"/></radialGradient></defs>
+  return `<svg viewBox="0 0 200 206" class="tree-svg${full ? ' full' : ''}" role="img" aria-label="شجرة الاستغفار">
+    <defs><radialGradient id="sky" cx="50%" cy="38%" r="62%"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}" stop-opacity="0"/></radialGradient>
+      ${[0, 1, 2].map(t => `<radialGradient id="${id}-${t}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="${P[Math.min(2, t + 1)]}"/><stop offset="1" stop-color="${P[t]}"/></radialGradient>`).join('')}
+      <radialGradient id="halo"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".85"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient></defs>
     <circle cx="100" cy="104" r="98" fill="url(#sky)"/>
     ${dark ? '<circle cx="158" cy="40" r="11" fill="#F4E7B8"/><circle cx="163" cy="36" r="10" fill="#1B2A3A"/>' : '<circle cx="158" cy="40" r="12" fill="#FFD54A" opacity=".85"/>'}
+    ${full ? `<circle class="t-halo" cx="100" cy="92" r="92" fill="url(#halo)"/>${SPARK.map(([x, y], i) => `<path class="t-sp" style="animation-delay:${i * .25}s" d="M${x} ${y - 6}l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" fill="#FFD54A"/>`).join('')}` : ''}
     <ellipse cx="100" cy="190" rx="74" ry="10" fill="${dark ? '#2B3A22' : '#CFE7B6'}"/><ellipse cx="100" cy="189" rx="30" ry="5" fill="${dark ? '#4A3424' : '#B98E62'}" opacity=".55"/>
-    <path d="M44 189c1-5 2-6 4-8M50 190c0-4 1-6 3-7M150 189c-1-5-2-6-4-8M156 190c0-4-1-6-3-7" stroke="#5DBB63" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M44 189c1-5 2-6 4-8M50 190c0-4 1-6 3-7M150 189c-1-5-2-6-4-8M156 190c0-4-1-6-3-7" stroke="${P[1]}" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    ${full ? `<g><circle cx="58" cy="186" r="2.6" fill="${P[3]}"/><circle cx="144" cy="187" r="2.6" fill="#FFD54A"/><circle cx="66" cy="190" r="2" fill="#fff"/><circle cx="136" cy="191" r="2" fill="${P[3]}"/></g>` : ''}
     ${g}</svg>`;
 }
-const miniTree = (c = '#3FA86B') => `<svg viewBox="0 0 24 26" aria-hidden="true"><path d="M12 25v-8" stroke="#8B5E3C" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="10" r="7.5" fill="${c}"/><circle cx="7.5" cy="13" r="4.5" fill="#2E8B57"/><circle cx="16.5" cy="13.5" r="4.5" fill="#1E7A46"/></svg>`;
+const miniTree = (i = 0) => { const P = TPAL[(typeof i === 'number' ? i : 0) % TPAL.length]; return `<svg viewBox="0 0 24 26" aria-hidden="true"><path d="M10.8 25.5c.8-.6 1-1.6 1-3V17h1.4v5.5c0 1.4.2 2.4 1 3z" fill="#8B5E3C"/><circle cx="12" cy="10" r="7.5" fill="${P[1]}"/><circle cx="7.5" cy="13" r="4.5" fill="${P[0]}"/><circle cx="16.5" cy="13.5" r="4.5" fill="${P[0]}"/><circle cx="10" cy="7.5" r="3" fill="${P[2]}" opacity=".7"/><circle cx="14.5" cy="9.5" r="1.3" fill="${P[3]}"/><circle cx="8.5" cy="12.5" r="1.2" fill="${P[3]}"/></svg>`; };
 
 function vBreak() {
   const g = S.istg;
+  while (g.cur >= TREE_N) { g.cur -= TREE_N; g.trees++; save(); }
   if (!BR || BR.done) BR = { end: now() + BREAK_MS, n: 0, from: PREVH && !/^#\/break/.test(PREVH) ? PREVH : '#/', done: false };
   const phr = S.istg.phr || 0;
   const el = view(`
@@ -2123,7 +2128,7 @@ function vBreak() {
         <div class="brk-cnt"><b id="bc">${g.cur}</b><small>من ${TREE_N} للشجرة دي</small></div>
       </div>
       <div class="tree" id="tree">${treeSvg(g.cur, g.trees, false)}</div>
-      <div class="tbar"><i id="tbar" style="width:${g.cur}%"></i></div>
+      <div class="tbar"><i id="tbar" style="width:${g.cur / TREE_N * 100}%"></i></div>
       <button class="tap" id="tap"><span id="tphr">${PHR[phr]}</span><small>دوس هنا أو Space</small></button>
       <div class="seg phr" id="phr">${PHR.map((p, i) => `<button data-v="${i}" class="${i === phr ? 'on' : ''}">${p}</button>`).join('')}</div>
     </div>
@@ -2138,8 +2143,8 @@ function vBreak() {
     </div>
   </div>`, 'brk-v');
   const garden = () => { const n = g.trees, show = Math.min(n, 36), C = ['#3FA86B', '#5DBB63', '#2E8B57', '#76C043'];
-    $('#garden').innerHTML = (n ? Array.from({ length: show }, (_, i) => `<span class="gt">${miniTree(C[i % C.length])}</span>`).join('') + (n > show ? `<span class="more">+${n - show}</span>` : '') : '')
-      + `<span class="gt cur" title="الشجرة اللي بتكبر دلوقتي" style="--g:${g.cur / TREE_N}">${miniTree('#9CCC65')}</span>`
+    $('#garden').innerHTML = (n ? Array.from({ length: show }, (_, i) => `<span class="gt">${miniTree(i)}</span>`).join('') + (n > show ? `<span class="more">+${n - show}</span>` : '') : '')
+      + `<span class="gt cur" title="الشجرة اللي بتكبر دلوقتي" style="--g:${g.cur / TREE_N}">${miniTree(g.trees)}</span>`
       + (n ? '' : `<p class="muted" style="margin:6px 0 0;font-size:13px;width:100%">لسه مفيش شجر. أول ${TREE_N} استغفار هيزرعوا أول شجرة.</p>`); };
   garden();
   let lock = false;
@@ -2153,8 +2158,9 @@ function vBreak() {
     plus();
     if (g.cur >= TREE_N) {
       lock = true; paint(true); $('#tree').classList.add('done');
-      confetti(80); toast('🌳 شجرة جديدة اتزرعت في حديقتك');
-      setTimeout(() => { g.cur = 0; g.trees++; save(); $('#tree') && ($('#tree').classList.remove('done'), paint(true)); lock = false; }, 1800);
+      $('#tree').insertAdjacentHTML('beforeend', `<div class="t-msg"><b>🌳 شجرة كملت!</b><small>اتزرعت في حديقتك · ${g.trees + 1} لحد دلوقتي</small></div>`);
+      confetti(80);
+      setTimeout(() => { g.cur = 0; g.trees++; save(); $('#tree') && ($('#tree').classList.remove('done'), paint(true)); lock = false; }, 2800);
     } else paint(true);
     save();
   };

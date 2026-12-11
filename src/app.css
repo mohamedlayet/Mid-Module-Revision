@@ -1177,3 +1177,20 @@ a.card.mi:hover{box-shadow:0 18px 36px -18px color-mix(in srgb,var(--t) 55%,tran
   .lh-b{flex:1 1 100%;justify-content:center}
 }
 @media (max-width:600px){.set-row{flex-wrap:wrap;row-gap:10px}.set-row>.tile+div{flex:1 1 calc(100% - 56px)!important}.set-row>.tile+div~*{margin-inline-start:52px}}
+
+/* ===== v4.6 · credit + finished tree ===== */
+.foot .by{font-size:15px;display:inline-flex;align-items:baseline;gap:6px}
+.foot .by b{font:italic 400 24px/1 var(--f-serif);color:var(--crimson);letter-spacing:.2px}
+.foot .by .hrt{font-size:17px}
+.tree{position:relative}
+.tree-svg .t-halo{transform-box:fill-box;transform-origin:center;animation:thalo 3s ease-in-out infinite}
+.tree-svg .t-sp{transform-box:fill-box;transform-origin:center;animation:tsp 1.8s ease-in-out infinite both}
+@keyframes thalo{0%,100%{opacity:.75;transform:scale(.96)}50%{opacity:1;transform:scale(1.03)}}
+@keyframes tsp{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.tree.done .tree-svg{animation:tdone 1s cubic-bezier(.3,1.5,.5,1)}
+@keyframes tdone{0%{transform:scale(.94)}60%{transform:scale(1.04)}100%{transform:none}}
+.t-msg{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 18px;border-radius:16px;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--line);box-shadow:var(--sh-2);white-space:nowrap;animation:tmsg 2.8s var(--ease-o) both;pointer-events:none}
+.t-msg b{font-size:16px;color:var(--ok)}
+.t-msg small{font-size:12px;color:var(--muted);font-weight:700}
+@keyframes tmsg{0%{opacity:0;transform:translate(-50%,14px) scale(.9)}12%,82%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-8px)}}
+@media (prefers-reduced-motion:reduce){.tree-svg .t-halo,.tree-svg .t-sp{animation:none}}
