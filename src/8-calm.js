@@ -26,6 +26,7 @@ function afterRender(r) {
   const pr = $('.ses-top .pr i');
   if (pr && LASTPR != null && !CALM()) { const w = pr.style.width; pr.style.transition = 'none'; pr.style.width = LASTPR; pr.offsetWidth; pr.style.transition = ''; pr.style.width = w; }
   LASTPR = pr ? pr.style.width : null;
+  dress(r);
   reveal();
   if (FINE && !CALM()) { tilt(); spotlight(); }
 }
@@ -60,3 +61,18 @@ addEventListener('scroll', () => document.body.classList.toggle('scrolled', scro
   const o = document.createElement('div'); o.className = 'intro'; o.innerHTML = '<span class="im mark">' + LOGO + '</span><span class="it">Mid-Module Revision</span>';
   document.body.appendChild(o); setTimeout(() => o.classList.add('out'), 950); setTimeout(() => o.remove(), 1500);
 })();
+
+/* ---------- v4.3 · page banners + decorated cards ---------- */
+const PH_IC = { sums: 'book', sum: 'book', bank: 'qs', review: 'review', cards: 'cards', mistakes: 'mist', saved: 'bookmark', dash: 'dash', more: 'more', settings: 'gear', break: 'leaf', duel: 'duel' };
+function dress(r) {
+  const ph = $('#app .ph');
+  if (ph && !ph.classList.contains('fancy')) {
+    const eb = $('.eyebrow', ph), h1 = $('h1', ph), ghost = eb ? eb.textContent.split('·')[0].trim() : '';
+    ph.classList.add('fancy');
+    if (h1) h1.insertAdjacentHTML('beforeend', '<svg class="phsw" viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11C70 4 160 3 296 7"/></svg>');
+    const subj = ['sums', 'bank', 'cards', 'dash'].includes(r.v);
+    ph.insertAdjacentHTML('afterbegin', `<span class="ph-ghost" aria-hidden="true">${esc(ghost)}</span><span class="ph-art" aria-hidden="true"><span class="ph-ic">${ic(PH_IC[r.v] || 'sparkle', 1.8)}</span>${subj ? D.subjects.map((s, i) => `<span class="ph-e e${i}">${emb(s.id, 'xs')}</span>`).join('') : ''}</span>`);
+  }
+  // soft emblem watermark on subject + summary cards
+  $$('#app .subj, #app .sumc').forEach(c => { if (!c.dataset.s || $('.wm-c', c)) return; c.insertAdjacentHTML('beforeend', `<span class="wm-c wm-e" aria-hidden="true">${embSvg(c.dataset.s)}</span>`); });
+}
