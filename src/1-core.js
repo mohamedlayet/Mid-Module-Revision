@@ -164,8 +164,13 @@ function vHome() {
     <h1 class="ttl" aria-label="Mid-Module Revision"><span class="t1">Mid-Module</span><span class="t2">Revision<svg class="sw" viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C60 5 140 3 296 8" /><path d="M40 16C110 10 190 9 270 12" /></svg></span><span class="t3">Foundation 2 · ${esc(new Date(examDay()).getFullYear())}</span></h1>
     <p>ملخصات وأسئلة لكل المحاضرات، وسيستم كامل مبني إنه يساعدك تقفل.</p>
     <div class="acts"><a class="btn w" href="#/bank">${ic('play')} ابدأ حل</a><a class="btn t" href="#/sums">${ic('book')} افتح الملخصات</a>${dn ? `<a class="btn t" href="#/cards?due=1">${ic('review')} راجع ${dn}</a>` : ''}</div>
-    <div class="hero-stats"><div><b data-count="${Q.length}">${Q.length}</b><small>سؤال</small></div><div><b data-count="${D.sums.length}">${D.sums.length}</b><small>ملخص</small></div><div><b data-count="${all.done}">${all.done}</b><small>حليت</small></div></div>
-    <div class="hero-art" aria-hidden="true">${D.subjects.map((s, i) => `<span class="fl f${i}">${emb(s.id)}</span>`).join('')}</div>
+    <div class="hero-stats hs2"><div><span class="hs-ic">${ic('qs')}</span><b data-count="${Q.length}">${Q.length}</b><small>سؤال</small></div><div><span class="hs-ic">${ic('book')}</span><b data-count="${D.sums.length}">${D.sums.length}</b><small>ملخص</small></div><div><span class="hs-ic">${ic('check')}</span><b data-count="${all.done}">${all.done}</b><small>حليت</small></div></div>
+    <div class="orbit" aria-hidden="true" style="--pd:${pct(all.done, Q.length)}">
+      <i class="ob-ring r1"></i><i class="ob-ring r2"></i><i class="ob-glow"></i>
+      <div class="ob-spin">${D.subjects.map((s, i) => `<span class="ob-e o${i}"><span>${emb(s.id)}</span></span>`).join('')}</div>
+      <div class="ob-core"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="tr"/><circle cx="60" cy="60" r="52" class="pg" pathLength="100"/></svg><b>${pct(all.done, Q.length)}<small>%</small></b><span>خلصت من البنك</span></div>
+      <i class="ob-dot d1"></i><i class="ob-dot d2"></i><i class="ob-dot d3"></i>
+    </div>
   </section>
   <div class="today">
     <div class="card stat">${ring(Math.min(100, pct(td, goal)), 'var(--crimson)', td)}<div><h3>حليت النهارده</h3><p>هدفك ${goal} سؤال${td >= goal ? ' · خلّصته! 🎉' : ` · فاضل ${goal - td}`}</p></div></div>

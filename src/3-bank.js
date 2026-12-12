@@ -13,10 +13,10 @@ function vBank(r) {
   if (pre && LEC[pre]) { B.lecs = new Set([pre]); } else if (!B.lecs.size) B.lecs = new Set(lecsOf(sid).map(l => l.id));
   const s = SUBJ[sid];
   const rows = lecsOf(sid).map(l => { const ids = byLec[l.id] || [], a = agg(ids), w = ids.filter(id => QI[id].w).length, left = ids.filter(id => !st(id)).length, mi = ids.filter(id => ['bad', 'g'].includes(st(id))).length; return `
-    <div class="card lecr" data-s="${l.s}" id="r-${l.id}" ${pre === l.id ? 'style="outline:2px solid var(--s)"' : ''}>
-      <span class="badge">${esc(l.badge)}</span>
-      <div style="min-width:0"><div class="t"><span class="en">${esc(l.title)}</span></div><div class="s"><span>${esc(l.label)}</span><span>${nq(ids.length)}</span>${w ? `<span>${w} Written</span>` : ''}<span>دقتك ${a.acc}%</span></div></div>
-      <div class="pg">${stack(a)}<div class="li-s" style="margin-top:6px">حليت ${a.done} من ${ids.length}</div></div>
+    <div class="card lecr lr2" data-s="${l.s}" id="r-${l.id}" ${pre === l.id ? 'style="outline:2px solid var(--s)"' : ''}>
+      <span class="badge lr-b"><small>LEC</small>${esc(l.badge.replace(/^L/, ''))}</span>
+      <div style="min-width:0"><div class="t"><span class="en">${esc(l.title)}</span></div><div class="s lr-s"><span>${ic('qs')}<b>${ids.length}</b> سؤال</span>${w ? `<span>${ic('note')}<b>${w}</b> Written</span>` : ''}<span>${ic('target')}دقتك <b>${a.acc}%</b></span></div></div>
+      <div class="pg lr-pg">${ring(pct(a.done, ids.length), 'var(--s)', pct(a.done, ids.length) + '%', 'sm')}<div style="flex:1;min-width:0">${stack(a)}<div class="li-s" style="margin-top:6px">حليت ${a.done} من ${ids.length}</div></div></div>
       <div class="acts"><button class="btn sm pri" data-go="${l.id}">${ic('play')} ابدأ</button>${left && left < ids.length ? `<button class="btn sm" data-left="${l.id}">اللي لسه (${left})</button>` : ''}${mi ? `<button class="btn sm" data-mi="${l.id}" style="color:var(--bad)">الغلط (${mi})</button>` : ''}</div>
     </div>`; }).join('');
   const seg = (k, opts) => `<div class="seg" data-k="${k}">${opts.map(([v, t]) => `<button data-v="${v}" class="${B[k] === v ? 'on' : ''}">${t}</button>`).join('')}</div>`;
@@ -24,16 +24,16 @@ function vBank(r) {
   <div class="ph"><div><span class="eyebrow">Question bank · ${Q.length} questions</span><h1>بنك الأسئلة</h1><p>كل الأسئلة هنا من محاضراتك بس، واتراجعت سؤال سؤال على السلايدز. اختار محاضرة وابدأ، أو اعمل امتحان على مزاجك من الجنب.</p></div></div>
   <div class="subtabs">${D.subjects.map(x => `<a href="#/bank/${x.id}" data-s="${x.id}" class="${x.id === sid ? 'on' : ''}">${emb(x.id, 'xs')}<span class="disp">${esc(x.code)}</span>${esc(x.name)}<span class="li-s" style="color:inherit;opacity:.75">${idsOfS(x.id).length}</span></a>`).join('')}</div>
   <div class="bq">
-    <div><div class="row" style="margin-bottom:12px"><h2 style="font-size:17px" class="ltr">${esc(s.name)}</h2><span class="sp"></span>${legend()}</div><div class="lecs">${rows}</div></div>
-    <aside class="card builder" id="bld">
-      <div class="row" style="margin-bottom:14px"><div class="bigico" style="width:40px;height:40px;border-radius:12px;background:var(--crimson-soft);color:var(--crimson)">${ic('sparkle')}</div><div><h3 style="font-size:16px">اعمل جلسة على مزاجك</h3><div class="li-s">اختار وابدأ</div></div></div>
-      <div class="field"><div class="row"><span class="lb" style="font-weight:800;font-size:13px">المحاضرات</span><span class="sp"></span><button class="btn xs ghost" id="b-all">الكل</button><button class="btn xs ghost" id="b-none">ولا حاجة</button></div>
-        ${D.subjects.map(x => `<div class="lecpick" data-s="${x.id}" style="margin-top:8px">${lecsOf(x.id).map(l => `<button data-l="${l.id}" class="${B.lecs.has(l.id) ? 'on' : ''}">${esc(x.short)} ${esc(l.badge)}</button>`).join('')}</div>`).join('')}</div>
-      <div class="field"><span class="lb">النوع</span>${seg('type', [['all', 'الكل'], ['mcq', 'MCQ'], ['w', 'Written']])}</div>
-      <div class="field"><span class="lb">الأسئلة</span>${seg('status', [['all', 'الكل'], ['new', 'اللي لسه'], ['wrong', 'الغلط والتخمين'], ['flag', 'المحفوظة']])}</div>
-      <div class="field"><span class="lb">المصدر</span>${seg('src', [['all', 'الكل'], ['bank', 'امتحانات سابقة'], ['guide', 'أسئلة التأكيدات'], ['formative', 'Formative exam']])}</div>
-      <div class="field"><span class="lb">العدد: <b id="b-n" class="ltr"></b></span><input type="range" class="range" id="b-range" min="5" max="100" step="5"></div>
-      <div class="field"><span class="lb">الطريقة</span>${seg('mode', [['practice', 'تدريب (تشوف الإجابة على طول)'], ['exam', 'امتحان بوقت']])}</div>
+    <div><div class="bq-h" data-s="${sid}">${emb(sid)}<div style="flex:1;min-width:0"><h2>${esc(s.name)}</h2><small>${lecsOf(sid).length} محاضرات · ${nq(idsOfS(sid).length)}</small></div>${legend()}</div><div class="lecs">${rows}</div></div>
+    <aside class="card builder bd2" id="bld">
+      <div class="bd-h">${tile('sparkle', 'var(--crimson)')}<div><h3>اعمل جلسة على مزاجك</h3><div class="li-s">اختار المحاضرات والإعدادات وابدأ</div></div></div>
+      <div class="field"><div class="row"><span class="lb bd-l">${ic('book')} المحاضرات</span><span class="sp"></span><button class="btn xs ghost" id="b-all">الكل</button><button class="btn xs ghost" id="b-none">ولا حاجة</button></div>
+        ${D.subjects.map(x => `<div class="lecpick" data-s="${x.id}" style="margin-top:8px"><span class="lp-s">${esc(x.short)}</span>${lecsOf(x.id).map(l => `<button data-l="${l.id}" class="${B.lecs.has(l.id) ? 'on' : ''}">${esc(l.badge)}</button>`).join('')}</div>`).join('')}</div>
+      <div class="field"><span class="lb bd-l">${ic('text')} النوع</span>${seg('type', [['all', 'الكل'], ['mcq', 'MCQ'], ['w', 'Written']])}</div>
+      <div class="field"><span class="lb bd-l">${ic('flag')} الأسئلة</span>${seg('status', [['all', 'الكل'], ['new', 'اللي لسه'], ['wrong', 'الغلط والتخمين'], ['flag', 'المحفوظة']])}</div>
+      <div class="field"><span class="lb bd-l">${ic('bookmark')} المصدر</span>${seg('src', [['all', 'الكل'], ['bank', 'امتحانات سابقة'], ['guide', 'أسئلة التأكيدات'], ['formative', 'Formative exam']])}</div>
+      <div class="field"><span class="lb bd-l">${ic('target')} العدد <b id="b-n" class="ltr bd-n"></b></span><input type="range" class="range" id="b-range" min="5" max="100" step="5"></div>
+      <div class="field"><span class="lb bd-l">${ic('clock')} الطريقة</span>${seg('mode', [['practice', 'تدريب (تشوف الإجابة على طول)'], ['exam', 'امتحان بوقت']])}</div>
       <label class="toggle"><input type="checkbox" id="b-sh" ${B.shuffle ? 'checked' : ''}>ترتيب عشوائي</label>
       <button class="btn pri" style="width:100%;margin-top:12px" id="b-go">${ic('play')} <span id="b-cnt"></span></button>
     </aside>

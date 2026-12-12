@@ -40,14 +40,16 @@ const tile = (i, c, cls = '') => `<span class="tile ${cls}" style="--t:${TC[c] |
   const o = document.createElement('div'); o.className = 'intro2';
   o.innerHTML = `<i class="i2-orb a"></i><i class="i2-orb b"></i><i class="i2-grid"></i>
     <div class="i2-c">
-      <span class="i2-logo"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="i2-ring" cx="40" cy="40" r="36" pathLength="100"/><path class="i2-pulse" pathLength="100" d="M15 52h8.4l7.2-26 9.4 25 9.4-25 7.2 26h8.4"/></svg></span>
+      <div class="i2-orb-wrap"><div class="i2-orbit">${D.subjects.map((s, k) => `<span class="i2-e e${k}"><span>${emb(s.id, 'xs')}</span></span>`).join('')}</div><i class="i2-pulse-ring"></i><i class="i2-pulse-ring b"></i>
+      <span class="i2-logo"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="i2-ring" cx="40" cy="40" r="36" pathLength="100"/><path class="i2-pulse" pathLength="100" d="M15 52h8.4l7.2-26 9.4 25 9.4-25 7.2 26h8.4"/></svg></span></div>
       <div class="i2-t"><b>${sp('Mid-Module', 0)}</b><em>${sp('Revision', 10)}</em></div>
       <div class="i2-s"><span>Foundation 2</span><i></i><span>مراجعة الميد موديول</span></div>
       <div class="i2-bar"><i></i></div>
+      ${(() => { const t0 = new Date(); t0.setHours(0, 0, 0, 0); const d = Math.round((new Date(examDay() + 'T00:00') - t0) / DAY); return d > 0 ? `<div class="i2-cd"><b>${d}</b> ${d === 1 ? 'يوم' : d === 2 ? 'يومين' : d <= 10 ? 'أيام' : 'يوم'} على الامتحان · يلا بينا 💪</div>` : ''; })()}
     </div>`;
   document.body.appendChild(o);
   const end = () => { if (o.classList.contains('out')) return; o.classList.add('out'); setTimeout(() => o.remove(), 900); };
-  o.onclick = end; setTimeout(end, 2000);
+  o.onclick = end; setTimeout(end, 2500);
 })();
 
 // settings rows get icon tiles
