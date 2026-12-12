@@ -29,7 +29,16 @@
   "para-paray-40": "Removed on request (user feedback)",
   "para-paray-42": "Removed on request (user feedback)",
   "para-paray-57": "Removed on request (user feedback)",
-  "para-paray-28": "Removed on request (same wording as para-paray-10/42)"
+  "para-paray-28": "Removed on request (same wording as para-paray-10/42)",
+  "para-lec4-12": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-lec4-15": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-lec4-41": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-lec4-43": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-lec4-44": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-lec4-45": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-nema-2": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-nema-3": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "para-nema-4": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF"
  },
  "move": {
   "micro-lect3-23": "micro-2",
@@ -48,5 +57,33 @@
  },
  "patch": {
   "para-lec4-46": "remove part 3 (Taenia saginata not in slides)"
+ },
+ "edit": {
+  "para-lec4-35": {
+   "o": [
+    {
+     "l": "A",
+     "t": "10 x 20 μm"
+    },
+    {
+     "l": "B",
+     "t": "20 x 40 μm"
+    },
+    {
+     "l": "C",
+     "t": "35–40 μm"
+    },
+    {
+     "l": "D",
+     "t": "40 x 80 μm"
+    }
+   ],
+   "a": "C",
+   "x": ""
+  },
+  "para-lec4-23": {
+   "a": "C",
+   "x": "H. nana spreads directly from person to person (hand to mouth with the eggs, no intermediate host needed), so it spreads easily in families and institutions. The flea route is the indirect, less common one."
+  }
  }
 }

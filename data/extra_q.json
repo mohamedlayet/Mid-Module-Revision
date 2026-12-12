@@ -1,0 +1,236 @@
+[
+ {
+  "id": "para-apex-53",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "The cysticercoid nana represents:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Egg stage"
+   },
+   {
+    "l": "B",
+    "t": "Larva stage"
+   },
+   {
+    "l": "C",
+    "t": "Redia stage"
+   },
+   {
+    "l": "D",
+    "t": "Adult stage"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-88",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "The smallest intestinal cestode infecting man is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Diphyllobothrium latum"
+   },
+   {
+    "l": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "l": "C",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "l": "D",
+    "t": "Hymenolepis diminuta"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-89",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "The reservoir host of Hymenolepis nana is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Cats"
+   },
+   {
+    "l": "B",
+    "t": "Rats"
+   },
+   {
+    "l": "C",
+    "t": "Fish"
+   },
+   {
+    "l": "D",
+    "t": "Dogs"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-114",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "Which cestode is characterized by two sets of male and female reproductive organs in the mature segment (two genital pores)?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Dipylidium caninum"
+   },
+   {
+    "l": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "l": "C",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "l": "D",
+    "t": "Diphyllobothrium latum"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "para-apex-140",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "Which group is most at risk of Dipylidium caninum infection?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Elderly people"
+   },
+   {
+    "l": "B",
+    "t": "Pregnant women only"
+   },
+   {
+    "l": "C",
+    "t": "Children"
+   },
+   {
+    "l": "D",
+    "t": "Fishermen"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "id": "para-apex-47",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "You can differentiate between the eggs of H. nana and H. diminuta by all of the following EXCEPT:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Polar filaments"
+   },
+   {
+    "l": "B",
+    "t": "Color"
+   },
+   {
+    "l": "C",
+    "t": "Shape"
+   },
+   {
+    "l": "D",
+    "t": "The content (hexacanth embryo)"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "para-apex-87",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "Allergic manifestations (urticaria, asthma) and nervous irritability (insomnia, convulsions) in ascariasis are due to:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Eggs in the brain"
+   },
+   {
+    "l": "B",
+    "t": "Mechanical obstruction"
+   },
+   {
+    "l": "C",
+    "t": "Vitamin A deficiency"
+   },
+   {
+    "l": "D",
+    "t": "Toxic and immunogenic metabolites of living or dead worms"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "para-apex-101",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "If the patient harbors male Ascaris only, what will you find in the stool?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Decorticated eggs"
+   },
+   {
+    "l": "B",
+    "t": "Unfertilized eggs"
+   },
+   {
+    "l": "C",
+    "t": "Fertilized eggs"
+   },
+   {
+    "l": "D",
+    "t": "You won't find any eggs"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "para-apex-121",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Apex Quiz",
+  "q": "Pulmonary ascariasis occurs due to:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Eggs deposited in the lungs"
+   },
+   {
+    "l": "B",
+    "t": "Presence of the adult worms in the lungs"
+   },
+   {
+    "l": "C",
+    "t": "Ingestion of lung tissue"
+   },
+   {
+    "l": "D",
+    "t": "Migration of the larvae through the lungs"
+   }
+  ],
+  "a": "D"
+ }
+]

@@ -13,6 +13,8 @@ D = json.loads(re.search(r'window\.MMR=(.*?);\n</script>', h, re.S).group(1).rep
 AUD = json.load(open(os.path.join(SCR, 'audit_decisions.json'), encoding='utf-8'))
 # micro study guide (2026-12-11): its MCQs join the bank; summaries merged below
 D['questions'] += json.load(open(os.path.join(SCR, 'micro_q.json'), encoding='utf-8'))
+# Apex quiz PDF (2026-12-12): replacements for questions that depended on a previous one
+D['questions'] += json.load(open(os.path.join(SCR, 'extra_q.json'), encoding='utf-8'))
 # Apex formative quiz (2026-12-11): first, so it wins over identical bank copies in the dedupe
 FQ = json.load(open(os.path.join(SCR, 'fq_q.json'), encoding='utf-8'))
 D['questions'] = FQ + D['questions']
@@ -42,6 +44,7 @@ for q in D['questions']:
         continue
     q = dict(q)
     if q['id'] in AUD['move']: q['lec'] = AUD['move'][q['id']]
+    if q['id'] in AUD.get('edit', {}): q.update(AUD['edit'][q['id']])
     if q['id'] == 'para-lec4-46':
         q['q'] = re.sub(r'\s*3\)\s.*$', '', q['q'])
         q['ma'] = [m for m in q.get('ma', []) if not m.strip().startswith('3)')]
