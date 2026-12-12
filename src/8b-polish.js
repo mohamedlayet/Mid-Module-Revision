@@ -60,3 +60,20 @@ function polish(r) {
     if (m) row.insertAdjacentHTML('afterbegin', tile(m[1], m[2], 'sm'));
   });
 }
+
+// soft living background behind the whole site
+(() => {
+  const L = 'fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"';
+  const art = [
+    `<svg viewBox="0 0 64 64" ${L}><circle cx="32" cy="32" r="26"/><circle cx="26" cy="28" r="8"/><circle cx="25" cy="27" r="2.5"/><path d="M40 42c3-1 5-3 6-6M14 36c2 4 5 7 9 8"/></svg>`,
+    `<svg viewBox="0 0 64 64" ${L}><rect x="10" y="24" width="44" height="16" rx="8" transform="rotate(-35 32 32)"/><path d="m25 41 14-18" /></svg>`,
+    `<svg viewBox="0 0 64 64" ${L}><circle cx="16" cy="20" r="6"/><circle cx="44" cy="16" r="6"/><circle cx="32" cy="44" r="7"/><circle cx="52" cy="46" r="4"/><path d="m21 23 6 15M39 20l-5 17M38 46l10 0"/></svg>`,
+    `<svg viewBox="0 0 64 64" ${L}><path d="M20 6c16 10 8 22 24 30S36 58 44 58M44 6C28 16 36 28 20 36s8 22 0 22M24 14h16M22 26h20M24 46h16"/></svg>`,
+    `<svg viewBox="0 0 64 64" ${L}><ellipse cx="32" cy="32" rx="24" ry="12" transform="rotate(-30 32 32)"/><path d="M14 18l-6-6M50 46l6 6M20 44l-5 6M44 20l5-6"/></svg>`,
+  ];
+  const pos = [[4, 18, 70, -12], [90, 30, 56, 18], [8, 62, 60, 24], [86, 74, 72, -20], [48, 92, 52, 8], [94, 6, 48, 30]];
+  const d = document.createElement('div'); d.className = 'bgfx'; d.setAttribute('aria-hidden', 'true');
+  d.innerHTML = '<i class="bb b1"></i><i class="bb b2"></i><i class="bb b3"></i><i class="bgrid"></i>' +
+    pos.map(([x, y, s, r], k) => `<span class="bart" style="left:${x}%;top:${y}%;width:${s}px;--r:${r}deg;animation-delay:${-k * 3}s">${art[k % art.length]}</span>`).join('');
+  document.body.appendChild(d);
+})();

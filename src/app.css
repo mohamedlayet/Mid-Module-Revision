@@ -1338,3 +1338,20 @@ body.same .hcard{animation:none}
 @media (max-width:900px){.hero.h3{min-height:0}.hcard{position:relative;inset:auto;transform:none;width:auto;margin-top:24px;animation:none}.ecg{top:auto;bottom:30%}}
 @media (prefers-reduced-motion:reduce){.ecg .e2{animation:none;stroke-dasharray:none;opacity:.25}}
 .ecg{top:auto;bottom:-46px;margin:0}@media (max-width:900px){.ecg{bottom:-60px}}
+
+/* ===== v4.9 · living background ===== */
+.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.5}
+.bb.b1{width:46vmax;height:46vmax;top:-18vmax;right:-12vmax;background:color-mix(in srgb,var(--crimson) 22%,transparent);animation:bbm 26s ease-in-out infinite alternate}
+.bb.b2{width:40vmax;height:40vmax;bottom:-20vmax;left:-14vmax;background:rgba(124,92,255,.14);animation:bbm 32s ease-in-out infinite alternate-reverse}
+.bb.b3{width:30vmax;height:30vmax;top:40%;left:38%;background:rgba(40,170,150,.10);animation:bbm 38s ease-in-out infinite alternate}
+:root[data-theme="dark"] .bb{opacity:.35}
+@keyframes bbm{to{transform:translate(-8vmax,6vmax) scale(1.15)}}
+.bgrid{position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--ink) 16%,transparent) 1px,transparent 1.4px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse 80% 55% at 50% 0%,#000 0%,transparent 75%);mask-image:radial-gradient(ellipse 80% 55% at 50% 0%,#000 0%,transparent 75%);opacity:.5}
+.bart{position:absolute;color:var(--crimson);opacity:.07;rotate:var(--r);animation:bart 18s ease-in-out infinite}
+.bart svg{display:block;width:100%;height:auto}
+:root[data-theme="dark"] .bart{opacity:.09}
+@keyframes bart{0%,100%{translate:0 0}50%{translate:0 -18px}}
+@media (prefers-reduced-motion:reduce){.bb,.bart{animation:none}}
+@media print{.bgfx{display:none}}
+.bb{opacity:.85}:root[data-theme="dark"] .bb{opacity:.55}.bb.b2{background:rgba(124,92,255,.2)}.bb.b3{background:rgba(40,170,150,.15)}.bart{opacity:.13}:root[data-theme="dark"] .bart{opacity:.14}.bgrid{opacity:.9}
