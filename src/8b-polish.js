@@ -83,13 +83,6 @@ function polish(r) {
 function sumDress() {
   $$('#app .reader .sb').forEach(sb => {
     if (sb.dataset.dr) return; sb.dataset.dr = 1;
-    let card = null;
-    [...sb.childNodes].forEach(n => {
-      if (n.nodeType === 1 && n.tagName === 'H3') { card = document.createElement('div'); card.className = 'tcard'; sb.insertBefore(card, n); }
-      if (card) card.appendChild(n);
-    });
     $$('li', sb).forEach(li => { const b = li.firstElementChild; if (b && b.tagName === 'B' && /:\s*$/.test(b.textContent) && b.textContent.length < 48) b.classList.add('kt'); });
   });
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-  $$('#app .tcard').forEach(c => io.observe(c));
 }
