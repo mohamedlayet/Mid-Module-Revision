@@ -854,5 +854,289 @@
    }
   ],
   "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "micro-apex-12",
+  "lec": "micro-1",
+  "q": "Which one of the following is present in Gram-negative but not in Gram-positive bacteria?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Capsule"
+   },
+   {
+    "l": "B",
+    "t": "Cell wall"
+   },
+   {
+    "l": "C",
+    "t": "Cytoplasmic membrane"
+   },
+   {
+    "l": "D",
+    "t": "Periplasmic space in the cell wall"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "micro-apex-82",
+  "lec": "micro-1",
+  "q": "Which of the following is NOT present in the bacterial cell?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Ribosome"
+   },
+   {
+    "l": "B",
+    "t": "Plasmid"
+   },
+   {
+    "l": "C",
+    "t": "Mitochondria"
+   },
+   {
+    "l": "D",
+    "t": "Cell membrane"
+   },
+   {
+    "l": "E",
+    "t": "Pili"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "micro-apex-78",
+  "lec": "micro-2",
+  "q": "Bacterial transduction is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Uptake of naked DNA from the surrounding medium"
+   },
+   {
+    "l": "B",
+    "t": "Transfer of DNA from one bacterium to another by a bacteriophage"
+   },
+   {
+    "l": "C",
+    "t": "Transfer of DNA through a sex pilus"
+   },
+   {
+    "l": "D",
+    "t": "A mutation during replication"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "micro-apex-92",
+  "lec": "micro-3",
+  "q": "The free-living bacteria are:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Saprophytic bacteria"
+   },
+   {
+    "l": "B",
+    "t": "Pathogenic bacteria"
+   },
+   {
+    "l": "C",
+    "t": "Commensal bacteria"
+   },
+   {
+    "l": "D",
+    "t": "Opportunistic bacteria"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "micro-apex-104",
+  "lec": "micro-3",
+  "q": "Which pair consists of structural virulence factors?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Plasmid and chromosome"
+   },
+   {
+    "l": "B",
+    "t": "Pili and capsule"
+   },
+   {
+    "l": "C",
+    "t": "Enzymes and toxins"
+   },
+   {
+    "l": "D",
+    "t": "Endotoxin and exotoxin"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "para-apex-13",
+  "lec": "para-1",
+  "q": "Which of the following parasites may live as a parasite or as a free-living organism?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Endoparasite"
+   },
+   {
+    "l": "B",
+    "t": "Facultative parasite"
+   },
+   {
+    "l": "C",
+    "t": "Non-specific parasite"
+   },
+   {
+    "l": "D",
+    "t": "Obligatory parasite"
+   },
+   {
+    "l": "E",
+    "t": "Temporary parasite"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "path-apex-119",
+  "lec": "path-1",
+  "q": "Locomotion of the leukocytes along a chemical gradient in the inflammatory process is known as:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Chemotaxis"
+   },
+   {
+    "l": "B",
+    "t": "Margination"
+   },
+   {
+    "l": "C",
+    "t": "Migration"
+   },
+   {
+    "l": "D",
+    "t": "Phagocytosis"
+   },
+   {
+    "l": "E",
+    "t": "Rolling"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "path-apex-27",
+  "lec": "path-3",
+  "q": "The most characteristic feature of granulation tissue is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Formation of a granuloma"
+   },
+   {
+    "l": "B",
+    "t": "Growth of fibroblasts and new capillaries"
+   },
+   {
+    "l": "C",
+    "t": "Presence of exudate"
+   },
+   {
+    "l": "D",
+    "t": "Presence of monocytes and fibroblasts"
+   },
+   {
+    "l": "E",
+    "t": "Necrotic tissue formation"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "path-apex-132",
+  "lec": "path-3",
+  "q": "Which is the correct order of bone fracture healing?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Soft callus, hematoma formation, inflammation, hard callus, remodeling"
+   },
+   {
+    "l": "B",
+    "t": "Hematoma formation, inflammation, soft callus, hard callus, remodeling"
+   },
+   {
+    "l": "C",
+    "t": "Hematoma formation, inflammation, hard callus, soft callus, remodeling"
+   },
+   {
+    "l": "D",
+    "t": "Hematoma formation, soft callus, inflammation, remodeling, hard callus"
+   },
+   {
+    "l": "E",
+    "t": "Inflammation, hematoma formation, hard callus, soft callus, remodeling"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "id": "path-apex-160",
+  "lec": "path-3",
+  "q": "A 45-year-old man undergoes partial hepatectomy. The liver increases in size over the next weeks. This is an example of:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Fibrous repair"
+   },
+   {
+    "l": "B",
+    "t": "Regeneration nodules"
+   },
+   {
+    "l": "C",
+    "t": "Stable tissue regeneration"
+   },
+   {
+    "l": "D",
+    "t": "Labile tissue regeneration"
+   },
+   {
+    "l": "E",
+    "t": "Permanent tissue regeneration"
+   }
+  ],
+  "a": "C"
  }
 ]

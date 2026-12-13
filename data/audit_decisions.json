@@ -38,7 +38,17 @@
   "para-lec4-45": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
   "para-nema-2": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
   "para-nema-3": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
-  "para-nema-4": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF"
+  "para-nema-4": "Depends on a previous question (breaks when shuffled); replaced from Apex quiz PDF",
+  "path-3-g2": "not in Path L3 lecture (user, 2026-12-13)",
+  "path-3-g4": "not in Path L3 lecture (user, 2026-12-13)",
+  "path-3-g6": "not in Path L3 lecture (user, 2026-12-13)",
+  "micro-3-gh3": "not in lecture (user, 2026-12-13)",
+  "micro-3-gp1": "not in lecture (user, 2026-12-13)",
+  "micro-2-gp2": "not in lecture (user, 2026-12-13)",
+  "micro-lect1-21": "not in lecture (user, 2026-12-13)",
+  "micro-apex-89": "not in lecture (user, 2026-12-13)",
+  "para-paray-21": "not in lecture (user, 2026-12-13)",
+  "path-1-g2": "not in lecture (user, 2026-12-13)"
  },
  "move": {
   "micro-lect3-23": "micro-2",
