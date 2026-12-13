@@ -79,7 +79,7 @@ AR = {'guide': 'الشرح', 'req': 'المطلوب في الامتحان', 'ale
 # 2026-12-13 trim (all but pharma): drop the meta "exam requirements" section and cut long
 # explanation bullets / paragraphs down to their core sentence(s)
 _SPL = re.compile(r'(?<!e\.g)(?<!i\.e)(?<!vs)(?<!\bDr)(?<=[.!?])\s+(?=[A-Z<(])')
-def _short(h, lim=170):
+def _short(h, lim=110):
     if len(re.sub('<[^>]+>', '', h)) <= lim: return h
     out = ''
     for s in _SPL.split(h):
@@ -108,6 +108,7 @@ for v in G.values():
         if s['kind'] != 'guide': continue
         for bl in s['blocks']:
             if bl['t'] == 'p': bl['h'] = _short(bl['h'])
+            elif bl['t'] == 'table': bl['rows'] = [r if ri == 0 and not bl.get('nohead') else [_short(c, 120) for c in r] for ri, r in enumerate(bl['rows'])]
             elif bl['t'] == 'list':
                 for it in bl['items']: it['h'] = _short(it['h'])
 sums = []
