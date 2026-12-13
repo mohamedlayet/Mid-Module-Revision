@@ -1382,3 +1382,19 @@ body.same .hcard{animation:none}
 .reader .tw td{border-color:var(--line)}
 .reader .pill{opacity:.8}
 body:has(.reader) .bgfx{opacity:.3}
+
+/* ===== v5.1 reader: calm but clearly sectioned ===== */
+.reader .rsec-h,.reader .rsec[class*="kind-"] .rsec-h{background:linear-gradient(120deg,color-mix(in srgb,var(--s) 20%,var(--card)),color-mix(in srgb,var(--s) 5%,var(--card)) 70%);border:1px solid color-mix(in srgb,var(--s) 26%,var(--line));padding:20px 24px;border-radius:20px;margin-bottom:22px}
+.reader .rsec-h .n{font:400 44px/.8 var(--f-disp);opacity:.7}
+.reader .rsec-h h2{font:400 27px/1.1 var(--f-serif);font-style:italic}
+.reader .sb h3{margin:44px 0 14px;padding:12px 16px;border:0;border-radius:12px;background:color-mix(in srgb,var(--s) 9%,var(--card));box-shadow:inset 3px 0 0 color-mix(in srgb,var(--s) 70%,transparent);font-size:calc(18px*var(--fs))}
+.reader .sb h3:not(:first-child){position:relative}
+.reader .sb h3:not(:first-child)::before{content:"";position:absolute;left:0;right:0;top:-24px;height:1px;background:linear-gradient(90deg,transparent,var(--line-2),transparent)}
+.reader .sb h4{display:inline-block;padding-bottom:3px;border-bottom:2px solid color-mix(in srgb,var(--s) 35%,transparent)}
+.reader .box,.reader .alert,.reader .quote{background:color-mix(in srgb,var(--s) 5%,var(--card))!important;padding:14px 16px}
+.reader .box.must{background:color-mix(in srgb,var(--crimson) 6%,var(--card))!important}
+.reader .box.trick{background:color-mix(in srgb,var(--violet) 7%,var(--card))!important}
+.reader .alert{background:color-mix(in srgb,#E0A800 7%,var(--card))!important;border-inline-start-color:color-mix(in srgb,#E0A800 70%,var(--line))!important}
+.reader .box .tg,.reader .alert .tg{color:color-mix(in srgb,var(--s) 75%,var(--ink))!important;font-weight:800}
+.reader .tw th{background:color-mix(in srgb,var(--s) 10%,var(--card));color:var(--ink)}
+.reader .tw tr:nth-child(even) td{background:color-mix(in srgb,var(--ink) 2.5%,transparent)}
