@@ -90,12 +90,6 @@ function sumDress() {
     });
     $$('li', sb).forEach(li => { const b = li.firstElementChild; if (b && b.tagName === 'B' && /:\s*$/.test(b.textContent) && b.textContent.length < 48) b.classList.add('kt'); });
   });
-  if (!$('#rprog')) document.body.insertAdjacentHTML('beforeend', '<div id="rprog"><i></i></div>');
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   $$('#app .tcard').forEach(c => io.observe(c));
 }
-addEventListener('scroll', () => {
-  const b = $('#rprog'); if (!b) return;
-  const on = !!$('#app .reader'); b.style.opacity = on ? 1 : 0; if (!on) return;
-  const h = document.documentElement.scrollHeight - innerHeight; b.firstChild.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
-}, { passive: true });

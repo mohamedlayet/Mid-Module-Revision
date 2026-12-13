@@ -1430,7 +1430,5 @@ body:has(.reader) .bgfx{opacity:.3}
 .reader .tcard h3::after{left:16px!important}
 .reader .tcard h3{padding-inline-start:58px!important}
 .reader .sb b.kt{display:inline-block;padding:1px 9px;margin-inline-end:4px;border-radius:8px;background:color-mix(in srgb,var(--s) 13%,transparent);color:color-mix(in srgb,var(--s) 55%,var(--ink));font-weight:700}
-#rprog{position:fixed;left:0;right:0;top:0;height:3px;z-index:999;pointer-events:none;transition:opacity .3s}
-#rprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--crimson),var(--violet));border-radius:0 3px 3px 0;box-shadow:0 0 10px var(--violet)}
 @media (max-width:640px){.reader .tcard{padding:4px 14px 10px}.reader .tcard h3{margin:0 -14px 14px!important}}
 @media (prefers-reduced-motion:reduce){.reader .tcard{opacity:1;transform:none;transition:none}}
