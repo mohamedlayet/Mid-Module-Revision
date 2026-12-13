@@ -88,6 +88,20 @@ def _short(h, lim=170):
     out += '</b>' * max(0, out.count('<b>') - out.count('</b>'))
     out += '</i>' * max(0, out.count('<i>') - out.count('</i>'))
     return out
+# 2026-12-13 low-value guide blocks (block index, or "block.item"): field definitions, lead-ins, filler
+DEL = {'para-1': '1 5 8 11 14 17', 'para-2': '1', 'para-4': '13',
+       'path-1': '0 1 3 11 14 17 25 26', 'path-2': '1.0', 'path-3': '1.0 3 15', 'path-4': '1 5',
+       'micro-1': '1 2 3 6 10 17', 'micro-2': '4 10 20 26', 'micro-3': '1 13 27 38'}
+for k, v in G.items():
+    for s in v['secs']:
+        if s['kind'] != 'guide': continue
+        d = set(DEL.get(k, '').split()); nb = []
+        for i, bl in enumerate(s['blocks']):
+            if str(i) in d: continue
+            if bl['t'] == 'p' and not re.sub('<[^>]+>|\\s', '', bl['h']): continue
+            if bl['t'] == 'list': bl['items'] = [it for j, it in enumerate(bl['items']) if f'{i}.{j}' not in d]
+            nb.append(bl)
+        s['blocks'] = nb
 for v in G.values():
     v['secs'] = [s for s in v['secs'] if s['kind'] != 'req']
     for s in v['secs']:
