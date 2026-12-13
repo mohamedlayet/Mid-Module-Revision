@@ -55,6 +55,7 @@ const tile = (i, c, cls = '') => `<span class="tile ${cls}" style="--t:${TC[c] |
 // settings rows get icon tiles
 const SET_IC = [['الثيم', 'moon', 'indigo'], ['لون', 'palette', 'rose'], ['هدف', 'target', 'green'], ['ميعاد', 'cal', 'blue'], ['ترتيب', 'shuffle', 'orange'], ['بخمّن', 'star', 'gold'], ['الخط', 'text', 'violet'], ['انقل', 'sync', 'teal']];
 function polish(r) {
+  if (r.v === 'sum') sumDress();
   if (r.v === 'settings') $$('#app .set-row').forEach(row => {
     if ($('.tile', row)) return; const t = ($('h4', row) || {}).textContent || '', m = SET_IC.find(([k]) => t.includes(k));
     if (m) row.insertAdjacentHTML('afterbegin', tile(m[1], m[2], 'sm'));
@@ -77,3 +78,24 @@ function polish(r) {
     pos.map(([x, y, s, r], k) => `<span class="bart" style="left:${x}%;top:${y}%;width:${s}px;--r:${r}deg;animation-delay:${-k * 3}s">${art[k % art.length]}</span>`).join('');
   document.body.appendChild(d);
 })();
+
+/* 2026-12-13 summary dressing: topic cards, key-term chips, progress bar, soft reveal */
+function sumDress() {
+  $$('#app .reader .sb').forEach(sb => {
+    if (sb.dataset.dr) return; sb.dataset.dr = 1;
+    let card = null;
+    [...sb.childNodes].forEach(n => {
+      if (n.nodeType === 1 && n.tagName === 'H3') { card = document.createElement('div'); card.className = 'tcard'; sb.insertBefore(card, n); }
+      if (card) card.appendChild(n);
+    });
+    $$('li', sb).forEach(li => { const b = li.firstElementChild; if (b && b.tagName === 'B' && /:\s*$/.test(b.textContent) && b.textContent.length < 48) b.classList.add('kt'); });
+  });
+  if (!$('#rprog')) document.body.insertAdjacentHTML('beforeend', '<div id="rprog"><i></i></div>');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('#app .tcard').forEach(c => io.observe(c));
+}
+addEventListener('scroll', () => {
+  const b = $('#rprog'); if (!b) return;
+  const on = !!$('#app .reader'); b.style.opacity = on ? 1 : 0; if (!on) return;
+  const h = document.documentElement.scrollHeight - innerHeight; b.firstChild.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
+}, { passive: true });

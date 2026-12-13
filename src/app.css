@@ -1420,3 +1420,17 @@ body:has(.reader) .bgfx{opacity:.3}
 .reader .box,.reader .alert,.reader .quote{border-radius:14px;box-shadow:0 6px 20px -18px rgba(0,0,0,.45)!important}
 .reader .box .tg,.reader .alert .tg{display:inline-block;margin-bottom:6px;padding:3px 9px!important;border-radius:99px;background:color-mix(in srgb,var(--s) 12%,transparent)!important}
 .reader .alert .tg{background:color-mix(in srgb,#E0A800 16%,transparent)!important;color:color-mix(in srgb,#B88A00 80%,var(--ink))!important}
+
+/* ===== v5.3 topic cards ===== */
+.reader .tcard{margin:0 0 26px;padding:6px 22px 14px;border-radius:20px;background:color-mix(in srgb,var(--card) 92%,var(--s) 2%);border:1px solid var(--line);box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -32px rgba(0,0,0,.55);opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease,border-color .3s}
+.reader .tcard.in{opacity:1;transform:none}
+.reader .tcard:hover{border-color:color-mix(in srgb,var(--s) 30%,var(--line))}
+.reader .tcard h3{margin:0 -22px 16px!important;border-radius:20px 20px 0 0!important;border:0!important;border-bottom:1px solid color-mix(in srgb,var(--s) 16%,var(--line))!important;padding-top:16px!important;padding-bottom:16px!important}
+.reader .tcard h3:not(:first-child)::before{display:none}
+.reader .tcard h3::after{left:16px!important}
+.reader .tcard h3{padding-inline-start:58px!important}
+.reader .sb b.kt{display:inline-block;padding:1px 9px;margin-inline-end:4px;border-radius:8px;background:color-mix(in srgb,var(--s) 13%,transparent);color:color-mix(in srgb,var(--s) 55%,var(--ink));font-weight:700}
+#rprog{position:fixed;left:0;right:0;top:0;height:3px;z-index:999;pointer-events:none;transition:opacity .3s}
+#rprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--crimson),var(--violet));border-radius:0 3px 3px 0;box-shadow:0 0 10px var(--violet)}
+@media (max-width:640px){.reader .tcard{padding:4px 14px 10px}.reader .tcard h3{margin:0 -14px 14px!important}}
+@media (prefers-reduced-motion:reduce){.reader .tcard{opacity:1;transform:none;transition:none}}
