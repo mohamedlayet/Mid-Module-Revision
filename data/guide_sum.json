@@ -73,26 +73,6 @@
         "<b>Obligatory Parasite</b>",
         "Cannot exist or complete its lifecycle without a host.",
         "Lice, Plasmodium."
-       ],
-       [
-        "<b>Facultative Parasite</b>",
-        "Capable of living either as a parasite or free-living in the environment.",
-        "Naegleria, Strongyloides free-living generation."
-       ],
-       [
-        "<b>Specific Parasite</b>",
-        "Confined strictly to one specific host species.",
-        "Pediculus humanus (Lice)."
-       ],
-       [
-        "<b>Non-Specific Parasite</b>",
-        "Possesses a wide host range with no marked preference for a single host.",
-        "Toxoplasma gondii, Trichinella spiralis."
-       ],
-       [
-        "<b>Opportunistic Parasite</b>",
-        "Causes overt disease only in immunodeficient individuals; remains asymptomatic in immunocompetent hosts.",
-        "Cryptosporidium, Toxoplasma in HIV patients."
        ]
       ]
      },
@@ -188,11 +168,6 @@
        {
         "mk": "4.",
         "h": "<b>Sexual Contact</b>: Primarily Trichomonas vaginalis.",
-        "lv": 1
-       },
-       {
-        "mk": "5.",
-        "h": "<b>Vertical (Transplacental) Transmission</b>: Mother to fetus (e.g., Toxoplasma gondii).",
         "lv": 1
        },
        {
@@ -701,16 +676,6 @@
       "h": "Due to the extremely small size of Heterophyes eggs (30 × 15 µm), they can penetrate the intestinal mucosa, enter mucosal venules, and travel via the systemic circulation to distant organs."
      },
      {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "<b>Embolization</b>: Eggs settle in the <b>Heart </b>(causing myocarditis, heart failure) or <b>Brain &amp; Spinal Cord </b>(causing focal neurological deficits, cerebral hemorrhage, <b>hemiplegia</b>, or <b>paraplegia</b>)!",
-        "lv": 1
-       }
-      ]
-     },
-     {
       "t": "h3",
       "h": "F. Laboratory Diagnosis &amp; Treatment"
      },
@@ -801,11 +766,6 @@
     "blocks": [
      {
       "t": "alert",
-      "tag": "Clinical Case Scenario",
-      "h": "بيجيلك عيان فـ الكيس بيقولك: عيان بيحب اكل الفسيخ والسمك غير المطبوخ جيداً، عنده Mucous diarrhea بقالها فترة وماستجابتش للـ Flagyl ولا الانتيبيوتكس العادية، أو جاي بـ Paraplegia أو Hemiplegia ومفيش سبب واضح. فحصت الاستول لقيت Egg size 30x15 um فيها Operculum و Knob! التشخيص ايه؟ Heterophyes heterophyes!"
-     },
-     {
-      "t": "alert",
       "tag": "",
       "h": "سؤال الشفوي والام سي كيو الشهير: ايه الدودة الوحيدة اللي عندها 3 Suckers؟ هي الـ Heterophyes heterophyes عشان عندها Genital sucker (Gonotyl)!"
      },
@@ -866,11 +826,6 @@
        {
         "mk": "•",
         "h": "<b>Clinical Highlight</b>: Mucous diarrhea + <b>Intermittent Neurasthenia</b>.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Fatal Complication (خلي بالك جداً!)</b>: Egg embolization to brain/spinal cord → Hemiplegia/Paraplegia, or to heart → Myocarditis/Heart failure.",
         "lv": 0
        },
        {
@@ -975,12 +930,6 @@
         "<b>Man</b> (and rodents).",
         "Rats, mice (rarely man).",
         "Dogs, cats, occasionally man."
-       ],
-       [
-        "<b>Intermediate Host</b>",
-        "<b>NO IH REQUIRED</b> (Direct cycle)! (Accidental IH: Flea/beetle larvae).",
-        "<b>Rat flea larva</b> (Xenopsylla cheopis) or flour beetle.",
-        "<b>Dog flea larva</b> (Ctenocephalides canis), cat flea larva."
        ],
        [
         "<b>Adult Size</b>",
@@ -1251,22 +1200,12 @@
        },
        {
         "mk": "•",
-        "h": "IH: Rat flea larva (Xenopsylla).",
-        "lv": 1
-       },
-       {
-        "mk": "•",
         "h": "<b>Dipylidium caninum (Dog Tapeworm)</b>: Proglottid: <b>Pumpkin seed shape</b>, <b>Double genital pores</b>.",
         "lv": 0
        },
        {
         "mk": "•",
         "h": "Egg: Passed in <b>Egg Packets</b> (8–15 eggs in a packet).",
-        "lv": 1
-       },
-       {
-        "mk": "•",
-        "h": "IH: Dog/Cat flea larva (Ctenocephalides).",
         "lv": 1
        },
        {
@@ -1792,11 +1731,6 @@
         "mk": "•",
         "h": "<b>Crucial Boundary: </b>Pathology does<b> NOT</b> study treatment or drug dosages (خلي بالك جداً، احنا في الباثولوجي مالناش دعوة بالعلاج!).",
         "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Etiology vs. Pathogenesis Example:</b> In Helicobacter pylori infection, the Etiology is the bacterium H. pylori. The Pathogenesis comprises the sequence of events (cytotoxin release, mucosal barrier disruption, chronic immune activation) leading to acute/chronic gastritis, peptic ulceration, or gastric carcinoma.",
-        "lv": 0
        }
       ]
      },
@@ -1916,11 +1850,6 @@
        },
        {
         "mk": "•",
-        "h": "<b>Immunological:</b> Antigen-antibody complexes (Type I-III hypersensitivity), cell-mediated immune responses (Type IV hypersensitivity).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
         "h": "<b>Nomenclature (Medical Suffix -itis):</b>",
         "lv": 0
        },
@@ -1934,11 +1863,6 @@
      {
       "t": "p",
       "h": ""
-     },
-     {
-      "t": "alert",
-      "tag": "",
-      "h": "During an oral exam, a student incorrectly said \"lungitis\" for lung inflammation! Lung inflammation is correctly named <b>Pneumonia</b> (alveolar parenchymal inflammation), <b>Bronchitis </b>(bronchial airways), or <b>Bronchiolitis</b>. There is no medical term called \"lungitis\"!"
      },
      {
       "t": "h3",
@@ -2121,21 +2045,6 @@
        {
         "mk": "2.",
         "h": "<b>Rolling &amp; Adhesion (دحرجة والتصاق):</b>",
-        "lv": 0
-       },
-       {
-        "mk": "3.",
-        "h": "Rolling: Leukocytes roll loosely on endothelium. Mediated by <b>Selectins</b> (E-selectin, P-selectin on endothelium; L-selectin on leukocytes).",
-        "lv": 0
-       },
-       {
-        "mk": "4.",
-        "h": "Firm Adhesion: Leukocytes adhere firmly to endothelium. Mediated by <b>Integrins </b>(LFA-1, Mac-1, VLA-4 on leukocytes) binding to endothelial adhesion molecules (<b>ICAM-1</b>, <b>VCAM-1</b>).",
-        "lv": 0
-       },
-       {
-        "mk": "5.",
-        "h": "<b>Transmigration / Diapedesis / Emigration (الهجرة):</b> Leukocytes squeeze through intercellular endothelial junctions into extravascular tissue, crossing the basement membrane by releasing collagenases. Mediated by <b>PECAM-1 (CD31)</b>.",
         "lv": 0
        }
       ]
@@ -2373,10 +2282,6 @@
       ]
      },
      {
-      "t": "alert",
-      "h": "<b>Doctor Exam Alert (Lungitis Warning):</b> مفيش حاجة اسمها \"lungitis\"! التهاب الرئة اسمه Pneumonia أو Bronchitis."
-     },
-     {
       "t": "list",
       "items": [
        {
@@ -2440,20 +2345,6 @@
        {
         "mk": "•",
         "h": "<b>Cellulitis (Streptococci): </b>Produces <b>Hyaluronidase &amp; Fibrinolysin</b> → Breaks tissue barriers → Diffuse, thin, spreading exudate.",
-        "lv": 0
-       }
-      ]
-     },
-     {
-      "t": "h3",
-      "h": "Chronological MCQ Order (Leukocyte Journey)"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "1.",
-        "h": "Margination → 2. Rolling (Selectins) &amp; Adhesion (Integrins: ICAM-1/VCAM-1) → 3. Transmigration (PECAM-1 / CD31) → 4. Chemotaxis (C5a, LTB4, IL-8) → 5. Phagocytosis (Amoeba-like).",
         "lv": 0
        }
       ]
@@ -2523,11 +2414,6 @@
        {
         "mk": "6.",
         "h": "<b>Physical Agents:</b> Trauma, extreme heat/cold, radiation, electrical shock.",
-        "lv": 0
-       },
-       {
-        "mk": "7.",
-        "h": "<b>Chemical Agents &amp; Drugs:</b> Poisons (cyanide, arsenic), strong acids/alkalis, environmental pollutants, therapeutic drugs.",
         "lv": 0
        },
        {
@@ -2649,11 +2535,6 @@
         "lv": 0
        },
        {
-        "mk": "4.",
-        "h": "<b>Decreased Apoprotein Synthesis:</b> Carbon tetrachloride (CCl4) poisoning and severe protein malnutrition (<b>Kwashiorkor</b>) inhibit apoprotein synthesis, blocking triglyceride export.",
-        "lv": 0
-       },
-       {
         "mk": "5.",
         "h": "Chronic Alcohol Abuse: Combines increased FFA mobilization, decreased oxidation, and direct hepatotoxicity.",
         "lv": 0
@@ -2712,11 +2593,6 @@
        {
         "mk": "•",
         "h": "<b>Diffuse Fatty Myocardium: </b>Caused by severe bacterial toxemia (e.g., <b>Diphtheria toxin</b>). Entire myocardium shows uniform yellow discoloration and softening.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Patchy Fatty Myocardium:</b> Caused by moderate, prolonged systemic hypoxia (e.g., severe chronic anemia). Alternating yellow bands of fatty myocardium and dark red bands of normal myocardium create the classic <b>Tigered Effect (Tiger-Striped Heart)</b>! (دي من أهم أسئلة المقارنة والـ MCQs!).",
         "lv": 0
        }
       ]
@@ -2905,20 +2781,6 @@
      },
      {
       "t": "h4",
-      "h": "5. Fibrinoid Necrosis"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "Immune-mediated vascular damage. Antigen-antibody complexes deposited in arterial walls combine with leaked plasma fibrin, producing a bright pink, amorphous, structureless material in vessel walls (e.g., Polyarteritis Nodosa, Malignant Hypertension).",
-        "lv": 0
-       }
-      ]
-     },
-     {
-      "t": "h4",
       "h": "6. Gangrenous Necrosis"
      },
      {
@@ -3060,11 +2922,6 @@
         "<b>Inflammatory Response</b>",
         "<b>Always present</b>",
         "<b>NO Inflammatory Reaction</b>"
-       ],
-       [
-        "<b>Mechanism</b>",
-        "Enzymatic digestion &amp; protein denaturation",
-        "Gene activation &amp; caspase cascade"
        ]
       ]
      }
@@ -3077,16 +2934,6 @@
      {
       "t": "x",
       "h": "<b>Excluded / Skipped Topics:</b>"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "Complex molecular biochemical caspase cascades (extrinsic vs intrinsic pathways) were covered conceptually without requiring memorization of individual caspase subunit numbers.",
-        "lv": 0
-       }
-      ]
      },
      {
       "t": "must",
@@ -3103,11 +2950,6 @@
        {
         "mk": "•",
         "h": "<b>MUST MEMORIZE: </b>Organ exceptions: Coagulative necrosis affects ALL solid organs <b>EXCEPT CNS/Brain</b> (which undergoes Liquefactive necrosis).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>MUST MEMORIZE: </b>Heart fatty change patterns: <b>Diphtheria toxin = Diffuse </b>vs. <b>Anemia = Patchy / Tigered Effect</b>.",
         "lv": 0
        },
        {
@@ -3161,22 +3003,12 @@
        },
        {
         "mk": "•",
-        "h": "<b>Fatty Liver Mechanisms:</b> CCl4 &amp; Kwashiorkor → Decreased apoproteins.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
         "h": "<b>Heart Fatty Change (Exam Alert!):</b>",
         "lv": 0
        },
        {
         "mk": "•",
         "h": "<b>Diphtheria Toxin:</b> Diffuse yellow myocardium.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Anemia (Hypoxia): </b>Patchy yellow/red bands → <b>Tigered Effect (Tiger-Striped Heart)</b>.",
         "lv": 0
        }
       ]
@@ -3207,11 +3039,6 @@
         "mk": "•",
         "h": "<b>Fat Necrosis: </b>Acute Pancreatitis (Lipase → Free Fatty Acids + Ca²⁺ → <b>Saponification</b> / Chalky white).",
         "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Fibrinoid:</b> Immune vessel damage (Polyarteritis nodosa).",
-        "lv": 0
        }
       ]
      },
@@ -3239,7 +3066,7 @@
   ]
  },
  "path-3": {
-  "title": "Tissue Response, Repair, Wound Healing & Granulomatous Inflammation",
+  "title": "Tissue Response, Repair & Wound Healing",
   "secs": [
    {
     "name": "Study guide",
@@ -3328,16 +3155,6 @@
      {
       "t": "list",
       "items": [
-       {
-        "mk": "•",
-        "h": "<b>Definition:</b> Quiescent cells that normally express low baseline proliferation, but retain the capacity to undergo rapid division in response to stimuli or injury.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Cell Cycle Status:</b> Resting in G0 phase; stimulated into G1 by growth factors.",
-        "lv": 0
-       },
        {
         "mk": "•",
         "h": "<b>Examples:</b>",
@@ -3434,11 +3251,6 @@
         "mk": "•",
         "h": "Mild Injury: Hepatocyte proliferation with intact reticulin framework restores normal lobular architecture.",
         "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Partial Hepatectomy: Resection of up to 60% of liver triggers <b>Compensatory Hyperplasia</b> driven by cytokines (TNF, IL-6) and growth factors (HGF, TGF-alpha). Oval cells (hepatic stem cells) proliferate when hepatocyte proliferation is blocked.",
-        "lv": 0
        }
       ]
      },
@@ -3455,7 +3267,7 @@
       "parts": [
        "Injury",
        "1. Angiogenesis (VEGF)",
-       "2. Fibrogenesis (TGF- β, Collagen III)",
+       "2. Fibrogenesis (Collagen III)",
        "3. Remodeling (MMPs, Collagen I, Myofibroblasts)"
       ]
      },
@@ -3483,16 +3295,6 @@
         "lv": 0
        },
        {
-        "mk": "5.",
-        "h": "Migration and proliferation of fibroblasts at injury site driven by <b>PDGF</b>, <b>FGF-2</b>, and <b>TGF-beta</b>.",
-        "lv": 0
-       },
-       {
-        "mk": "6.",
-        "h": "<b>TGF-beta (Transforming Growth Factor-beta):</b> The single most important fibrogenic cytokine. Stimulates fibroblast migration, collagen synthesis, and suppresses matrix degradation.",
-        "lv": 0
-       },
-       {
         "mk": "7.",
         "h": "Fibroblasts deposit proteoglycans and <b>Type III Collagen</b> (thin, flexible, immature fibers).",
         "lv": 0
@@ -3510,11 +3312,6 @@
        {
         "mk": "10.",
         "h": "Differentiated <b>Myofibroblasts</b> (expressing alpha-smooth muscle actin) contract the wound.",
-        "lv": 0
-       },
-       {
-        "mk": "11.",
-        "h": "Matrix Metalloproteinases (MMPs e.g. collagenases) degrade excess matrix, regulated by TIMPs.",
         "lv": 0
        }
       ]
@@ -3565,16 +3362,6 @@
         "Bleeds easily with minor trauma",
         "Does not bleed"
        ]
-      ]
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "<b>Doctor’s Question Alert: </b>The <b>Macrophage</b> is the \"Maestro Cell\" of granulation tissue and repair—it phagocytoses debris and secretes crucial cytokines (TGF-beta, PDGF, VEGF).",
-        "lv": 0
-       }
       ]
      },
      {
@@ -3693,17 +3480,7 @@
        },
        {
         "mk": "•",
-        "h": "Nutritional Deficiencies: <b>Vitamin C deficiency (Scurvy) </b>impairs proline/lysine hydroxylation, blocking collagen cross-linking; <b>Zinc deficiency </b>inhibits MMP enzymes; <b>Protein malnutrition</b> suppresses cell proliferation.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
         "h": "Metabolic Diseases: <b>Diabetes Mellitus</b> (microvascular disease, impaired neutrophil function, delayed collagen synthesis).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Hormonal &amp; Pharmacologic: <b>Corticosteroids</b> (inhibit TGF-beta, suppress inflammation and fibroplasia).",
         "lv": 0
        }
       ]
@@ -3766,60 +3543,6 @@
         "lv": 0
        }
       ]
-     },
-     {
-      "t": "h3",
-      "h": "Chronic Granulomatous Inflammation"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "<b>Granuloma Definition: </b>A specific pattern of chronic inflammation characterized by focal microscopic aggregates of <b>modified macrophages called Epithelioid Cells</b>, surrounded by a collar of lymphocytes, plasma cells, fibroblasts, and Giant Cells.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Epithelioid Cells:</b> Activated macrophages stimulated by IFN-gamma; pale pink cytoplasm, indistinct cell borders, slipper-shaped elongated nucleus, specialized for cytokine secretion.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Giant Cells (Fusion of Epithelioid Cells):</b>",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Langhans Giant Cell: </b>Nuclei arranged in a horseshoe/arch pattern at periphery (characteristic of <b>Tuberculosis</b>).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Foreign Body Giant Cell:</b> Nuclei scattered randomly throughout cytoplasm (characteristic of foreign materials e.g., sutures, talc).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Etiology of Granulomas:</b>",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Infective Bacterial: <b>Tuberculosis</b> (Mycobacterium tuberculosis → Caseating Granuloma), Leprosy (Mycobacterium leprae).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Infective Parasitic/Fungal: Schistosomiasis (Bilharzia egg granuloma), Histoplasmosis.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Non-Infective / Foreign Body: Surgical sutures, Silicosis, Berylliosis. Unknown Origin: <b>Sarcoidosis</b> (Non-caseating granulomas), Crohn's disease.",
-        "lv": 0
-       }
-      ]
      }
     ]
    },
@@ -3830,16 +3553,6 @@
      {
       "t": "x",
       "h": "<b>Excluded / Skipped Topics:</b>"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "Detailed gene sequencing of matrix metalloproteinases (MMPs) was omitted.",
-        "lv": 0
-       }
-      ]
      },
      {
       "t": "must",
@@ -3867,11 +3580,6 @@
         "mk": "•",
         "h": "<b>Diagrams &amp; Identification Requirements:</b>",
         "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "Microscopic identification of Granulation Tissue (capillaries + fibroblasts + macrophages), Langhans Giant Cells, Foreign Body Giant Cells, and Keloids.",
-        "lv": 0
        }
       ]
      }
@@ -3895,11 +3603,6 @@
        },
        {
         "mk": "•",
-        "h": "<b>Stable (G0 → Divide on demand):</b> Liver (Hepatocytes), Kidney tubules, Fibroblasts, Endothelium.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
         "h": "<b>Permanent (No Division → SCAR ONLY):</b> Neurons (Brain), Cardiac Myocytes (Heart), Skeletal Muscle.",
         "lv": 0
        }
@@ -3912,11 +3615,6 @@
      {
       "t": "list",
       "items": [
-       {
-        "mk": "•",
-        "h": "<b>Granulation Tissue:</b> Moist red, highly vascular (thin capillaries), plump fibroblasts, Type III Collagen, Macrophage = Maestro!",
-        "lv": 0
-       },
        {
         "mk": "•",
         "h": "<b>Mature Scar:</b> Gray-white, avascular, resting fibrocytes, dense Type I Collagen.",
@@ -3973,30 +3671,6 @@
        {
         "mk": "•",
         "h": "<b>Sinus: </b>Blind-ended tract. <b>Fistula:</b> Patent tract connecting 2 hollow organs or organ to skin.",
-        "lv": 0
-       }
-      ]
-     },
-     {
-      "t": "h3",
-      "h": "Granuloma Highlights"
-     },
-     {
-      "t": "list",
-      "items": [
-       {
-        "mk": "•",
-        "h": "<b>Epithelioid Cells:</b> Modified macrophages (IFN-gamma stimulated, slipper nucleus).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Langhans Giant Cell:</b> Horseshoe peripheral nuclei (TB).",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Foreign Body Giant Cell:</b> Scattered random nuclei.",
         "lv": 0
        }
       ]
@@ -4225,16 +3899,6 @@
        {
         "mk": "•",
         "h": "<b>Clinical Presentation:</b> Unlike mild dysplasia (found incidentally on biopsy), Carcinoma in Situ can form gross visible mucosal lesions:",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Leukoplakia:</b> Thickened, white mucosal patches on oral mucosa, tongue, or vocal cords.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Erythroplakia:</b> Red, velvety, eroded mucosal patches (higher malignant transformation rate).",
         "lv": 0
        },
        {
@@ -4476,11 +4140,6 @@
        {
         "mk": "•",
         "h": "<b>Dysplasia: </b>Reversible if irritant removed! <b>Basement membrane is INTACT!</b> No invasion or metastasis.",
-        "lv": 0
-       },
-       {
-        "mk": "•",
-        "h": "<b>Carcinoma in Situ (CIS): </b>Full-thickness atypia (CIN 3), <b>Basement membrane STILL INTACT!</b> Grossly forms Leukoplakia (white patch) or Erythroplakia (red patch).",
         "lv": 0
        },
        {
