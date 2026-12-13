@@ -92,6 +92,16 @@
   "para-nema-19": {
    "a": "B",
    "x": "Intestinal complications = obstruction, intussusception, volvulus. Biliary colic / bile-duct perforation are ectopic (wanderlust) complications."
+  },
+  "para-nema-6": {
+   "x": "Nematodes have a complete gut: the mouth is surrounded by lips, teeth/plates and sensory papillae, and it ends in an anus. Blind caeca and an oral sucker belong to trematodes, and the oesophagus shape differs between species (club-shaped, bulb-shaped, etc.)."
+  },
+  "para-nema-16": {
+   "x": "Migrating Ascaris larvae pass through the lungs, so they can be found in the sputum or gastric juice (swallowed sputum). X-ray only shows the lung shadows, not the larvae themselves.",
+   "ai": 0
+  },
+  "para-4-g3": {
+   "q": "During a routine stool survey in a rural primary school, microscopy identifies an elongated, narrow egg measuring about 90 × 45 µm with a thin shell, an irregular mammillated coat, and internal contents consisting entirely of disorganized refractile granules without an ovum. This structure represents a:"
   }
  }
 }

@@ -232,5 +232,627 @@
    }
   ],
   "a": "D"
+ },
+ {
+  "id": "path-apex-4",
+  "lec": "path-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "A 22-year-old man develops a raised scar after a burn. The scar is thick and within the boundaries of the original wound. What is the diagnosis?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Hypertrophic scar"
+   },
+   {
+    "l": "B",
+    "t": "Sinus"
+   },
+   {
+    "l": "C",
+    "t": "Excess granulation tissue"
+   },
+   {
+    "l": "D",
+    "t": "Contracture"
+   },
+   {
+    "l": "E",
+    "t": "Keloid"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "path-apex-10",
+  "lec": "path-1",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Compared with the granuloma of sarcoidosis, the granuloma of tuberculosis is characterized by:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Presence of epithelioid cells (modified macrophages)"
+   },
+   {
+    "l": "B",
+    "t": "An unknown etiology"
+   },
+   {
+    "l": "C",
+    "t": "Central caseous necrosis (caseating granuloma)"
+   },
+   {
+    "l": "D",
+    "t": "Presence of lymphocytes and plasma cells"
+   },
+   {
+    "l": "E",
+    "t": "Presence of giant cells and fibroblasts"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "id": "path-apex-55",
+  "lec": "path-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Excessive action of myofibroblasts during healing leads to which complication?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Dehiscence"
+   },
+   {
+    "l": "B",
+    "t": "Ulceration"
+   },
+   {
+    "l": "C",
+    "t": "Contracture"
+   },
+   {
+    "l": "D",
+    "t": "Hypertrophic scar"
+   },
+   {
+    "l": "E",
+    "t": "Keloid"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "id": "path-apex-128",
+  "lec": "path-2",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "In a necrotic area, one cell shows a small dense nucleus, another shows nuclear fragments scattered in the cytoplasm, and a third has lost its nucleus completely. These changes are respectively:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Pyknosis, karyolysis, karyorrhexis"
+   },
+   {
+    "l": "B",
+    "t": "Karyolysis, karyorrhexis, pyknosis"
+   },
+   {
+    "l": "C",
+    "t": "Karyorrhexis, karyolysis, pyknosis"
+   },
+   {
+    "l": "D",
+    "t": "Karyolysis, pyknosis, karyorrhexis"
+   },
+   {
+    "l": "E",
+    "t": "Pyknosis, karyorrhexis, karyolysis"
+   }
+  ],
+  "a": "E"
+ },
+ {
+  "id": "path-apex-61",
+  "lec": "path-1",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Which feature favours cellulitis over abscess?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Rapid onset (48 hours) with thick pus"
+   },
+   {
+    "l": "B",
+    "t": "A localized tender mass with an opaque yellow center"
+   },
+   {
+    "l": "C",
+    "t": "Localized mass with thick yellow pus caused by Staphylococcus aureus"
+   },
+   {
+    "l": "D",
+    "t": "Diffuse spread with slow onset and thin sanguineous pus caused by haemolytic streptococci"
+   },
+   {
+    "l": "E",
+    "t": "Coagulase as the main enzyme"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "path-apex-71",
+  "lec": "path-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "An old cerebral hemorrhage has healed. The healed area consists of:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Persistent granulation tissue"
+   },
+   {
+    "l": "B",
+    "t": "Regenerated neurons"
+   },
+   {
+    "l": "C",
+    "t": "A glial scar (gliosis)"
+   },
+   {
+    "l": "D",
+    "t": "A collagenous scar"
+   },
+   {
+    "l": "E",
+    "t": "A hypertrophic scar"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "id": "path-apex-105",
+  "lec": "path-1",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Fluid A is turbid and viscous with protein 4 g/dl, S.G. 1.025 and numerous neutrophils. Fluid B is clear and liquid with protein 1.5 g/dl, S.G. 1.012 and scanty cells. Which statement is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "A is a transudate with increased capillary permeability; B is an exudate with normal capillary permeability"
+   },
+   {
+    "l": "B",
+    "t": "A is a transudate with normal capillary permeability; B is an exudate with increased capillary permeability"
+   },
+   {
+    "l": "C",
+    "t": "Both are exudates"
+   },
+   {
+    "l": "D",
+    "t": "A is an exudate with increased capillary permeability; B is a transudate with normal capillary permeability"
+   },
+   {
+    "l": "E",
+    "t": "Both are transudates"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "path-apex-164",
+  "lec": "path-2",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Cloudy swelling in the renal tubules, the cardiac muscle and the liver manifests respectively as:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Proteinuria; no significant functional changes; dilatation and decreased efficiency"
+   },
+   {
+    "l": "B",
+    "t": "No significant functional changes; proteinuria; dilatation and decreased efficiency"
+   },
+   {
+    "l": "C",
+    "t": "Dilatation and decreased efficiency; no significant functional changes; proteinuria"
+   },
+   {
+    "l": "D",
+    "t": "Proteinuria; dilatation and decreased efficiency; no significant functional changes"
+   },
+   {
+    "l": "E",
+    "t": "Dilatation and decreased efficiency; proteinuria; no significant functional changes"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "id": "micro-apex-11",
+  "lec": "micro-1",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Penicillin is ineffective against Mycoplasma because Mycoplasma:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Has 80S ribosomes"
+   },
+   {
+    "l": "B",
+    "t": "Naturally lacks a cell wall (peptidoglycan)"
+   },
+   {
+    "l": "C",
+    "t": "Has an outer membrane only"
+   },
+   {
+    "l": "D",
+    "t": "Has teichoic acid"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "micro-apex-47",
+  "lec": "micro-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Gram-positive bacteria do not cause endotoxic shock because they:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Lack LPS (Lipid A) in their cell wall"
+   },
+   {
+    "l": "B",
+    "t": "Have no peptidoglycan"
+   },
+   {
+    "l": "C",
+    "t": "Have no ribosomes"
+   },
+   {
+    "l": "D",
+    "t": "Are always killed by phagocytes"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "micro-apex-60",
+  "lec": "micro-2",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Drug resistance spreads rapidly among bacteria because resistance genes are:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Carried on the bacterial chromosome only"
+   },
+   {
+    "l": "B",
+    "t": "Carried on R-factor plasmids that can be transferred horizontally, especially by conjugation"
+   },
+   {
+    "l": "C",
+    "t": "Carried on ribosomes"
+   },
+   {
+    "l": "D",
+    "t": "Carried on the capsule"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "micro-apex-69",
+  "lec": "micro-1",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Bacterial spores are found mostly in:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Viruses"
+   },
+   {
+    "l": "B",
+    "t": "Gram-positive bacteria"
+   },
+   {
+    "l": "C",
+    "t": "Human cells"
+   },
+   {
+    "l": "D",
+    "t": "Gram-negative bacteria"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "micro-apex-85",
+  "lec": "micro-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The cell wall is the best target for antibiotics because it:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Is unique to bacteria and absent in humans (selective toxicity)"
+   },
+   {
+    "l": "B",
+    "t": "Is the site of protein synthesis"
+   },
+   {
+    "l": "C",
+    "t": "Contains DNA"
+   },
+   {
+    "l": "D",
+    "t": "Is present in human cells"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "micro-apex-89",
+  "lec": "micro-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Protein A of Staph. aureus prevents antibody-enhanced phagocytosis by binding to the:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Lipid A"
+   },
+   {
+    "l": "B",
+    "t": "Fc portion of IgG (indirect anti-phagocytic effect)"
+   },
+   {
+    "l": "C",
+    "t": "Antigen-binding site of IgG (direct effect)"
+   },
+   {
+    "l": "D",
+    "t": "Capsule of macrophages"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "micro-apex-96",
+  "lec": "micro-2",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "A phage mutant with defective tail fibers is harmless because it cannot:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Store its DNA"
+   },
+   {
+    "l": "B",
+    "t": "Attach to the receptor on the bacterial cell wall"
+   },
+   {
+    "l": "C",
+    "t": "Synthesize proteins"
+   },
+   {
+    "l": "D",
+    "t": "Form a capsid"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "micro-apex-97",
+  "lec": "micro-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Methylation of the drug's binding site prevents the antibiotic from binding. This mechanism is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Target site modification"
+   },
+   {
+    "l": "B",
+    "t": "Decreased permeability"
+   },
+   {
+    "l": "C",
+    "t": "Efflux pump"
+   },
+   {
+    "l": "D",
+    "t": "Enzyme inactivation"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "para-apex-33",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "An early blood finding in Ascaris infection is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Thrombocytosis"
+   },
+   {
+    "l": "B",
+    "t": "Eosinophilia"
+   },
+   {
+    "l": "C",
+    "t": "Megaloblastic anemia"
+   },
+   {
+    "l": "D",
+    "t": "Neutropenia"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-61",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The oesophagus of Ascaris is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Absent"
+   },
+   {
+    "l": "B",
+    "t": "Club-shaped"
+   },
+   {
+    "l": "C",
+    "t": "Bulb-shaped (as in Enterobius)"
+   },
+   {
+    "l": "D",
+    "t": "Leaf-shaped"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-79",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "Where does the embryonation (maturation) of Ascaris eggs occur?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Small intestine"
+   },
+   {
+    "l": "B",
+    "t": "Soil"
+   },
+   {
+    "l": "C",
+    "t": "Lumen of the small intestine"
+   },
+   {
+    "l": "D",
+    "t": "Fresh feces inside the intestine"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "id": "para-apex-84",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The content of the embryonated egg of Ascaris is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Oncosphere"
+   },
+   {
+    "l": "B",
+    "t": "Hexacanth embryo"
+   },
+   {
+    "l": "C",
+    "t": "Second stage rhabditiform larva"
+   },
+   {
+    "l": "D",
+    "t": "Unsegmented ovum"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "id": "para-apex-92",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The posterior end of the male Ascaris is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Curved ventrally and carries two copulatory spicules"
+   },
+   {
+    "l": "B",
+    "t": "Straight and conical"
+   },
+   {
+    "l": "C",
+    "t": "Provided with a sucker"
+   },
+   {
+    "l": "D",
+    "t": "Bifid with hooks"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "para-apex-117",
+  "lec": "para-4",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The habitat of the adult Ascaris lumbricoides is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "The small intestine"
+   },
+   {
+    "l": "B",
+    "t": "The large intestine"
+   },
+   {
+    "l": "C",
+    "t": "The lungs"
+   },
+   {
+    "l": "D",
+    "t": "The liver"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "id": "para-apex-151",
+  "lec": "para-3",
+  "src": "bank",
+  "tag": "Weekly Qs",
+  "q": "The cysticercoid larva of D. caninum has a tail:",
+  "o": [
+   {
+    "l": "A",
+    "t": "True"
+   },
+   {
+    "l": "B",
+    "t": "False"
+   }
+  ],
+  "a": "B"
  }
 ]

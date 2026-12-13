@@ -1355,3 +1355,30 @@ body.same .hcard{animation:none}
 @media (prefers-reduced-motion:reduce){.bb,.bart{animation:none}}
 @media print{.bgfx{display:none}}
 .bb{opacity:.85}:root[data-theme="dark"] .bb{opacity:.55}.bb.b2{background:rgba(124,92,255,.2)}.bb.b3{background:rgba(40,170,150,.15)}.bart{opacity:.13}:root[data-theme="dark"] .bart{opacity:.14}.bgrid{opacity:.9}
+
+/* ===== v5.0 calm reader (2026-12-13): quieter, more comfortable summaries ===== */
+.reader article{max-width:760px}
+.reader .sb{color:color-mix(in srgb,var(--ink) 82%,var(--muted));font-size:calc(15.5px*var(--fs));line-height:1.85}
+.reader .sb b{color:var(--ink);font-weight:600}
+.reader .rsec{margin-bottom:46px}
+.reader .rsec-h,.reader .rsec[class*="kind-"] .rsec-h{background:color-mix(in srgb,var(--s) 8%,var(--card));color:var(--ink);border:1px solid color-mix(in srgb,var(--s) 16%,var(--line));padding:16px 20px;border-radius:16px;box-shadow:none}
+.reader .rsec-h::before,.reader .rsec-h::after{display:none}
+.reader .rsec-h .n{font-size:30px;opacity:.5;color:var(--s)}
+.reader .rsec-h h2{font:700 20px/1.2 var(--f-en);font-style:normal}
+.reader .rsec-h .ar{font-size:13px;font-weight:600;color:var(--muted);opacity:1}
+.reader .rsec-h .done{background:var(--card);border:1px solid var(--line);color:var(--muted)}
+.reader .rsec-h .done.on{background:var(--s);color:#fff;border-color:transparent}
+.reader .sb h3{font:650 calc(19px*var(--fs))/1.35 var(--f-en);font-style:normal;margin:38px 0 12px;padding-inline-start:12px;border-inline-start:3px solid color-mix(in srgb,var(--s) 55%,transparent)}
+.reader .sb h4{font-size:calc(15px*var(--fs));color:color-mix(in srgb,var(--ink) 85%,var(--muted));margin:24px 0 8px}
+.reader .sb ul li{margin-bottom:9px}
+.reader .sb ul li::before{width:5px;height:5px;background:color-mix(in srgb,var(--s) 55%,var(--muted));opacity:.8}
+.reader .sb ul li.num>.nm{background:transparent;border:1px solid var(--line-2);color:var(--muted)}
+.reader .box,.reader .alert,.reader .quote,.reader .dia,.reader .tw{background:var(--card)!important;border:1px solid var(--line)!important;box-shadow:none!important;border-radius:14px}
+.reader .box,.reader .alert,.reader .quote{border-inline-start:3px solid color-mix(in srgb,var(--s) 50%,var(--line))!important}
+.reader .box.must{border-inline-start-color:color-mix(in srgb,var(--crimson) 60%,var(--line))!important}
+.reader .box.trick{border-inline-start-color:color-mix(in srgb,var(--violet) 60%,var(--line))!important}
+.reader .box .tg,.reader .alert .tg{background:transparent!important;color:var(--muted)!important;padding:0;font-size:11px;letter-spacing:.6px}
+.reader .tw th{background:color-mix(in srgb,var(--ink) 4%,var(--card));color:var(--muted);text-transform:none;letter-spacing:.2px;font-size:12.5px}
+.reader .tw td{border-color:var(--line)}
+.reader .pill{opacity:.8}
+body:has(.reader) .bgfx{opacity:.3}

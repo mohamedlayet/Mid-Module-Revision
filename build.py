@@ -76,6 +76,26 @@ G = json.load(open(os.path.join(SCR, 'guide_sum.json'), encoding='utf-8'))
 G.update(json.load(open(os.path.join(SCR, 'micro_sum.json'), encoding='utf-8')))
 P = json.load(open(os.path.join(SCR, 'phar_sum.json'), encoding='utf-8'))
 AR = {'guide': 'الشرح', 'req': 'المطلوب في الامتحان', 'alerts': 'تنبيهات الدكتور', 'sheet': 'مراجعة سريعة'}
+# 2026-12-13 trim (all but pharma): drop the meta "exam requirements" section and cut long
+# explanation bullets / paragraphs down to their core sentence(s)
+_SPL = re.compile(r'(?<!e\.g)(?<!i\.e)(?<!vs)(?<!\bDr)(?<=[.!?])\s+(?=[A-Z<(])')
+def _short(h, lim=170):
+    if len(re.sub('<[^>]+>', '', h)) <= lim: return h
+    out = ''
+    for s in _SPL.split(h):
+        out = (out + ' ' + s).strip()
+        if len(re.sub('<[^>]+>', '', out)) >= lim * 0.6: break
+    out += '</b>' * max(0, out.count('<b>') - out.count('</b>'))
+    out += '</i>' * max(0, out.count('<i>') - out.count('</i>'))
+    return out
+for v in G.values():
+    v['secs'] = [s for s in v['secs'] if s['kind'] != 'req']
+    for s in v['secs']:
+        if s['kind'] != 'guide': continue
+        for bl in s['blocks']:
+            if bl['t'] == 'p': bl['h'] = _short(bl['h'])
+            elif bl['t'] == 'list':
+                for it in bl['items']: it['h'] = _short(it['h'])
 sums = []
 for k, v in G.items():
     s, n = k.split('-')
