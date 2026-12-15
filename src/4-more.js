@@ -99,14 +99,16 @@ function vMore() {
     ${it('#/mistakes', 'mist', 'red', 'غلطاتي', `${nq(mistakes().length)}`)}${it('#/saved', 'bookmark', 'gold', 'المحفوظة', `${Object.keys(S.flag).length} محفوظ`)}
     ${it('#/dash', 'dash', 'blue', 'الداشبورد', 'دقتك وأيام مذاكرتك')}${it('#/cards', 'cards', 'violet', 'الكروت', 'راجع بسرعة')}
     ${it('#/duel', 'duel', 'orange', 'تحدّى صاحبك', 'تحلّوا نفس الأسئلة مع بعض')}${it('#/settings', 'gear', 'slate', 'الإعدادات', 'الثيم، اللون، الهدف، ميعاد الامتحان')}
-    ${it('#/break', 'leaf', 'green', 'استراحة استغفار', `${S.istg.trees} شجرة في حديقتك · ${S.istg.total} استغفار`)}${it('#', 'timer', 'teal', 'تايمر مذاكرة', '25 دقيقة تركيز', 'm-pomo')}
+    ${it('#', 'cloud', 'indigo', 'زامن أجهزتك', SY.on ? 'شغّالة' : 'كمّل من أي جهاز', 'm-sync')}${it('#/break', 'leaf', 'green', 'استراحة استغفار', `${S.istg.trees} شجرة في حديقتك · ${S.istg.total} استغفار`)}${it('#', 'timer', 'teal', 'تايمر مذاكرة', '25 دقيقة تركيز', 'm-pomo')}
   </div>`);
+  $('#m-sync').onclick = e => { e.preventDefault(); syncUI(); };
   $('#m-pomo').onclick = e => { e.preventDefault(); pomo(); };
 }
 function vSettings() {
   const t = S.set.theme;
   const el = view(`<div class="ph"><div><span class="eyebrow">Settings</span><h1>الإعدادات</h1></div></div>
   <div class="card" style="max-width:760px">
+    <div class="set-row"><div style="flex:1"><h4>زامن أجهزتك</h4><p>${SY.on ? 'شغّالة. تقدّمك بيتجمع من كل أجهزتك.' : 'كود واحد يجمع تقدّمك على كل أجهزتك'}</p></div><button class="btn sm ${SY.on ? '' : 'pri'}" id="st-sy">${SY.on ? 'شوف الكود' : 'شغّلها'}</button></div>
     <div class="set-row"><div style="flex:1"><h4>الثيم</h4><p>فاتح، غامق، أو زي الجهاز</p></div><div class="seg" id="st-th"><button data-v="light" class="${t === 'light' ? 'on' : ''}">الفاتح</button><button data-v="dark" class="${t === 'dark' ? 'on' : ''}">الغامق</button><button data-v="auto" class="${t === 'auto' ? 'on' : ''}">تلقائي</button></div></div>
     <div class="set-row"><div style="flex:1"><h4>لون الموقع</h4><p>اختار اللون اللي يريّح عينك</p></div><div class="swatches" id="st-ac">${ACCENTS.map(([v, c, l]) => `<button data-v="${v}" title="${l}" aria-label="${l}" style="--sw:${c}" class="${(S.set.accent || 'crimson') === v ? 'on' : ''}"></button>`).join('')}</div></div>
     <div class="set-row"><div style="flex:1"><h4>هدفك اليومي</h4><p>عدد الأسئلة اللي عايز تحلها كل يوم</p></div><input type="number" id="st-goal" min="5" max="300" step="5" value="${S.set.goal}" style="width:90px"></div>
@@ -114,10 +116,11 @@ function vSettings() {
     <div class="set-row"><div style="flex:1"><h4>ترتيب الاختيارات عشوائي</h4><p>عشان متحفظش مكان الإجابة</p></div><label class="toggle"><input type="checkbox" id="st-sh" ${S.set.shuffle ? 'checked' : ''}></label></div>
     <div class="set-row"><div style="flex:1"><h4>زرار “بخمّن”</h4><p>لو خمّنت وطلعت صح، السؤال يرجعلك في المراجعة</p></div><label class="toggle"><input type="checkbox" id="st-cf" ${S.set.conf ? 'checked' : ''}></label></div>
     <div class="set-row"><div style="flex:1"><h4>حجم الخط</h4><p>للأسئلة والملخصات</p></div><div class="seg" id="st-fs">${[[.9, 'صغير'], [1, 'عادي'], [1.1, 'كبير'], [1.2, 'أكبر']].map(([v, l]) => `<button data-v="${v}" class="${+S.set.fs === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>
-    <div class="set-row"><div style="flex:1"><h4>انقل تقدّمك لجهاز تاني</h4><p>تقدّمك محفوظ على المتصفح ده بس. انسخ الكود وحطه في الجهاز التاني.</p></div><button class="btn sm" id="st-exp">${ic('download')} انسخ الكود</button><button class="btn sm" id="st-imp">حط كود</button></div>
+    <div class="set-row"><div style="flex:1"><h4>نسخة احتياطية يدوية</h4><p>انسخ تقدّمك كله كنص واحتفظ بيه عندك.</p></div><button class="btn sm" id="st-exp">${ic('download')} انسخ الكود</button><button class="btn sm" id="st-imp">حط كود</button></div>
     <div class="set-row"><div style="flex:1"><h4 style="color:var(--bad)">امسح كل تقدّمي</h4><p>مفيش رجوع بعدها</p></div><button class="btn sm" id="st-rst" style="color:var(--bad)">${ic('trash')} امسح</button></div>
   </div>
   <p class="muted" style="margin-top:18px;font-size:13px">Mid-Module Revision · Foundation 2 · Made by Mohamed Ellayet</p>`);
+  $('#st-sy').onclick = syncUI;
   $('#st-th').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.theme = b.dataset.v; save(); applyTheme(); render(); };
   $('#st-ac').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.accent = b.dataset.v; save(); applyTheme(); render(); };
   $('#st-fs').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.set.fs = +b.dataset.v; save(); applyTheme(); render(); };
@@ -125,7 +128,7 @@ function vSettings() {
   $('#st-exam').onchange = e => { S.set.exam = e.target.value; save(); toast('اتحفظ'); };
   $('#st-sh').onchange = e => { S.set.shuffle = e.target.checked; save(); };
   $('#st-cf').onchange = e => { S.set.conf = e.target.checked; save(); };
-  $('#st-rst').onclick = () => modal(`<h3>متأكد؟</h3><p class="muted">كل تقدّمك هيتمسح ومفيش رجوع.</p><div class="row" style="margin-top:12px"><button class="btn pri" id="mrs">${ic('trash')} امسح</button><span class="sp"></span><button class="btn ghost" data-close>إلغاء</button></div>`, m => { $('#mrs', m).onclick = () => { const set = S.set; S = blank(); S.set = set; save(); m.remove(); toast('اتمسح تقدّمك'); render(); }; });
+  $('#st-rst').onclick = () => modal(`<h3>متأكد؟</h3><p class="muted">كل تقدّمك هيتمسح${SY.on ? ' من كل أجهزتك المتزامنة' : ''} ومفيش رجوع.</p><div class="row" style="margin-top:12px"><button class="btn pri" id="mrs">${ic('trash')} امسح</button><span class="sp"></span><button class="btn ghost" data-close>إلغاء</button></div>`, m => { $('#mrs', m).onclick = () => { const set = S.set; S = blank(); S.set = set; syncWipe(); save(); m.remove(); toast('اتمسح تقدّمك'); render(); }; });
   $('#st-exp').onclick = () => modal(`<h3>كود التقدّم</h3><p class="muted">انسخه وحطه في الجهاز التاني من نفس الصفحة.</p><textarea readonly id="mx">${esc(btoa(unescape(encodeURIComponent(JSON.stringify(S)))))}</textarea><div class="row" style="margin-top:12px"><button class="btn pri" id="mcp">انسخ</button><span class="sp"></span><button class="btn ghost" data-close>تمام</button></div>`, m => { $('#mcp', m).onclick = () => { $('#mx', m).select(); navigator.clipboard ? navigator.clipboard.writeText($('#mx', m).value).then(() => toast('اتنسخ')) : document.execCommand('copy'); }; });
   $('#st-imp').onclick = () => modal(`<h3>حط الكود هنا</h3><textarea id="mx" placeholder="…"></textarea><div class="row" style="margin-top:12px"><button class="btn pri" id="mok">استرجع</button><span class="sp"></span><button class="btn ghost" data-close>إلغاء</button></div>`, m => { $('#mok', m).onclick = () => { try { const o = JSON.parse(decodeURIComponent(escape(atob($('#mx', m).value.trim())))); S = Object.assign(blank(), o); S.set = Object.assign(blank().set, o.set || {}); save(); applyTheme(); m.remove(); toast('تقدّمك رجع'); render(); } catch (e) { toast('الكود ده مش شغال. اتأكد إنك نسخته كله.'); } }; });
 }

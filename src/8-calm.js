@@ -26,7 +26,7 @@ function afterRender(r) {
   const pr = $('.ses-top .pr i');
   if (pr && LASTPR != null && !CALM()) { const w = pr.style.width; pr.style.transition = 'none'; pr.style.width = LASTPR; pr.offsetWidth; pr.style.transition = ''; pr.style.width = w; }
   LASTPR = pr ? pr.style.width : null;
-  dress(r); polish(r);
+  dress(r); polish(r); motion(r);
   reveal();
   if (FINE && !CALM()) { tilt(); spotlight(); }
 }

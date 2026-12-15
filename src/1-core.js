@@ -27,7 +27,7 @@ const blank = () => ({ a: {}, srs: {}, flag: {}, note: {}, days: {}, time: {}, r
 let S = blank();
 try { const raw = localStorage.getItem(KEY) || localStorage.getItem('mmr-v1'); if (raw) { const o = JSON.parse(raw); S = Object.assign(blank(), o); S.set = Object.assign(blank().set, o.set || {}); S.istg = Object.assign(blank().istg, o.istg || {}); } } catch (e) {}
 let saveT = null;
-const save = () => { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }, 150); };
+const save = () => { clearTimeout(saveT); saveT = setTimeout(() => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }, 150); syncSoon(); };
 
 /* Short-run review built for the 10 days before the exam:
    wrong / "مش عارف" → back in review right away · guessed → after 12 hours
@@ -105,13 +105,13 @@ function shell() {
   <header class="top"><div class="top-in">
     <a class="brand" href="#/" aria-label="Mid-Module Revision"><span class="mark">${LOGO}</span><span><b>Mid-Module Revision</b><small>Foundation 2 · مراجعة الميد موديول</small></span></a>
     <nav class="nav" id="nav"></nav>
-    <div class="tools"><button class="tbtn" id="b-brk" title="استراحة استغفار">${ic('leaf')}</button><button class="tbtn" id="b-search" title="بحث (Ctrl K)">${ic('search')}</button><button class="tbtn" id="b-theme" title="الثيم">${ic('moon')}</button></div>
+    <div class="tools"><button class="tbtn" id="b-sync" aria-label="زامن أجهزتك">${ic('cloud')}</button><button class="tbtn" id="b-brk" title="استراحة استغفار">${ic('leaf')}</button><button class="tbtn" id="b-search" title="بحث (Ctrl K)">${ic('search')}</button><button class="tbtn" id="b-theme" title="الثيم">${ic('moon')}</button></div>
   </div><div class="readbar"><i id="rbar"></i></div></header>
   <main id="app"></main>
   <footer class="foot"><span class="mark sm">${LOGO}</span><span class="disp">Mid-Module Revision</span><span>Foundation 2 · ${Q.length} سؤال · ${D.sums.length} ملخص</span><span class="by">Made with <i class="hrt">♥</i> by <b>Mohamed Ellayet</b></span></footer>
   <nav class="tabbar" id="tabbar"></nav>`);
-  $('#b-search').onclick = palette; $('#b-brk').onclick = () => go('#/break');
-  $('#b-theme').onclick = () => { S.set.theme = isDark() ? 'light' : 'dark'; save(); applyTheme(); paintNav(); $('#b-theme').classList.remove('spin'); void $('#b-theme').offsetWidth; $('#b-theme').classList.add('spin'); };
+  $('#b-search').onclick = palette; $('#b-sync').onclick = syncUI; $('#b-brk').onclick = () => go('#/break');
+  $('#b-theme').onclick = () => themeFlip(() => { S.set.theme = isDark() ? 'light' : 'dark'; save(); applyTheme(); paintNav(); $('#b-theme').classList.remove('spin'); void $('#b-theme').offsetWidth; $('#b-theme').classList.add('spin'); });
 }
 function paintNav() {
   const r = route().v; const dn = due().length, mi = mistakes().length;

@@ -1423,3 +1423,100 @@ body:has(.reader) .bgfx{opacity:.3}
 
 /* ===== v5.3 topic cards ===== */
 .reader .sb b.kt{display:inline-block;padding:1px 9px;margin-inline-end:4px;border-radius:8px;background:color-mix(in srgb,var(--s) 13%,transparent);color:color-mix(in srgb,var(--s) 55%,var(--ink));font-weight:700}
+
+/* ---------- v6.0 · device sync ---------- */
+#b-sync{position:relative}
+#b-sync::after{content:"";position:absolute;inset-inline-end:7px;top:8px;width:8px;height:8px;border-radius:50%;border:2px solid var(--paper);box-sizing:content-box;width:6px;height:6px;background:var(--ok);opacity:0;transform:scale(0);transition:opacity .25s,transform .35s cubic-bezier(.3,1.7,.5,1),background .25s}
+#b-sync[data-st="ok"]::after,#b-sync[data-st="busy"]::after,#b-sync[data-st="err"]::after{opacity:1;transform:none}
+#b-sync[data-st="busy"]::after{background:var(--crimson)}
+#b-sync[data-st="err"]::after{background:var(--guess)}
+.sy{text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.sy h3{font-size:22px;margin:0}.sy p{margin:0}
+.sy>p.muted{max-width:38ch;line-height:1.75}
+.sy-art{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--crimson);height:72px;direction:ltr}
+.sy-d svg{display:block;fill:var(--crimson-soft);stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.sy-d.a svg{width:78px}.sy-d.b svg{width:36px}
+.sy-ln{width:84px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.sy-ln path{stroke-dasharray:100;animation:syln .9s .15s var(--ease) backwards}
+@keyframes syln{from{stroke-dashoffset:100}}
+.sy.wait .sy-ln path{stroke-dasharray:8 7;animation:sygo .7s linear infinite}
+@keyframes sygo{to{stroke-dashoffset:-15}}
+.sy-w{width:100%;justify-content:center}
+.sy-or{width:100%;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;margin-top:6px}
+.sy-or::before,.sy-or::after{content:"";flex:1;height:1px;background:var(--line-2)}
+.sy-f{display:flex;gap:8px;width:100%}
+.sy-f input{flex:1;min-width:0;border-radius:12px;border:1.5px solid var(--line-2);background:var(--card-2);color:var(--ink);padding:11px 12px;font:600 16px var(--f-en);letter-spacing:.04em;text-align:center;text-transform:uppercase}
+.sy-f input::placeholder{color:var(--muted);opacity:.75}
+.sy-f input:focus{outline:0;border-color:var(--crimson);box-shadow:0 0 0 4px color-mix(in srgb,var(--crimson) 16%,transparent)}
+.sy-e{color:var(--bad);font-weight:700;font-size:13.5px}.sy-e:empty{display:none}
+.sy .sy-n{font-size:12.5px}
+.sy-code{width:100%;border:1.5px dashed color-mix(in srgb,var(--crimson) 45%,var(--line));background:var(--crimson-soft);color:var(--ink);border-radius:16px;padding:18px 8px;cursor:pointer;transition:border-color .25s,transform .2s var(--ease)}
+.sy-code b{font:700 clamp(17px,5.4vw,25px)/1 var(--f-en);letter-spacing:.05em;white-space:nowrap}
+.sy-code:hover{border-color:var(--crimson)}.sy-code:active{transform:scale(.985)}.sy-code.ok{border-style:solid;border-color:var(--ok)}
+.sy-b{justify-content:center;flex-wrap:wrap;gap:8px}
+.sy-s{font-size:13.5px;color:var(--ink-2)}
+.sy-s .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:7px;background:var(--ok)}.sy-s .dot.e{background:var(--guess)}.sy-s .dot.w{background:var(--crimson)}
+@media (max-width:480px){.top .top-in{gap:8px;padding-inline:12px}.top .tools{gap:0;flex:none}.top .tbtn{width:35px}.top .brand{min-width:0;gap:8px}.top .brand b{font-size:clamp(13px,4.3vw,18px);white-space:nowrap}}
+@media (max-width:340px){.top .brand>span:last-child{display:none}}
+
+/* ---------- v6.1 · motion ---------- */
+:root{--spring:cubic-bezier(.3,1.5,.5,1);--out:cubic-bezier(.16,1,.3,1)}
+/* bars stay put while the page changes between them */
+.top{view-transition-name:top}.tabbar{view-transition-name:tabs}
+::view-transition-group(top),::view-transition-group(tabs){z-index:5}
+::view-transition-old(root){animation:vtout .18s ease-in both}
+::view-transition-new(root){animation:vtin .5s .06s var(--out) both}
+@keyframes vtout{to{opacity:0;transform:scale(.992)}}
+@keyframes vtin{from{opacity:0;transform:translateY(18px)}}
+/* travelling menu marker */
+.nav a{position:relative;isolation:isolate}
+.nav a.on,:root[data-theme="dark"] .nav a.on{background:transparent}
+.np{position:absolute;inset:0;border-radius:999px;background:var(--crimson-soft);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--crimson) 20%,transparent);z-index:-1;view-transition-name:navmark}
+::view-transition-group(navmark){z-index:6;animation-duration:.5s;animation-timing-function:var(--out)}
+::view-transition-old(navmark),::view-transition-new(navmark){height:100%;width:100%;animation-duration:.2s}
+/* theme switch */
+.vt-theme .top,.vt-theme .tabbar,.vt-theme .np{view-transition-name:none}
+.vt-theme::view-transition-old(root){animation:none;z-index:0}
+.vt-theme::view-transition-new(root){animation:vtheme .65s var(--out) both;z-index:1;mix-blend-mode:normal}
+@keyframes vtheme{from{clip-path:circle(0 at var(--tx) var(--ty))}to{clip-path:circle(var(--tr) at var(--tx) var(--ty))}}
+/* answering */
+body.same.just .opt.ok{animation:ansok .5s var(--spring)}
+body.same.just .opt.ok .L{animation:ansl .5s var(--spring)}
+body.same.just .opt.bad{animation:shake .4s ease}
+body.same.just .opt.dim{animation:ansdim .35s ease}
+body.same.just .opt.ok .mk svg path,body.same.just .fb h4 svg path{stroke-dashoffset:24;animation:tick .45s .12s var(--out) forwards}
+body.same.just .fb{animation:ansfb .55s .08s var(--out) backwards}
+body.same.just .fb>*{animation:ansfb .5s .16s var(--out) backwards}
+body.same.just #s-next.pri{animation:ansnext .6s .3s var(--spring) backwards}
+@keyframes ansok{0%{transform:scale(.985)}55%{transform:scale(1.014)}}
+@keyframes ansl{0%{transform:scale(.6)}}
+@keyframes ansdim{from{opacity:1}}
+@keyframes ansfb{from{opacity:0;transform:translateY(12px)}}
+@keyframes ansnext{from{transform:scale(.94)}}
+.burst{position:fixed;width:0;height:0;pointer-events:none;z-index:60}
+.burst i{position:absolute;width:5px;height:12px;margin:-6px -2.5px;border-radius:9px;background:var(--ok);animation:burst .7s var(--out) both}
+.burst i:nth-child(3n){background:var(--crimson)}
+@keyframes burst{0%{transform:rotate(var(--a)) translateY(-14px) scaleY(.3);opacity:0}25%{opacity:1}100%{transform:rotate(var(--a)) translateY(calc(var(--d)*-1)) scaleY(.2);opacity:0}}
+/* touch response */
+.btn,.chip,.tbtn{transition:transform .25s var(--spring),background .2s,color .2s,border-color .2s,box-shadow .25s}
+.btn:active:not([disabled]),.tbtn:active{transform:scale(.955)}
+.opt:active:not([disabled]){transform:scale(.988)}
+@media (hover:none){a.card:active{transform:scale(.982);transition-duration:.1s}}
+/* overlays */
+.ov{animation:ovin .25s ease}@keyframes ovin{from{opacity:0}}
+.modal,.pal{animation:modin .45s var(--out)}@keyframes modin{from{opacity:0;transform:translateY(26px) scale(.965)}}
+/* cards lower on the page arrive one after the other */
+.rv{transition-duration:.7s;transition-timing-function:var(--out)}
+.grid>.rv:nth-child(2n),.cards>.rv:nth-child(3n+2){transition-delay:.07s}.cards>.rv:nth-child(3n){transition-delay:.14s}
+
+/* ---------- v6.2 · finish ---------- */
+.card{box-shadow:inset 0 1px 0 rgba(255,255,255,.75),var(--sh-1)}
+:root[data-theme="dark"] .card{background:linear-gradient(180deg,color-mix(in srgb,var(--card) 93%,#fff),var(--card) 130px);box-shadow:inset 0 1px 0 rgba(255,255,255,.055),var(--sh-1)}
+a.card{transition:transform .35s var(--out),box-shadow .35s var(--out),border-color .25s}
+@media (hover:hover){a.card:hover{border-color:color-mix(in srgb,var(--s,var(--crimson)) 38%,var(--line));box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 18px 38px -20px color-mix(in srgb,var(--s,var(--crimson)) 55%,transparent)}}
+.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--crimson) 88%,#fff),var(--crimson));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 22px -12px var(--crimson)}
+.qcard{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 34px 70px -46px color-mix(in srgb,var(--s,var(--crimson)) 70%,transparent),var(--sh-1)}
+.ses-top .pr i{background:linear-gradient(270deg,color-mix(in srgb,var(--crimson) 65%,#fff),var(--crimson));transition:width .7s var(--out)}
+:focus-visible{outline:2.5px solid var(--crimson);outline-offset:3px}
+::selection{background:color-mix(in srgb,var(--crimson) 28%,transparent)}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.burst{display:none}}

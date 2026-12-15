@@ -26,6 +26,7 @@ Object.assign(I, {
   shuffle: '<path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',
   palette: '<path class="f" d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-2-.5-1.3.4-2.5 1.8-2.5H17a4 4 0 0 0 4-4C21 7 17 3 12 3z"/><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-2-.5-1.3.4-2.5 1.8-2.5H17a4 4 0 0 0 4-4C21 7 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10" cy="7" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/>',
   cal: '<rect class="f" x="3" y="5" width="18" height="16" rx="4"/><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="12" cy="15" r="1.3" fill="currentColor"/>',
+  cloud: '<path class="f" d="M7 18.5a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.6a5 5 0 0 1-.8 9.9z"/><path d="M7 18.5a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.6a5 5 0 0 1-.8 9.9z"/>',
   sync: '<circle class="f" cx="12" cy="12" r="8"/><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/>',
 });
 // colourful app-style icon tile
@@ -53,7 +54,7 @@ const tile = (i, c, cls = '') => `<span class="tile ${cls}" style="--t:${TC[c] |
 })();
 
 // settings rows get icon tiles
-const SET_IC = [['الثيم', 'moon', 'indigo'], ['لون', 'palette', 'rose'], ['هدف', 'target', 'green'], ['ميعاد', 'cal', 'blue'], ['ترتيب', 'shuffle', 'orange'], ['بخمّن', 'star', 'gold'], ['الخط', 'text', 'violet'], ['انقل', 'sync', 'teal']];
+const SET_IC = [['زامن', 'cloud', 'indigo'], ['الثيم', 'moon', 'indigo'], ['لون', 'palette', 'rose'], ['هدف', 'target', 'green'], ['ميعاد', 'cal', 'blue'], ['ترتيب', 'shuffle', 'orange'], ['بخمّن', 'star', 'gold'], ['الخط', 'text', 'violet'], ['احتياطية', 'sync', 'teal']];
 function polish(r) {
   if (r.v === 'sum') sumDress();
   if (r.v === 'settings') $$('#app .set-row').forEach(row => {
