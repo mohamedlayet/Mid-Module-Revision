@@ -1540,6 +1540,14 @@ a.card{transition:transform .35s var(--out),box-shadow .35s var(--out),border-co
 ::selection{background:color-mix(in srgb,var(--crimson) 28%,transparent)}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.burst{display:none}}
 
+/* ---------- v6.3 · sync pointer ---------- */
+.sytip{position:fixed;z-index:70;width:min(290px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid color-mix(in srgb,var(--crimson) 35%,var(--line));border-radius:18px;padding:16px;box-shadow:var(--sh-3);transform-origin:var(--ax) -8px;animation:tipin .5s var(--spring)}
+.sytip::before{content:"";position:absolute;top:-7px;left:calc(var(--ax) - 7px);width:13px;height:13px;background:inherit;border:inherit;border-right:0;border-bottom:0;border-top-left-radius:4px;transform:rotate(45deg)}
+.sytip b{font-size:15.5px}.sytip p{margin:4px 0 12px;font-size:13.5px;line-height:1.7;color:var(--ink-2)}.sytip .row{gap:6px}
+.sytip.out{opacity:0;transform:scale(.94);transition:opacity .2s,transform .2s}
+@keyframes tipin{from{opacity:0;transform:scale(.8)}}
+#b-sync.hint{color:var(--crimson);background:var(--crimson-soft);box-shadow:0 0 0 3px color-mix(in srgb,var(--crimson) 30%,transparent)}
+
 </style>
 </head>
 <body>
@@ -1931,6 +1939,22 @@ function syncUI() {
     };
     sRec() ? on(false) : off();
   });
+}
+
+/* --- one-time pointer to the sync button --- */
+const TIPK = 'mmr-sync-tip';
+function syncTip() {
+  if (SY.on || localStorage.getItem(TIPK) || $('.sytip')) return;
+  if (['session', 'cards', 'duel', 'lobby', 'break'].includes(route().v) || $('.ov') || $('.intro2') || document.hidden) return void setTimeout(syncTip, 4000); // never interrupt solving
+  const b = $('#b-sync'), t = document.createElement('div');
+  t.className = 'sytip'; t.setAttribute('role', 'dialog'); t.setAttribute('aria-label', 'زامن أجهزتك');
+  t.innerHTML = `<b>بتذاكر من أكتر من جهاز؟</b><p>دوس على السحابة دي، وتقدّمك يمشي معاك على كل أجهزتك.</p><div class="row"><button class="btn sm pri" data-y>شغّل المزامنة</button><button class="btn sm ghost" data-n>تمام، فهمت</button></div>`;
+  const place = () => { const r = b.getBoundingClientRect(), w = t.offsetWidth, c = r.left + r.width / 2, x = Math.max(12, Math.min(document.documentElement.clientWidth - w - 12, c - w / 2)); t.style.left = x + 'px'; t.style.top = r.bottom + 12 + 'px'; t.style.setProperty('--ax', c - x + 'px'); };
+  const close = () => { try { localStorage.setItem(TIPK, '1'); } catch (e) {} b.classList.remove('hint'); t.classList.add('out'); setTimeout(() => t.remove(), 220); removeEventListener('resize', place); removeEventListener('hashchange', nav); b.removeEventListener('click', close); };
+  const nav = () => { if (['session', 'cards', 'duel', 'lobby', 'break'].includes(route().v)) close(); };
+  document.body.appendChild(t); place(); b.classList.add('hint');
+  $('[data-y]', t).onclick = () => { close(); syncUI(); }; $('[data-n]', t).onclick = close;
+  b.addEventListener('click', close); addEventListener('resize', place); addEventListener('hashchange', nav);
 }
 
 /* ---------- summaries: library ---------- */
@@ -3116,6 +3140,7 @@ addEventListener('hashchange', e => { try { PREVH = new URL(e.oldURL).hash || '#
 addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palette(); } else if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && route().v !== 'session') { e.preventDefault(); palette(); } });
 render();
 syncBoot();
+setTimeout(syncTip, 3800);
 
 </script>
 </body>

@@ -1520,3 +1520,11 @@ a.card{transition:transform .35s var(--out),box-shadow .35s var(--out),border-co
 :focus-visible{outline:2.5px solid var(--crimson);outline-offset:3px}
 ::selection{background:color-mix(in srgb,var(--crimson) 28%,transparent)}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.burst{display:none}}
+
+/* ---------- v6.3 · sync pointer ---------- */
+.sytip{position:fixed;z-index:70;width:min(290px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid color-mix(in srgb,var(--crimson) 35%,var(--line));border-radius:18px;padding:16px;box-shadow:var(--sh-3);transform-origin:var(--ax) -8px;animation:tipin .5s var(--spring)}
+.sytip::before{content:"";position:absolute;top:-7px;left:calc(var(--ax) - 7px);width:13px;height:13px;background:inherit;border:inherit;border-right:0;border-bottom:0;border-top-left-radius:4px;transform:rotate(45deg)}
+.sytip b{font-size:15.5px}.sytip p{margin:4px 0 12px;font-size:13.5px;line-height:1.7;color:var(--ink-2)}.sytip .row{gap:6px}
+.sytip.out{opacity:0;transform:scale(.94);transition:opacity .2s,transform .2s}
+@keyframes tipin{from{opacity:0;transform:scale(.8)}}
+#b-sync.hint{color:var(--crimson);background:var(--crimson-soft);box-shadow:0 0 0 3px color-mix(in srgb,var(--crimson) 30%,transparent)}

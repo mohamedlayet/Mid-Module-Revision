@@ -173,3 +173,19 @@ function syncUI() {
     sRec() ? on(false) : off();
   });
 }
+
+/* --- one-time pointer to the sync button --- */
+const TIPK = 'mmr-sync-tip';
+function syncTip() {
+  if (SY.on || localStorage.getItem(TIPK) || $('.sytip')) return;
+  if (['session', 'cards', 'duel', 'lobby', 'break'].includes(route().v) || $('.ov') || $('.intro2') || document.hidden) return void setTimeout(syncTip, 4000); // never interrupt solving
+  const b = $('#b-sync'), t = document.createElement('div');
+  t.className = 'sytip'; t.setAttribute('role', 'dialog'); t.setAttribute('aria-label', 'زامن أجهزتك');
+  t.innerHTML = `<b>بتذاكر من أكتر من جهاز؟</b><p>دوس على السحابة دي، وتقدّمك يمشي معاك على كل أجهزتك.</p><div class="row"><button class="btn sm pri" data-y>شغّل المزامنة</button><button class="btn sm ghost" data-n>تمام، فهمت</button></div>`;
+  const place = () => { const r = b.getBoundingClientRect(), w = t.offsetWidth, c = r.left + r.width / 2, x = Math.max(12, Math.min(document.documentElement.clientWidth - w - 12, c - w / 2)); t.style.left = x + 'px'; t.style.top = r.bottom + 12 + 'px'; t.style.setProperty('--ax', c - x + 'px'); };
+  const close = () => { try { localStorage.setItem(TIPK, '1'); } catch (e) {} b.classList.remove('hint'); t.classList.add('out'); setTimeout(() => t.remove(), 220); removeEventListener('resize', place); removeEventListener('hashchange', nav); b.removeEventListener('click', close); };
+  const nav = () => { if (['session', 'cards', 'duel', 'lobby', 'break'].includes(route().v)) close(); };
+  document.body.appendChild(t); place(); b.classList.add('hint');
+  $('[data-y]', t).onclick = () => { close(); syncUI(); }; $('[data-n]', t).onclick = close;
+  b.addEventListener('click', close); addEventListener('resize', place); addEventListener('hashchange', nav);
+}
