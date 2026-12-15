@@ -112,6 +112,10 @@
   },
   "para-4-g3": {
    "q": "During a routine stool survey in a rural primary school, microscopy identifies an elongated, narrow egg measuring about 90 × 45 µm with a thin shell, an irregular mammillated coat, and internal contents consisting entirely of disorganized refractile granules without an ovum. This structure represents a:"
+  },
+  "phar-lect2-1": {
+   "q": "Drug Y binds plasma albumin with 10 times more affinity than drug X. If each drug is given alone, which statement is true?",
+   "x": "Stronger albumin binding keeps more of drug Y in the plasma, so its apparent volume of distribution is lower. If the two drugs were given together, Y would displace X and the free concentration of X would increase."
   }
  }
 }
