@@ -48,7 +48,10 @@
   "micro-lect1-21": "not in lecture (user, 2026-12-13)",
   "micro-apex-89": "not in lecture (user, 2026-12-13)",
   "para-paray-21": "not in lecture (user, 2026-12-13)",
-  "path-1-g2": "not in lecture (user, 2026-12-13)"
+  "path-1-g2": "not in lecture (user, 2026-12-13)",
+  "path-infln-22": "Not covered in the lecture PDFs",
+  "phar-lect2-16": "Not covered in the lecture PDFs",
+  "path-cellinj-1": "Not covered in the lecture PDFs"
  },
  "move": {
   "micro-lect3-23": "micro-2",
@@ -116,6 +119,400 @@
   "phar-lect2-1": {
    "q": "Drug Y binds plasma albumin with 10 times more affinity than drug X. If each drug is given alone, which statement is true?",
    "x": "Stronger albumin binding keeps more of drug Y in the plasma, so its apparent volume of distribution is lower. If the two drugs were given together, Y would displace X and the free concentration of X would increase."
+  },
+  "phar-lect1-18": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Changing the route of administration"
+    },
+    {
+     "l": "B",
+     "t": "Increasing the oral dose"
+    },
+    {
+     "l": "C",
+     "t": "Using a carrier protein"
+    },
+    {
+     "l": "D",
+     "t": "Delaying metabolism"
+    }
+   ],
+   "q": "Which method bypasses the first-pass effect completely?",
+   "x": "Changing to a route that avoids the portal circulation (e.g. IV or sublingual) bypasses first-pass metabolism. A bigger oral dose only compensates for the loss; the drug still passes through the liver.",
+   "a": "A"
+  },
+  "phar-lect1-9": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Using inhalation as the route of administration."
+    },
+    {
+     "l": "B",
+     "t": "Administering the drug intravenously."
+    },
+    {
+     "l": "C",
+     "t": "Using higher doses of oral medication."
+    },
+    {
+     "l": "D",
+     "t": "Administering the drug sublingually."
+    }
+   ],
+   "x": "Inhalation, IV and sublingual routes all skip the liver on first pass. A higher oral dose does not avoid first-pass metabolism; it only makes up for the drug lost.",
+   "a": "C"
+  },
+  "phar-lect1-12": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Rectal"
+    },
+    {
+     "l": "B",
+     "t": "Oral"
+    },
+    {
+     "l": "C",
+     "t": "Sublingual"
+    },
+    {
+     "l": "D",
+     "t": "Oral, at a higher dose"
+    }
+   ],
+   "x": "Sublingual absorption goes straight into the systemic circulation, so first pass is avoided. Rectal only partly avoids it, and oral routes go through the liver first."
+  },
+  "phar-lect1-20": {
+   "o": [
+    {
+     "l": "A",
+     "t": "It moves drugs down the gradient."
+    },
+    {
+     "l": "B",
+     "t": "It requires no carrier."
+    },
+    {
+     "l": "C",
+     "t": "It is energy-dependent."
+    },
+    {
+     "l": "D",
+     "t": "It relies only on diffusion."
+    }
+   ]
+  },
+  "phar-lect3-17": {
+   "o": [
+    {
+     "l": "A",
+     "t": "4, meaning the lethal dose is 4 times the effective dose."
+    },
+    {
+     "l": "B",
+     "t": "2, suggesting a moderate safety margin."
+    },
+    {
+     "l": "C",
+     "t": "1.5, implying a low safety margin."
+    },
+    {
+     "l": "D",
+     "t": "10, indicating a very high safety margin."
+    },
+    {
+     "l": "E",
+     "t": "0.5, indicating a very narrow and unsafe therapeutic window"
+    }
+   ]
+  },
+  "micro-lect3-35": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Formation of the sex pilus"
+    },
+    {
+     "l": "B",
+     "t": "Antibiotic resistance"
+    },
+    {
+     "l": "C",
+     "t": "Capsule formation"
+    },
+    {
+     "l": "D",
+     "t": "Endotoxin"
+    }
+   ],
+   "q": "The F plasmid contains the tra gene, which codes for:",
+   "a": "A"
+  },
+  "micro-lect3-3": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Opportunistic"
+    },
+    {
+     "l": "B",
+     "t": "Commensal"
+    },
+    {
+     "l": "C",
+     "t": "Pathogenic"
+    },
+    {
+     "l": "D",
+     "t": "Non-pathogenic"
+    }
+   ]
+  },
+  "micro-lect1-31": {
+   "o": [
+    {
+     "l": "A",
+     "t": "They typically single strand"
+    },
+    {
+     "l": "B",
+     "t": "It is one complete DNA molecule."
+    },
+    {
+     "l": "C",
+     "t": "They are associated with nuclear membrane."
+    },
+    {
+     "l": "D",
+     "t": "A molecule of RNA found in bacterial cells"
+    }
+   ]
+  },
+  "para-paray-6": {
+   "q": "It is an animal that harbors the mature stage of the parasite and acts as a source of infection to man:"
+  },
+  "para-paray-52": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Ectoparasites"
+    },
+    {
+     "l": "B",
+     "t": "Ectoparasite (lives on the skin)"
+    },
+    {
+     "l": "C",
+     "t": "Opportunistic parasite"
+    },
+    {
+     "l": "D",
+     "t": "Specific parasite"
+    }
+   ],
+   "q": "Enterobius vermicularis infects humans only. This makes it an example of a:"
+  },
+  "para-paray-55": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Endoparasites"
+    },
+    {
+     "l": "B",
+     "t": "Permanent parasite"
+    },
+    {
+     "l": "C",
+     "t": "Obligatory endoparasite"
+    },
+    {
+     "l": "D",
+     "t": "Ectoparasites"
+    }
+   ]
+  },
+  "para-lec3-10": {
+   "o": [
+    {
+     "l": "A",
+     "t": "pear -shaped, gray"
+    },
+    {
+     "l": "B",
+     "t": "pear-shaped,black"
+    },
+    {
+     "l": "C",
+     "t": "oval -yellowish brown"
+    },
+    {
+     "l": "D",
+     "t": "None of the above"
+    }
+   ]
+  },
+  "para-lec3-11": {
+   "o": [
+    {
+     "l": "A",
+     "t": "praziquantel"
+    },
+    {
+     "l": "B",
+     "t": "polymyxins"
+    },
+    {
+     "l": "C",
+     "t": "artesunate"
+    },
+    {
+     "l": "D",
+     "t": "Mebendazole"
+    }
+   ]
+  },
+  "para-lec3-12": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Ingested a snail"
+    },
+    {
+     "l": "B",
+     "t": "Drank contaminated water"
+    },
+    {
+     "l": "C",
+     "t": "Ate undercooked or under-salted bouri or bolti fish"
+    }
+   ],
+   "q": "A patient diagnosed with heterophyiasis most likely:"
+  },
+  "para-lec3-13": {
+   "q": "In man, the liberated metacercaria of Heterophyes matures into the adult worm in:"
+  },
+  "para-nema-12": {
+   "q": "What is the size of the fertilized egg of Ascaris lumbricoides?"
+  },
+  "path-cellinj-20": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Mild water accumulation"
+    },
+    {
+     "l": "B",
+     "t": "Excess water accumulation (hydropic)"
+    },
+    {
+     "l": "C",
+     "t": "Fat accumulation"
+    },
+    {
+     "l": "D",
+     "t": "All of the above"
+    }
+   ]
+  },
+  "path-cellinj-22": {
+   "o": [
+    {
+     "l": "A",
+     "t": "There may be fatty change in liver due to hepatitis"
+    },
+    {
+     "l": "B",
+     "t": "There may be hydropic changes in kidney due to water accumulating liver d"
+    },
+    {
+     "l": "C",
+     "t": "There may be fatty change in liver due to decreased synthesis of apoprotein in liver"
+    },
+    {
+     "l": "D",
+     "t": "There may be fatty change in liver due to excess fat brought to liver"
+    }
+   ]
+  },
+  "path-repair-5": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Includes surgical incision"
+    },
+    {
+     "l": "B",
+     "t": "Small amount of granulation tissue"
+    },
+    {
+     "l": "C",
+     "t": "Take short time for healing"
+    },
+    {
+     "l": "D",
+     "t": "The wound is clean"
+    },
+    {
+     "l": "E",
+     "t": "Wide gap"
+    }
+   ]
+  },
+  "path-repair-8": {
+   "o": [
+    {
+     "l": "A",
+     "t": "Angiogenesis"
+    },
+    {
+     "l": "B",
+     "t": "Fibrosis"
+    },
+    {
+     "l": "C",
+     "t": "1ry intention"
+    },
+    {
+     "l": "D",
+     "t": "2ry intention"
+    },
+    {
+     "l": "E",
+     "t": "Regeneration"
+    }
+   ]
+  },
+  "path-infln-19": {
+   "o": [
+    {
+     "l": "A",
+     "t": "All of the above"
+    },
+    {
+     "l": "B",
+     "t": "Atherosclerosis"
+    },
+    {
+     "l": "C",
+     "t": "Persistent infections"
+    },
+    {
+     "l": "D",
+     "t": "Autoimmune diseases"
+    },
+    {
+     "l": "E",
+     "t": "Granuloma"
+    }
+   ]
+  },
+  "path-2-g3": {
+   "q": "Which of the following is seen in apoptosis but NOT in necrosis?"
   }
  }
 }
