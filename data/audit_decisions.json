@@ -512,7 +512,12 @@
    ]
   },
   "path-2-g3": {
-   "q": "Which of the following is seen in apoptosis but NOT in necrosis?"
+   "q": "Which of the following is seen in apoptosis but NOT in necrosis?",
+   "x": "Apoptosis: cell shrinkage, intact membrane (apoptotic bodies), so no inflammation. Necrosis: cell swelling, membrane disruption and inflammation. Pyknosis (chromatin condensation) happens in both, so it does not tell them apart."
+  },
+  "fq-17": {
+   "a": "D",
+   "x": "Per the lecture, hydropic swelling shows swollen cells, cytoplasm with multiple vacuoles and a normal nucleus. Fatty change in the liver gives fat vacuoles that push the nucleus aside (signet ring)."
   }
  }
 }
