@@ -1138,5 +1138,1849 @@
    }
   ],
   "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-4",
+  "lec": "micro-3",
+  "q": "The gene coding for endotoxin is on the chromosome rather than on a plasmid because:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Plasmids are RNA"
+   },
+   {
+    "l": "B",
+    "t": "The LPS is part of the essential cell wall, so its genes are on the essential genetic material"
+   },
+   {
+    "l": "C",
+    "t": "Plasmids are destroyed in Gram-negative bacteria"
+   },
+   {
+    "l": "D",
+    "t": "Endotoxin is a protein"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-9",
+  "lec": "micro-2",
+  "q": "During conjugation, the DNA that is transferred can be:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Only a plasmid"
+   },
+   {
+    "l": "B",
+    "t": "Only part of the chromosome"
+   },
+   {
+    "l": "C",
+    "t": "A plasmid or part of the chromosome"
+   },
+   {
+    "l": "D",
+    "t": "Ribosomal RNA"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-14",
+  "lec": "micro-1",
+  "q": "A mutant bacterium lost its capsule, flagella, pili and plasmid, yet it survives. Which structures must still be present?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Flagella, spores and pili"
+   },
+   {
+    "l": "B",
+    "t": "Cell wall, cell membrane, nucleic acid and ribosome"
+   },
+   {
+    "l": "C",
+    "t": "Capsule, pili and plasmid"
+   },
+   {
+    "l": "D",
+    "t": "Capsule, ribosome and spores"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-17",
+  "lec": "micro-2",
+  "q": "Which genetic element, if lost, kills the bacterium?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Transposon"
+   },
+   {
+    "l": "B",
+    "t": "Chromosome"
+   },
+   {
+    "l": "C",
+    "t": "Plasmid"
+   },
+   {
+    "l": "D",
+    "t": "Prophage"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-23",
+  "lec": "micro-3",
+  "q": "Which of the following is a mechanism of bacterial resistance to antibiotics?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Efflux pump"
+   },
+   {
+    "l": "B",
+    "t": "Conjugation"
+   },
+   {
+    "l": "C",
+    "t": "Meiosis"
+   },
+   {
+    "l": "D",
+    "t": "Mitosis"
+   },
+   {
+    "l": "E",
+    "t": "Sporulation"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-25",
+  "lec": "micro-3",
+  "q": "All of these tissues are sterile from flora except:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Blood"
+   },
+   {
+    "l": "B",
+    "t": "Brain"
+   },
+   {
+    "l": "C",
+    "t": "Oral cavity"
+   },
+   {
+    "l": "D",
+    "t": "Muscle"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-35",
+  "lec": "micro-1",
+  "q": "An antibiotic binds the 70S ribosome and kills bacteria but spares human cells because:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Human ribosomes are 80S"
+   },
+   {
+    "l": "B",
+    "t": "Human cells have no ribosomes"
+   },
+   {
+    "l": "C",
+    "t": "Human ribosomes are 70S"
+   },
+   {
+    "l": "D",
+    "t": "Human cells have a cell wall"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-39",
+  "lec": "micro-3",
+  "q": "A bacterium is easily flushed out by urine and fails to cause UTI. Which structure is most probably missing?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Capsule only"
+   },
+   {
+    "l": "B",
+    "t": "Ribosomes"
+   },
+   {
+    "l": "C",
+    "t": "Ordinary pili"
+   },
+   {
+    "l": "D",
+    "t": "Sex pili"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-49",
+  "lec": "micro-3",
+  "q": "Which of the following is NOT a criterion of an ideal antibiotic?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Selective toxicity"
+   },
+   {
+    "l": "B",
+    "t": "Few complications"
+   },
+   {
+    "l": "C",
+    "t": "Diffusible to distant sites of infection"
+   },
+   {
+    "l": "D",
+    "t": "Bacteria develop resistance to it easily"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-50",
+  "lec": "micro-3",
+  "q": "A capsule-deficient mutant of a pathogen is cleared quickly by macrophages. The best explanation is that the capsule normally:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Synthesizes proteins"
+   },
+   {
+    "l": "B",
+    "t": "Masks the sites of attachment for macrophages"
+   },
+   {
+    "l": "C",
+    "t": "Produces endotoxin"
+   },
+   {
+    "l": "D",
+    "t": "Transfers genes"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-53",
+  "lec": "micro-3",
+  "q": "A bacterium mutates the tips of its pili so that antibodies no longer recognize it, as in Neisseria gonorrhoeae and Borrelia. This virulence strategy is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Toxin production"
+   },
+   {
+    "l": "B",
+    "t": "Sporulation"
+   },
+   {
+    "l": "C",
+    "t": "Antigenic variation"
+   },
+   {
+    "l": "D",
+    "t": "Adherence"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-55",
+  "lec": "micro-3",
+  "q": "A patient with Gram-negative sepsis is given a bactericidal antibiotic and his shock transiently worsens. This is because Lipid A is released when:",
+  "o": [
+   {
+    "l": "A",
+    "t": "The bacteria multiply"
+   },
+   {
+    "l": "B",
+    "t": "The bacteria form spores"
+   },
+   {
+    "l": "C",
+    "t": "The bacteria secrete exotoxin"
+   },
+   {
+    "l": "D",
+    "t": "The bacteria die and the cell wall breaks"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-58",
+  "lec": "micro-2",
+  "q": "Which gene transfer requires neither a live donor cell nor a bacteriophage?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Binary fission"
+   },
+   {
+    "l": "B",
+    "t": "Transformation"
+   },
+   {
+    "l": "C",
+    "t": "Transduction"
+   },
+   {
+    "l": "D",
+    "t": "Conjugation"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-59",
+  "lec": "micro-1",
+  "q": "A deep wound with no oxygen develops gas gangrene due to a spore-forming Gram-positive bacillus. The genus is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Staphylococcus"
+   },
+   {
+    "l": "B",
+    "t": "Bacillus"
+   },
+   {
+    "l": "C",
+    "t": "Clostridium"
+   },
+   {
+    "l": "D",
+    "t": "Streptococcus"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-63",
+  "lec": "micro-1",
+  "q": "In surgical operations, instruments must be exposed to which temperature (in degrees C) to kill spores?",
+  "o": [
+   {
+    "l": "A",
+    "t": "121 C (autoclave) or higher"
+   },
+   {
+    "l": "B",
+    "t": "100 C"
+   },
+   {
+    "l": "C",
+    "t": "Boiling water"
+   },
+   {
+    "l": "D",
+    "t": "Below 100 C"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-72",
+  "lec": "micro-2",
+  "q": "A mutant lacking sex pili can still adhere to host cells but cannot:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Divide by binary fission"
+   },
+   {
+    "l": "B",
+    "t": "Transfer genes by conjugation"
+   },
+   {
+    "l": "C",
+    "t": "Form a cell wall"
+   },
+   {
+    "l": "D",
+    "t": "Synthesize proteins"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-74",
+  "lec": "micro-1",
+  "q": "Bacterial flagellum is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Necessarily used for adherence"
+   },
+   {
+    "l": "B",
+    "t": "Found in staphylococci"
+   },
+   {
+    "l": "C",
+    "t": "Found only in Gram-negative bacteria"
+   },
+   {
+    "l": "D",
+    "t": "Made up of protein"
+   },
+   {
+    "l": "E",
+    "t": "Important for conjugation"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-83",
+  "lec": "micro-3",
+  "q": "Cephalosporins act on the same bacterial structure as which of the following?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Vancomycin"
+   },
+   {
+    "l": "B",
+    "t": "Ciprofloxacin"
+   },
+   {
+    "l": "C",
+    "t": "Tetracycline"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-86",
+  "lec": "micro-3",
+  "q": "A toxin is a protein, plasmid-encoded, secreted by living cells and highly antigenic. It is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Lipid A"
+   },
+   {
+    "l": "B",
+    "t": "Endotoxin"
+   },
+   {
+    "l": "C",
+    "t": "Exotoxin"
+   },
+   {
+    "l": "D",
+    "t": "Toxoid"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-91",
+  "lec": "micro-1",
+  "q": "A bacterium keeps crystal violet after alcohol. Its cell wall most likely consists of:",
+  "o": [
+   {
+    "l": "A",
+    "t": "LPS and lipoprotein only"
+   },
+   {
+    "l": "B",
+    "t": "No cell wall"
+   },
+   {
+    "l": "C",
+    "t": "Thin peptidoglycan with an outer membrane"
+   },
+   {
+    "l": "D",
+    "t": "Thick peptidoglycan (about 40 layers) with teichoic acid"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "micro-px-108",
+  "lec": "micro-1",
+  "q": "The stain used with mycobacteria is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Simple stain"
+   },
+   {
+    "l": "B",
+    "t": "Ziehl-Neelsen stain"
+   },
+   {
+    "l": "C",
+    "t": "H&E"
+   },
+   {
+    "l": "D",
+    "t": "Gram stain"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-4",
+  "lec": "para-4",
+  "q": "The eggs of which of the following are of three kinds (fertilized, unfertilized, decorticated)?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Ascaris lumbricoides"
+   },
+   {
+    "l": "B",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "l": "C",
+    "t": "Heterophyes heterophyes"
+   },
+   {
+    "l": "D",
+    "t": "Dipylidium caninum"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-5",
+  "lec": "para-4",
+  "q": "The male nematode is shorter than the female with a straight posterior end:",
+  "o": [
+   {
+    "l": "A",
+    "t": "True"
+   },
+   {
+    "l": "B",
+    "t": "False"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-6",
+  "lec": "para-3",
+  "q": "Nervous manifestations in heavy infections by H. nana occur due to:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Larvae in tissue"
+   },
+   {
+    "l": "B",
+    "t": "Absorption of metabolic products of the adult worm"
+   },
+   {
+    "l": "C",
+    "t": "Excessive amount of eggs"
+   },
+   {
+    "l": "D",
+    "t": "Malnutrition"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-11",
+  "lec": "para-1",
+  "q": "Which diagnostic technique is used to detect parasitic cysts and lesions in organs?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Serological tests"
+   },
+   {
+    "l": "B",
+    "t": "Imaging techniques X-ray, ultrasonography)"
+   },
+   {
+    "l": "C",
+    "t": "Direct stool smear"
+   },
+   {
+    "l": "D",
+    "t": "Culture of stool"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-16",
+  "lec": "para-4",
+  "q": "Which of the following is a treatment option for ascariasis complicated by intestinal obstruction?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Surgical treatment of the complication"
+   },
+   {
+    "l": "B",
+    "t": "Antibiotics only"
+   },
+   {
+    "l": "C",
+    "t": "Praziquantel only"
+   },
+   {
+    "l": "D",
+    "t": "Antifungal drugs"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-22",
+  "lec": "para-1",
+  "q": "Which of the following is NOT a method of direct laboratory diagnosis of parasites?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Detection of specific antibodies in the serum (serology)"
+   },
+   {
+    "l": "B",
+    "t": "Finding eggs in the stool"
+   },
+   {
+    "l": "C",
+    "t": "Finding adult worms in the stool"
+   },
+   {
+    "l": "D",
+    "t": "Finding larvae in the sputum"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-32",
+  "lec": "para-4",
+  "q": "Ectopic ascariasis (wanderlust) may cause:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Biliary obstruction, pancreatitis, bile duct perforation with hepatic abscess, or obstructive appendicitis"
+   },
+   {
+    "l": "B",
+    "t": "Cerebral haemorrhage due to eggs"
+   },
+   {
+    "l": "C",
+    "t": "Anal pruritus only"
+   },
+   {
+    "l": "D",
+    "t": "Verminous pneumonia only"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-42",
+  "lec": "para-1",
+  "q": "Some parasitic infections can contribute to the transformation of infected cells into cancer cells. This mechanism is called:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Mechanical trauma"
+   },
+   {
+    "l": "B",
+    "t": "Neoplasia"
+   },
+   {
+    "l": "C",
+    "t": "Inflammatory reaction"
+   },
+   {
+    "l": "D",
+    "t": "Toxin production"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-43",
+  "lec": "para-1",
+  "q": "Infection that occurs when dust carrying the infective stage of the parasite is breathed in is transmitted by:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Ingestion"
+   },
+   {
+    "l": "B",
+    "t": "Vertical transmission"
+   },
+   {
+    "l": "C",
+    "t": "Penetration"
+   },
+   {
+    "l": "D",
+    "t": "Inhalation"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-44",
+  "lec": "para-3",
+  "q": "The body of an adult cestode (tapeworm) consists of:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Oral sucker, ventral sucker and tegument only"
+   },
+   {
+    "l": "B",
+    "t": "Head, thorax and abdomen"
+   },
+   {
+    "l": "C",
+    "t": "Cuticle, pharynx and intestine"
+   },
+   {
+    "l": "D",
+    "t": "Scolex, neck and strobila"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-49",
+  "lec": "para-3",
+  "q": "The longest cestode is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "l": "B",
+    "t": "Hymenolepis diminuta"
+   },
+   {
+    "l": "C",
+    "t": "Diphyllobothrium"
+   },
+   {
+    "l": "D",
+    "t": "Taenia solium"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-51",
+  "lec": "para-1",
+  "q": "Which parasite is the most frequent one transmitted by sexual contact?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Hymenolepis nana"
+   },
+   {
+    "l": "B",
+    "t": "Heterophyes heterophyes"
+   },
+   {
+    "l": "C",
+    "t": "Trichomonas vaginalis"
+   },
+   {
+    "l": "D",
+    "t": "Ascaris lumbricoides"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-52",
+  "lec": "para-1",
+  "q": "Cellular proliferation and infiltration at the site of multiplication of the parasite represent:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Neoplasia"
+   },
+   {
+    "l": "B",
+    "t": "Toxin production"
+   },
+   {
+    "l": "C",
+    "t": "Inflammatory reactions"
+   },
+   {
+    "l": "D",
+    "t": "Mechanical trauma"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-60",
+  "lec": "para-4",
+  "q": "Which of the following nematodes live in the SMALL intestine?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Filariae and Trichinella spiralis"
+   },
+   {
+    "l": "B",
+    "t": "Dracunculus medinensis"
+   },
+   {
+    "l": "C",
+    "t": "Ascaris lumbricoides and hookworms"
+   },
+   {
+    "l": "D",
+    "t": "Trichuris trichiura and Enterobius vermicularis"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-68",
+  "lec": "para-2",
+  "q": "Most Heterophyes infections are:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Asymptomatic or accompanied by mild intestinal discomfort such as mucous diarrhea and colicky pain"
+   },
+   {
+    "l": "B",
+    "t": "Associated with severe pneumonia"
+   },
+   {
+    "l": "C",
+    "t": "Fatal within days"
+   },
+   {
+    "l": "D",
+    "t": "Associated with severe anal pruritus"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-70",
+  "lec": "para-4",
+  "q": "Which of the following are TISSUE nematodes?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Strongyloides and Capillaria"
+   },
+   {
+    "l": "B",
+    "t": "Trichuris and Enterobius"
+   },
+   {
+    "l": "C",
+    "t": "Ascaris and hookworms"
+   },
+   {
+    "l": "D",
+    "t": "Filariae, Trichinella spiralis and Dracunculus medinensis"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-71",
+  "lec": "para-3",
+  "q": "Patients with which infection may experience anal pruritus?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Dipylidiasis"
+   },
+   {
+    "l": "B",
+    "t": "Hymenolepiasis nana"
+   },
+   {
+    "l": "C",
+    "t": "Hymenolepiasis diminuta"
+   },
+   {
+    "l": "D",
+    "t": "None of the above"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-72",
+  "lec": "para-1",
+  "q": "Obligate intracellular parasites produce enzymes that digest host cells. This leads to:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Neoplasia"
+   },
+   {
+    "l": "B",
+    "t": "Allergy"
+   },
+   {
+    "l": "C",
+    "t": "Space-occupying lesions"
+   },
+   {
+    "l": "D",
+    "t": "Lytic necrosis"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-77",
+  "lec": "para-1",
+  "q": "Migration of helminth larvae in the lungs damages the pulmonary capillaries and leads to pneumonitis. This is an example of pathogenesis by:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Space-occupying lesions"
+   },
+   {
+    "l": "B",
+    "t": "Neoplasia"
+   },
+   {
+    "l": "C",
+    "t": "Toxins"
+   },
+   {
+    "l": "D",
+    "t": "Mechanical trauma"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-81",
+  "lec": "para-4",
+  "q": "Loeffler's syndrome is a pathological condition that may complicate which parasite?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Taenia saginata"
+   },
+   {
+    "l": "B",
+    "t": "Ancylostoma duodenale"
+   },
+   {
+    "l": "C",
+    "t": "Heterophyes heterophyes"
+   },
+   {
+    "l": "D",
+    "t": "Trichuris trichiura"
+   },
+   {
+    "l": "E",
+    "t": "Ascaris"
+   }
+  ],
+  "a": "E"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-82",
+  "lec": "para-2",
+  "q": "The diagnosis of heterophyiasis is confirmed by:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Detecting cysticercoid larvae in stool"
+   },
+   {
+    "l": "B",
+    "t": "Detecting larvae in the sputum"
+   },
+   {
+    "l": "C",
+    "t": "Detecting the characteristic eggs in the stool"
+   },
+   {
+    "l": "D",
+    "t": "Detecting adult worms in the blood"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-91",
+  "lec": "para-2",
+  "q": "Encysted metacercaria is considered the:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Second intermediate host"
+   },
+   {
+    "l": "B",
+    "t": "Infective stage"
+   },
+   {
+    "l": "C",
+    "t": "Diagnostic stage"
+   },
+   {
+    "l": "D",
+    "t": "Reservoir host"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-102",
+  "lec": "para-3",
+  "q": "In which type of proglottid are the male and female reproductive organs both present and functional in the same segment?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Mature proglottid"
+   },
+   {
+    "l": "B",
+    "t": "Gravid proglottid"
+   },
+   {
+    "l": "C",
+    "t": "Immature proglottid"
+   },
+   {
+    "l": "D",
+    "t": "Scolex"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-120",
+  "lec": "para-2",
+  "q": "The mature egg of Heterophyes does not hatch in water; it hatches only after being ingested by:",
+  "o": [
+   {
+    "l": "A",
+    "t": "The human host"
+   },
+   {
+    "l": "B",
+    "t": "The mullet fish"
+   },
+   {
+    "l": "C",
+    "t": "The dog"
+   },
+   {
+    "l": "D",
+    "t": "The snail Pirenella conica"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-138",
+  "lec": "para-4",
+  "q": "The sequence of larval migration of Ascaris in the human body is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Small intestine, bile ducts, lungs, trachea"
+   },
+   {
+    "l": "B",
+    "t": "Small intestine, lungs, liver, left heart, intestine"
+   },
+   {
+    "l": "C",
+    "t": "Small intestine, intestinal wall, liver (portal), right heart, lungs/alveoli, trachea, swallowed, small intestine"
+   },
+   {
+    "l": "D",
+    "t": "Skin, blood, lungs, intestine"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-152",
+  "lec": "para-4",
+  "q": "The definitive host of Ascaris lumbricoides is human, and its intermediate host is:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Pirenella conica snail"
+   },
+   {
+    "l": "B",
+    "t": "Fish"
+   },
+   {
+    "l": "C",
+    "t": "None (there is no intermediate host)"
+   },
+   {
+    "l": "D",
+    "t": "Flea larva"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-154",
+  "lec": "para-1",
+  "q": "Transmission of an intestinal parasite to the same person by a contaminated hand (external) or by reversed peristalsis (internal) is called:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Vertical transmission"
+   },
+   {
+    "l": "B",
+    "t": "Zoonosis"
+   },
+   {
+    "l": "C",
+    "t": "Autoinfection"
+   },
+   {
+    "l": "D",
+    "t": "Bite of vectors"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "para-px-158",
+  "lec": "para-1",
+  "q": "Parasites that produce characteristic cystic lesions which compress the surrounding tissues cause damage through:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Neoplasia"
+   },
+   {
+    "l": "B",
+    "t": "Toxins"
+   },
+   {
+    "l": "C",
+    "t": "Space-occupying lesions"
+   },
+   {
+    "l": "D",
+    "t": "Allergic manifestations"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-1",
+  "lec": "path-1",
+  "q": "Which of the following injuries is expected to produce NO inflammatory response?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Bacterial infection of a vascularized tissue"
+   },
+   {
+    "l": "B",
+    "t": "Acid burn of the skin"
+   },
+   {
+    "l": "C",
+    "t": "Trauma to dead (non-living) tissue"
+   },
+   {
+    "l": "D",
+    "t": "Antigen-antibody reaction in a vascularized tissue"
+   },
+   {
+    "l": "E",
+    "t": "Radiation injury to a living vascularized tissue"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-6",
+  "lec": "path-3",
+  "q": "Three to four weeks after a fracture, which tissue forms the provisional callus?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Granulation tissue"
+   },
+   {
+    "l": "B",
+    "t": "Mature lamellar bone"
+   },
+   {
+    "l": "C",
+    "t": "Hematoma"
+   },
+   {
+    "l": "D",
+    "t": "A collagenous scar"
+   },
+   {
+    "l": "E",
+    "t": "Cartilage and woven bone"
+   }
+  ],
+  "a": "E"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-23",
+  "lec": "path-2",
+  "q": "At autopsy a kidney is enlarged, heavy, pale and soft, with a tense capsule and a bulging cut surface after a mild, short-lived hypoxic injury. Microscopy would most likely show:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Swollen cells with multiple cytoplasmic vacuoles and a normal nucleus"
+   },
+   {
+    "l": "B",
+    "t": "Shrunken cells with fragmented chromatin and apoptotic bodies"
+   },
+   {
+    "l": "C",
+    "t": "A large fat globule pushing the nucleus to the periphery (signet ring cell)"
+   },
+   {
+    "l": "D",
+    "t": "Swollen cells with fine red cytoplasmic granules and a normal nucleus"
+   },
+   {
+    "l": "E",
+    "t": "A small dark nucleus with glassy eosinophilic cytoplasm"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-52",
+  "lec": "path-3",
+  "q": "One patient with chronic osteomyelitis has a blind-ended tract opening on the skin; another has an abnormal passage between the rectum and the perianal skin. These are respectively:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Sinus and fistula"
+   },
+   {
+    "l": "B",
+    "t": "Ulcer and sinus"
+   },
+   {
+    "l": "C",
+    "t": "Fistula and sinus"
+   },
+   {
+    "l": "D",
+    "t": "Sinus and sinus"
+   },
+   {
+    "l": "E",
+    "t": "Fistula and fistula"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-53",
+  "lec": "path-1",
+  "q": "Which statement about the fate of an abscess is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "It heals by primary intention without evacuation"
+   },
+   {
+    "l": "B",
+    "t": "It is evacuated surgically or spontaneously, or it becomes chronic"
+   },
+   {
+    "l": "C",
+    "t": "It can be evacuated only spontaneously"
+   },
+   {
+    "l": "D",
+    "t": "It always becomes chronic"
+   },
+   {
+    "l": "E",
+    "t": "It is converted into a granuloma"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-58",
+  "lec": "path-2",
+  "q": "Which enzyme-effect pair of increased cytosolic calcium is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Proteases - degradation of membrane phospholipids"
+   },
+   {
+    "l": "B",
+    "t": "Endonucleases - DNA and chromatin fragmentation"
+   },
+   {
+    "l": "C",
+    "t": "Phospholipases - breakdown of cytoskeletal proteins"
+   },
+   {
+    "l": "D",
+    "t": "ATPases - restoration of ATP"
+   },
+   {
+    "l": "E",
+    "t": "Endonucleases - hastening of ATP depletion"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-59",
+  "lec": "path-2",
+  "q": "A toxin causes a 2-mm focus of liver necrosis in one patient and a 5-cm infarct in another. Which statement is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "The large area heals by lysis and phagocytosis, the small one by dystrophic calcification"
+   },
+   {
+    "l": "B",
+    "t": "The small focus is removed by lysis and phagocytosis with healing, while the large area is surrounded by a fibrous capsule and may undergo dystrophic calcification"
+   },
+   {
+    "l": "C",
+    "t": "Both heal by fibrous scar only"
+   },
+   {
+    "l": "D",
+    "t": "Both become caseous"
+   },
+   {
+    "l": "E",
+    "t": "Both are completely replaced by regenerated tissue"
+   }
+  ],
+  "a": "B"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-62",
+  "lec": "path-2",
+  "q": "Which statement about the fate of reversible cell injury is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Hydropic swelling is irreversible even if the injury stops"
+   },
+   {
+    "l": "B",
+    "t": "Fatty change progresses to cloudy swelling if the injury continues"
+   },
+   {
+    "l": "C",
+    "t": "Hydropic swelling may return to cloudy swelling if the injury continues"
+   },
+   {
+    "l": "D",
+    "t": "Cloudy swelling cannot return to normal even if the injury stops"
+   },
+   {
+    "l": "E",
+    "t": "Cloudy swelling may progress to hydropic swelling or to cell death if the injury continues, whereas hydropic swelling progresses to cell death"
+   }
+  ],
+  "a": "E"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-64",
+  "lec": "path-2",
+  "q": "Which of the following statements about the types of necrosis is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Caseous necrosis results from a sudden cut of blood supply by thrombosis or emboli"
+   },
+   {
+    "l": "B",
+    "t": "Coagulative necrosis is the characteristic lesion of an abscess"
+   },
+   {
+    "l": "C",
+    "t": "Coagulative necrosis can occur in all organs except the CNS, where an infarct produces liquefactive necrosis"
+   },
+   {
+    "l": "D",
+    "t": "Liquefactive necrosis is the characteristic lesion of tuberculosis"
+   },
+   {
+    "l": "E",
+    "t": "Traumatic fat necrosis is caused by lipase and protease enzymes in pancreatitis"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-72",
+  "lec": "path-3",
+  "q": "A zinc-deficient patient has delayed maturation of a scar. Which step is directly impaired?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Removal of collagen type III by collagenase, which requires zinc as a cofactor"
+   },
+   {
+    "l": "B",
+    "t": "Contraction of myofibroblasts"
+   },
+   {
+    "l": "C",
+    "t": "Recruitment of endothelial precursor cells from the bone marrow"
+   },
+   {
+    "l": "D",
+    "t": "Proteolysis of the basement membrane"
+   },
+   {
+    "l": "E",
+    "t": "Secretion of collagen type III by fibroblasts"
+   }
+  ],
+  "a": "A"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-85",
+  "lec": "path-2",
+  "q": "Three liver sections are examined. A: swollen cells with fine red cytoplasmic granules. B: swollen cells with multiple cytoplasmic vacuoles and a central nucleus. C: swollen cells with a large clear vacuole pushing the flattened nucleus to the cell membrane. These are respectively:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Hydropic swelling, cloudy swelling, fatty change"
+   },
+   {
+    "l": "B",
+    "t": "Cloudy swelling, fatty change, hydropic swelling"
+   },
+   {
+    "l": "C",
+    "t": "Cloudy swelling, hydropic swelling, fatty change"
+   },
+   {
+    "l": "D",
+    "t": "Hydropic swelling, fatty change, cloudy swelling"
+   },
+   {
+    "l": "E",
+    "t": "Fatty change, cloudy swelling, hydropic swelling"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-86",
+  "lec": "path-2",
+  "q": "Four patients have fatty liver due to: (1) prolonged starvation, (2) viral hepatitis, (3) deficiency of choline and methionine, (4) carbon tetrachloride poisoning. The categories of the mechanism are respectively:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Deficiency of lipotropic factors; excess fat brought to the liver; decreased synthesis of apoproteins; disease of the liver cells"
+   },
+   {
+    "l": "B",
+    "t": "Disease of the liver cells; excess fat brought to the liver; decreased synthesis of apoproteins; deficiency of lipotropic factors"
+   },
+   {
+    "l": "C",
+    "t": "Excess fat brought to the liver; disease of the liver cells; deficiency of lipotropic factors; decreased synthesis of apoproteins"
+   },
+   {
+    "l": "D",
+    "t": "Decreased synthesis of apoproteins; disease of the liver cells; excess fat brought to the liver; deficiency of lipotropic factors"
+   },
+   {
+    "l": "E",
+    "t": "Excess fat brought to the liver; deficiency of lipotropic factors; disease of the liver cells; decreased synthesis of apoproteins"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-92",
+  "lec": "path-3",
+  "q": "A vitamin C deficient patient has an abdominal surgical wound that reopens on day 8. Which mechanism is responsible?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Trapped keratin under the skin (implantation cyst)"
+   },
+   {
+    "l": "B",
+    "t": "Excessive myofibroblast contraction (contracture)"
+   },
+   {
+    "l": "C",
+    "t": "Defective collagen synthesis producing a weak wound (dehiscence)"
+   },
+   {
+    "l": "D",
+    "t": "Excessive collagen deposition (keloid)"
+   },
+   {
+    "l": "E",
+    "t": "Squamous cell carcinoma in the scar"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-96",
+  "lec": "path-3",
+  "q": "Which sequence of the stages of wound healing with their timing is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Inflammation (seconds to hours), hemostasis (day 1 to day 4), proliferation (day 4 to day 21), remodeling (day 21 up to two years)"
+   },
+   {
+    "l": "B",
+    "t": "Hemostasis (seconds to hours), proliferation (day 1 to day 4), inflammation (day 4 to day 21), remodeling (day 21 up to two years)"
+   },
+   {
+    "l": "C",
+    "t": "Hemostasis (seconds to hours), inflammation (day 1 to day 4), proliferation (day 4 to day 21), remodeling (day 21 up to two years)"
+   },
+   {
+    "l": "D",
+    "t": "Hemostasis (seconds to hours), inflammation (day 1 to day 4), remodeling (day 4 to day 21), proliferation (day 21 up to two years)"
+   },
+   {
+    "l": "E",
+    "t": "Hemostasis (day 1 to day 4), inflammation (seconds to hours), proliferation (day 4 to day 21), remodeling (day 21 up to two years)"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-136",
+  "lec": "path-2",
+  "q": "A student is asked to describe the pathogenesis of cloudy swelling. Which answer is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Enlarged, heavy, pale organ with a tense capsule and bulging cut surface"
+   },
+   {
+    "l": "B",
+    "t": "Swollen cells with fine red cytoplasmic granules and a normal nucleus"
+   },
+   {
+    "l": "C",
+    "t": "Mild injury of short duration affecting the cytoplasm only"
+   },
+   {
+    "l": "D",
+    "t": "Decreased ATP, decreased Na-K pump activity, increased Na and water inside the cell"
+   },
+   {
+    "l": "E",
+    "t": "If the injury stops the cell returns to normal; if it continues it may become hydropic or die"
+   }
+  ],
+  "a": "D"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-142",
+  "lec": "path-3",
+  "q": "Which statement about the epidermal (implantation) cyst is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "It is a blind-ended tract opening on the skin"
+   },
+   {
+    "l": "B",
+    "t": "It is a malignant tumor that develops in a chronic wound"
+   },
+   {
+    "l": "C",
+    "t": "It is an abnormal passage connecting the skin with an underlying cavity"
+   },
+   {
+    "l": "D",
+    "t": "It is excess production of scar tissue that extends beyond the wound edges"
+   },
+   {
+    "l": "E",
+    "t": "It is a mass under the skin, most often on the face, neck and trunk, caused by trapped keratin and dead skin cells"
+   }
+  ],
+  "a": "E"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-146",
+  "lec": "path-3",
+  "q": "A 60-year-old man has a non-healing ulcer on the foot within an old burn scar present for many years. Biopsy shows a malignant tumor. This tumor is most likely:",
+  "o": [
+   {
+    "l": "A",
+    "t": "Keloid"
+   },
+   {
+    "l": "B",
+    "t": "Contracture"
+   },
+   {
+    "l": "C",
+    "t": "Squamous cell carcinoma (Marjolin's ulcer)"
+   },
+   {
+    "l": "D",
+    "t": "Hypertrophic scar"
+   },
+   {
+    "l": "E",
+    "t": "Epidermal (implantation) cyst"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-161",
+  "lec": "path-1",
+  "q": "A biopsy from a chronically inflamed organ shows lymphocytes, plasma cells and macrophages, angiogenesis, fibroblastic proliferation, scarring and end arteritis obliterans. What is the diagnosis?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Acute suppurative inflammation"
+   },
+   {
+    "l": "B",
+    "t": "Resolution after acute inflammation"
+   },
+   {
+    "l": "C",
+    "t": "Chronic non-specific inflammation"
+   },
+   {
+    "l": "D",
+    "t": "Chronic granulomatous (specific) inflammation"
+   },
+   {
+    "l": "E",
+    "t": "Acute non-suppurative inflammation"
+   }
+  ],
+  "a": "C"
+ },
+ {
+  "src": "bank",
+  "tag": "Past exams",
+  "id": "path-px-165",
+  "lec": "path-1",
+  "q": "Which pair of chemical attractants of chemotaxis is correct?",
+  "o": [
+   {
+    "l": "A",
+    "t": "Endogenous: neutrophils; exogenous: macrophages"
+   },
+   {
+    "l": "B",
+    "t": "Both endogenous and exogenous: bacterial products only"
+   },
+   {
+    "l": "C",
+    "t": "Endogenous: bacterial products; exogenous: chemical mediators"
+   },
+   {
+    "l": "D",
+    "t": "Endogenous: chemical mediators; exogenous: bacterial products"
+   },
+   {
+    "l": "E",
+    "t": "Endogenous: histamine only; exogenous: bradykinin only"
+   }
+  ],
+  "a": "D"
  }
 ]

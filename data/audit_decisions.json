@@ -51,7 +51,114 @@
   "path-1-g2": "not in lecture (user, 2026-12-13)",
   "path-infln-22": "Not covered in the lecture PDFs",
   "phar-lect2-16": "Not covered in the lecture PDFs",
-  "path-cellinj-1": "Not covered in the lecture PDFs"
+  "path-cellinj-1": "Not covered in the lecture PDFs",
+  "micro-lect1-9": "Repeats another question",
+  "micro-lect3-28": "Repeats another question",
+  "phar-rev-7": "Repeats another question",
+  "phar-rev-1": "Repeats another question",
+  "phar-rev-6": "Repeats another question",
+  "phar-lect1-6": "Repeats another question",
+  "phar-lect1-25": "Repeats another question",
+  "phar-lect2-25": "Repeats another question",
+  "phar-lect2-27": "Repeats another question",
+  "phar-rev-2": "Repeats another question",
+  "phar-rev-3": "Repeats another question",
+  "phar-lect3-13": "Repeats another question",
+  "phar-lect3-1": "Repeats another question",
+  "micro-lect3-2": "Repeats another question",
+  "micro-1-gh2": "Repeats another question",
+  "micro-lect3-29": "Repeats another question",
+  "micro-lect3-27": "Repeats another question",
+  "micro-lect3-26": "Repeats another question",
+  "micro-lect3-36": "Repeats another question",
+  "micro-1-gh1": "Repeats another question",
+  "micro-lect2-10": "Repeats another question",
+  "micro-lect1-2": "Repeats another question",
+  "micro-apex-92": "Repeats another question",
+  "micro-lect3-34": "Repeats another question",
+  "micro-lect3-13": "Repeats another question",
+  "micro-1-gp1": "Repeats another question",
+  "micro-lect1-33": "Repeats another question",
+  "micro-apex-78": "Repeats another question",
+  "micro-lect3-33": "Repeats another question",
+  "micro-lect3-30": "Repeats another question",
+  "micro-2-gh3": "Repeats another question",
+  "micro-lect1-29": "Repeats another question",
+  "para-apex-13": "Repeats another question",
+  "para-paray-7": "Repeats another question",
+  "para-paray-29": "Repeats another question",
+  "para-paray-41": "Repeats another question",
+  "para-paray-6": "Repeats another question",
+  "para-1-g5": "Repeats another question",
+  "para-paray-26": "Repeats another question",
+  "para-paray-13": "Repeats another question",
+  "para-paray-15": "Repeats another question",
+  "para-paray-31": "Repeats another question",
+  "para-paray-18": "Repeats another question",
+  "para-paray-19": "Repeats another question",
+  "para-paray-47": "Repeats another question",
+  "para-1-g6": "Repeats another question",
+  "para-paray-54": "Repeats another question",
+  "para-paray-50": "Repeats another question",
+  "para-paray-44": "Repeats another question",
+  "para-lec3-1": "Repeats another question",
+  "para-2-g5": "Repeats another question",
+  "para-lec3-11": "Repeats another question",
+  "para-lec3-29": "Repeats another question",
+  "para-lec4-40": "Repeats another question",
+  "para-3-g5": "Repeats another question",
+  "para-1-g4": "Repeats another question",
+  "para-lec4-37": "Repeats another question",
+  "para-lec4-39": "Repeats another question",
+  "para-lec4-29": "Repeats another question",
+  "para-nema-8": "Repeats another question",
+  "para-nema-13": "Repeats another question",
+  "path-apex-119": "Repeats another question",
+  "path-infln-2": "Repeats another question",
+  "path-1-g1": "Repeats another question",
+  "path-infln-18": "Repeats another question",
+  "path-1-g3": "Repeats another question",
+  "path-1-g4": "Repeats another question",
+  "path-1-g6": "Repeats another question",
+  "path-cellinj-23": "Repeats another question",
+  "path-2-g6": "Repeats another question",
+  "path-cellinj-14": "Repeats another question",
+  "path-cellinj-2": "Repeats another question",
+  "path-repair-4": "Repeats another question",
+  "path-repair-24": "Repeats another question",
+  "path-repair-16": "Repeats another question",
+  "phar-lect2-30": "Repeats another question",
+  "phar-lect1-4": "Repeats another question",
+  "phar-lect1-16": "Repeats another question",
+  "phar-lect1-20": "Repeats another question",
+  "phar-lect1-13": "Repeats another question",
+  "phar-lect1-22": "Repeats another question",
+  "phar-lect3-11": "Repeats another question",
+  "phar-lect2-29": "Repeats another question",
+  "phar-lect1-27": "Repeats another question / needs a missing picture",
+  "phar-rev-w1": "Repeats another question / needs a missing picture",
+  "para-lec3-17": "Repeats another question / needs a missing picture",
+  "para-lec3-18": "Repeats another question / needs a missing picture",
+  "para-lec3-16": "Repeats another question / needs a missing picture",
+  "para-3-g2": "Repeats another question / needs a missing picture",
+  "para-4-g1": "Repeats another question / needs a missing picture",
+  "path-1-g7": "Repeats another question / needs a missing picture",
+  "path-1-g8": "Repeats another question / needs a missing picture",
+  "path-2-g7": "Repeats another question / needs a missing picture",
+  "path-2-g8": "Repeats another question / needs a missing picture",
+  "path-3-g7": "Repeats another question / needs a missing picture",
+  "path-3-g8": "Repeats another question / needs a missing picture",
+  "para-1-g7": "Repeats another question / needs a missing picture",
+  "para-1-g8": "Repeats another question / needs a missing picture",
+  "para-2-g7": "Repeats another question / needs a missing picture",
+  "para-2-g8": "Repeats another question / needs a missing picture",
+  "para-3-g7": "Repeats another question / needs a missing picture",
+  "para-3-g8": "Repeats another question / needs a missing picture",
+  "para-4-g7": "Repeats another question / needs a missing picture",
+  "para-4-g8": "Repeats another question / needs a missing picture",
+  "para-paray-46": "Repeats another question",
+  "para-paray-32": "Repeats another question",
+  "para-lec3-19": "Repeats another question"
  },
  "move": {
   "micro-lect3-23": "micro-2",
@@ -514,6 +621,50 @@
   "path-2-g3": {
    "q": "Which of the following is seen in apoptosis but NOT in necrosis?",
    "x": "Apoptosis: cell shrinkage, intact membrane (apoptotic bodies), so no inflammation. Necrosis: cell swelling, membrane disruption and inflammation. Pyknosis (chromatin condensation) happens in both, so it does not tell them apart."
+  },
+  "para-2-g1": {
+   "ma": [
+    "Because the eggs are tiny (30 × 15 µm), heavy infection enables eggs to enter mucosal blood vessels, causing embolism (e.g. in the heart) and cerebral haemorrhage."
+   ]
+  },
+  "para-3-g1": {
+   "ma": [
+    "H. nana egg is smaller, colorless, and possesses 4–8 polar filaments emerging from polar knobs on the inner embryophore. H. diminuta egg is larger, yellowish-brown, and lacks polar filaments."
+   ]
+  },
+  "para-lec4-16": {
+   "ma": [
+    "A) Hymenolepis diminuta (rat tapeworm)",
+    "B) The egg: large, round, yellowish-brown thick shell; inner membrane with polar thickenings but NO polar filaments; hexacanth embryo",
+    "C) H. nana or Dipylidium caninum. (H. nana: small adult, armed rostellum, egg with polar filaments, no intermediate host needed. H. diminuta: larger, unarmed rostellum, no polar filaments, needs an insect intermediate host)",
+    "D) Personal hygiene and insect control (also rodent control and protecting food from insects)"
+   ]
+  },
+  "para-lec3-27": {
+   "ma": [
+    "A) Hymenolepiasis nana (dwarf tapeworm)",
+    "B) Egg: oval/rounded, thin colourless outer shell; inner embryophore with 2 polar thickenings giving 4–8 polar filaments; contains a hexacanth embryo (3 pairs of hooklets)",
+    "C) Ingestion of eggs (hand-to-mouth, food, water); internal autoinfection; external autoinfection (anus → finger → mouth); accidental swallowing of infected insects (flea/beetle) with cysticercoid",
+    "D) Heavy infection: diarrhoea and abdominal pain; nervous symptoms in children (headache, dizziness, even convulsions); anorexia and weight loss"
+   ]
+  },
+  "para-lec3-32": {
+   "ma": [
+    "Small (30 × 15 µm), oval, light yellowish-brown",
+    "Operculated, thick shell",
+    "Contains a mature miracidium when passed in stool"
+   ]
+  },
+  "para-1-g1": {
+   "ma": [
+    "Zoonosis is a parasitic disease naturally transmitted from infected vertebrate animals to humans (e.g., Hymenolepis diminuta from rats, Dipylidium caninum from dogs/cats)."
+   ]
+  },
+  "para-lec4-46": {
+   "ma": [
+    "1) Intermediate host",
+    "2) A zoonosis (the dog/cat tapeworm that accidentally infects man)"
+   ]
   }
  }
 }
